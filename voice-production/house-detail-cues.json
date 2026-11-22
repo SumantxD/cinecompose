@@ -1,0 +1,49 @@
+{
+  "house_arrival": [
+    { "at": 0, "sound": "house_engine_idle", "duration": 5.15, "volume": 0.7, "position": [1.6, 0.85, 9.5] },
+    { "at": 5.03, "sound": "house_engine_stop", "volume": 0.65, "position": [1.6, 0.85, 9.5] },
+    { "at": 14.35, "sound": "house_phone", "volume": 0.4, "position": [1.66, 1.18, 10.55] },
+    { "at": 15.68, "sound": "house_car_door", "volume": 0.65, "position": [1.6, 0.9, 9.5] },
+    { "at": 16.02, "sound": "house_cloth", "volume": 0.45, "position": [1.5, 1.2, 9.25] },
+    { "at": 8.72, "sound": "house_ignition", "volume": 0.55, "position": [1.6, 0.85, 9.5] },
+    { "at": 9.62, "sound": "house_ignition", "volume": 0.43, "position": [1.6, 0.85, 9.5] }
+  ],
+  "house_warning": [
+    { "at": 0.9, "sound": "house_girl_cry", "volume": 0.65, "position": [-0.91, 1.13, -4.92] },
+    { "at": 3.75, "sound": "house_girl_cry", "volume": 0.52, "position": [-0.91, 1.13, -4.92] },
+    { "at": 10.24, "sound": "house_girl_cry", "volume": 0.32, "position": [-0.91, 1.13, -4.92] },
+    { "at": 8.05, "sound": "house_cloth", "volume": 0.22, "position": [-0.91, 1.0, -4.92] },
+    { "at": 14.0, "sound": "house_breath", "volume": 0.32, "position": [-0.2, 1.5, -2.5] },
+    { "at": 17.42, "sound": "house_cloth", "volume": 0.36, "position": [0, 1.1, -2.5] }
+  ],
+  "house_trap": [
+    { "at": 4.7, "sound": "house_door_creak", "volume": 0.62, "position": [0, 1.08, 2.47] },
+    { "at": 5.02, "sound": "house_door_latch", "volume": 0.55, "position": [0, 1.08, 2.47] },
+    { "at": 8.12, "sound": "house_light_cut", "volume": 0.38, "position": [0, 2.83, -0.4] },
+    { "at": 8.36, "sound": "house_boy_laugh", "volume": 0.55, "position": [0, 1.4, -1.6] },
+    { "at": 11.7, "sound": "house_breath", "volume": 0.38, "position": [0, 1.5, -1] },
+    { "at": 20.88, "sound": "house_wood_stress", "volume": 0.7, "position": [0, 0.1, -0.45] }
+  ],
+  "house_refuse": [
+    { "at": 0.62, "sound": "house_cloth", "volume": 0.45, "position": [-0.1, 1.4, -2] },
+    { "at": 0.78, "sound": "house_breath", "volume": 0.3, "position": [-0.1, 1.5, -2] },
+    { "at": 7.68, "sound": "house_cloth", "volume": 0.48, "position": [-0.91, 1.0, -4.92] },
+    { "at": 8.05, "sound": "house_paper", "volume": 0.6, "position": [-0.8, 0.9, -3.3] },
+    { "at": 11.4, "sound": "house_girl_cry", "volume": 0.2, "position": [-0.5, 1.1, -3.2] },
+    { "at": 15.35, "sound": "house_breath", "volume": 0.3, "position": [-0.3, 1.5, 0] },
+    { "at": 24.1, "sound": "house_cloth", "volume": 0.25, "position": [-0.3, 1.3, 0] }
+  ],
+  "house_reveal": [
+    { "at": 0.55, "sound": "house_paper", "volume": 0.46, "position": [0.87, 1.0, -5] },
+    { "at": 0.28, "sound": "house_cloth", "volume": 0.24, "position": [0.87, 1.0, -5] },
+    { "at": 4.7, "sound": "house_breath", "volume": 0.28, "position": [-0.3, 1.5, 0] },
+    { "at": 8.0, "sound": "house_paper", "volume": 0.3, "position": [0.87, 1.0, -5] }
+  ],
+  "house_cliffhanger": [
+    { "at": 0.5, "sound": "house_paper", "volume": 0.32, "position": [0.87, 1.0, -5] },
+    { "at": 10.1, "sound": "house_paper", "volume": 0.6, "position": [0.87, 1.0, -5] },
+    { "at": 10.35, "sound": "house_cloth", "volume": 0.23, "position": [0.87, 1.0, -5] }
+  ],
+  "house_decision": [],
+  "house_episode_end": []
+}

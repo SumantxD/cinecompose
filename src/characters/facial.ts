@@ -232,13 +232,17 @@ export class FacialAnimationController {
     this.bound = settings
   }
 
-  update(time: number, sequence: ExpressionEvent[] | undefined, speech?: FaceSpeech): FacePose {
+  update(time: number, sequence: ExpressionEvent[] | undefined, speech?: FaceSpeech, controls?: Partial<FacePose>): FacePose {
     if (sequence?.length) sampleSequence(sequence, time, this.emotion)
     else if (this.useLegacy) Object.assign(this.emotion, this.legacy)
     else Object.assign(this.emotion, this.goal)
     const dt = Math.max(0, time - this.anchor), speed = Math.min(1, dt / Math.max(.001, this.transition))
     const spring = this.transition <= 0 ? 1 : speed >= 1 ? 1 : 1 - Math.exp(-9 * speed) * (Math.cos(18 * speed) + .5 * Math.sin(18 * speed))
     mixFace(this.from, this.emotion, spring, this.pose)
+    if (controls) for (const [key, value] of Object.entries(controls)) {
+      const range = FACE_RANGES[key as keyof FacePose]
+      if (range && typeof value === 'number' && Number.isFinite(value)) this.pose[key as keyof FacePose] = clamp(value, range)
+    }
     if (this.idle) {
       const cycle = Math.floor(time / 3.2)
       const phase = time - cycle * 3.2, offset = .25 + hash(cycle + this.seed * 79) * 2.2
@@ -257,7 +261,7 @@ export class FacialAnimationController {
       this.pose.pupilY = clamp(this.pose.pupilY + this.lookY, FACE_RANGES.pupilY)
     }
     if (speech?.active) {
-      this.pose.mouthOpen = Math.max(this.pose.mouthOpen, speech.open * speech.intensity)
+      this.pose.mouthOpen = speech.open * speech.intensity
       this.pose.mouthWidth += (speech.width * speech.intensity - this.pose.mouthWidth) * .38 * (1 - this.pose.mouthRound)
       this.pose.mouthRound = Math.max(this.pose.mouthRound, speech.round * speech.intensity)
       this.pose.teeth = Math.max(this.pose.teeth, speech.open > .3 ? .7 : .14)

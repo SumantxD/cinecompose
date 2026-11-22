@@ -11,8 +11,12 @@ export interface Line {
   hold?: number
   /** Local, provenance-recorded voice id from `# vo:`; speaker/text remain authoritative. */
   vo?: string
+  /** Saved viseme id for an explicitly silent, mimed line. */
+  mime?: string
   /** `# captured` — an entity has the player; the story continues on Ink's branch. */
   captured?: boolean
+  /** `# exact`: honor authored holds instead of widening them to estimated reading time. */
+  exact?: boolean
   /** A `_` line: a beat with no caption (a purely visual shot). */
   silent?: boolean
 }
@@ -33,7 +37,7 @@ export interface Beat {
   epitaph?: string
 }
 
-export const SPEAKERS = ['NARRATOR', 'AARAV', 'DRIVER', 'MEERA', 'WOMAN', 'CHILD', 'DIARY']
+export const SPEAKERS = ['NARRATOR', 'AARAV', 'DRIVER', 'MEERA', 'WOMAN', 'CHILD', 'DIARY', 'MOTHER', 'GIRL', 'BOY', 'YOU', 'INSCRIPTION']
 
 function tagMap(tags: string[]) {
   const tag: Record<string, string> = {}
@@ -58,7 +62,9 @@ function parse(raw: string, tags: string[]) {
     at: tag.at !== undefined ? Number(tag.at) : undefined,
     hold: tag.hold !== undefined ? Number(tag.hold) : undefined,
     vo: tag.vo || undefined,
+    mime: tag.mime || undefined,
     captured: 'captured' in tag || undefined,
+    exact: 'exact' in tag || undefined,
   }
   return { line, scene: tag.scene as string | undefined, dead: 'dead' in tag }
 }

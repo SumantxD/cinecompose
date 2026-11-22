@@ -1,0 +1,47 @@
+.audio-embed { display: flex; flex-direction: column; height: 100dvh; overflow: hidden; color: #e5dfd2; background: #111315; font: 14px/1.45 system-ui, sans-serif; }
+.audio-embed-header { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 10px 14px; background: #181a1c; border-bottom: 1px solid #353536; }
+.audio-embed-header a, .audio-embed-header button { min-height: 44px; box-sizing: border-box; padding: 10px 14px; color: #ead9b8; background: #292723; border: 1px solid #504836; border-radius: 5px; text-decoration: none; font: inherit; }
+.audio-embed-title { display: flex; flex-direction: column; }
+.audio-embed-title strong { color: #ead5ad; font-size: 17px; }
+.audio-embed-title span { color: #aaa18f; font-size: 12px; }
+.audio-connection { margin-left: auto; color: #afa18b; font-size: 12px; }
+.audio-connection::before { content: '●'; margin-right: 6px; color: #8f7552; }
+.audio-connection.on { color: #bbd4b5; }
+.audio-connection.on::before { color: #91b17c; }
+.audio-embed-body { display: flex; flex: 1; min-height: 0; }
+.audio-recipes { width: 256px; flex: 0 0 256px; box-sizing: border-box; padding: 16px; overflow-y: auto; background: #171819; border-right: 1px solid #343536; }
+.audio-recipes h2 { margin: 0 0 6px; color: #e4cfaa; font-size: 19px; }
+.audio-recipes p { color: #b6ab96; font-size: 13px; }
+.audio-recipes button { display: block; width: 100%; min-height: 86px; box-sizing: border-box; margin: 9px 0; padding: 11px; text-align: left; color: #ddd4c2; background: #212222; border: 1px solid #3b3c3c; border-radius: 5px; font: inherit; }
+.audio-recipes button.on { color: #efdbb2; background: #32291b; border-color: #a8844c; }
+.audio-recipes strong, .audio-recipes span, .audio-recipes small { display: block; }
+.audio-recipes strong { font-size: 15px; }
+.audio-recipes span { margin-top: 4px; color: #bcb1a0; font-size: 12px; }
+.audio-recipes small { margin-top: 6px; color: #9d947f; font-size: 11px; }
+.audio-recipes .audio-recipe-foot { margin-top: 18px; padding-top: 14px; border-top: 1px solid #373737; font-size: 12px; }
+.audio-frame-wrap { display: flex; flex: 1; flex-direction: column; min-width: 0; min-height: 0; background: #fff; }
+.audio-embed-message { flex-shrink: 0; margin: 0; padding: 8px 14px; color: #514532; background: #f3ebd7; border-bottom: 1px solid #d2c3a4; font-size: 13px; }
+.audio-embed-message.error { color: #783e32; background: #f8e6d8; border-color: #d7b8a3; }
+.audio-start-command { flex-shrink: 0; margin: 0; padding: 9px 14px; overflow-wrap: anywhere; white-space: pre-wrap; color: #d8d0ba; background: #252322; font: 12px/1.5 ui-monospace, monospace; }
+.audio-native-frame { flex: 1; width: 100%; min-width: 0; min-height: 0; border: 0; background: #fff; }
+.audio-recipe-toggle { display: none; }
+@media (max-width: 700px) {
+  .audio-embed-header { padding: 8px 10px; gap: 8px; }
+  .audio-embed-header a, .audio-embed-header button { min-height: 56px; min-width: 56px; padding: 12px; font-size: 16px; }
+  .audio-embed-title { flex: 1 1 auto; order: 2; }
+  .audio-embed-title strong { font-size: 15px; }
+  .audio-embed-title span { font-size: 11px; }
+  .audio-connection { flex: 1 1 150px; order: 3; margin-left: 0; font-size: 12px; }
+  .audio-embed-header > button:not(.audio-recipe-toggle) { order: 4; }
+  .audio-recipe-toggle { display: block; order: 5; }
+  .audio-embed-body { flex-direction: column; }
+  .audio-recipes { display: none; width: 100%; max-height: 43vh; flex: 0 0 auto; padding: 12px; border-right: 0; border-bottom: 1px solid #454036; }
+  .audio-recipes.open { display: block; }
+  .audio-recipes h2 { font-size: 18px; }
+  .audio-recipes button { min-height: 96px; font-size: 16px; }
+  .audio-recipes h2, .audio-recipes p { font-size: 14px; }
+  .audio-recipes strong { font-size: 16px; }
+  .audio-recipes span, .audio-recipes small { font-size: 13px; }
+  .audio-embed-message, .audio-start-command { font-size: 13px; }
+  .audio-frame-wrap { min-height: 360px; }
+}

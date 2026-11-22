@@ -1,4 +1,4 @@
-import episode from '../story/episode-001.ink'
+import { EPISODE } from '../story/catalog'
 import { StoryEngine, type Beat } from '../story/StoryEngine'
 import { buildTimeline, paceLines } from '../cinematic/timeline'
 import { clock } from '../cinematic/clock'
@@ -10,7 +10,11 @@ import type { Line } from '../story/StoryEngine'
 export { inspectFrame } from '../cinematic/quality'
 export { getSurfaceStatus } from '../components/SurfaceTextures'
 export const getRainState = () => AudioManager.getRainState()
+export const getImpactState = () => AudioManager.getImpactState()
+export const getScoreState = () => AudioManager.getScoreState()
 export const getVoiceState = () => AudioManager.getVoiceState()
+export const getTimedVoiceState = () => AudioManager.getVoiceTiming()
+export const getFoleyTrace = () => AudioManager.getFoleyTrace()
 import { Howler } from 'howler'
 
 export const studio = import.meta.env.DEV && new URLSearchParams(location.search).has('studio')
@@ -29,8 +33,8 @@ export let scene: SceneConfig = animatic('')
 export function start(knot?: string) {
   AudioManager.stopAll()
   ambience = new Set()
-  engine = new StoryEngine(episode)
-  engine.start(knot)
+  engine = new StoryEngine(EPISODE.story)
+  engine.start(knot ?? EPISODE.start)
   checkpoints = []
   useStore.getState().set({ phase: 'playing', flags: {}, showTitle: false, caption: null, choices: [], blackout: 1, epitaph: null, canRetry: false })
   playNext()
@@ -54,10 +58,12 @@ function playNext() {
   const cfg = SCENES.get(beat.sceneId) ?? animatic(beat.sceneId)
   if (cfg.environment === 'void') cfg.duration = paceLines(beat.lines).end + 1.2
 
+  AudioManager.setSceneMix(cfg.audio)
   const next = new Set(cfg.audio.ambience.map((a) => a.sound))
   ambience.forEach((s) => next.has(s) || AudioManager.ambience(s, 0))
   cfg.audio.ambience.forEach((a) => AudioManager.ambience(a.sound, a.volume))
   ambience = next
+  AudioManager.score(cfg.audio.orchestration?.enabled ? null : cfg.audio.music)
 
   environment = cfg.environment
   lighting = cfg.lighting
@@ -68,6 +74,15 @@ function playNext() {
   const { tl, duration, voices } = buildTimeline(cfg, beat.lines)
   current = { tl, duration, voices, beat, done: false }
   clock.t = 0
+  AudioManager.setVoiceTiming(undefined, 0)
+}
+
+function syncVoiceTiming(audible: boolean) {
+  const voice = current?.voices.find(v => clock.t >= v.at && clock.t < v.at + v.duration)
+  const mime = voice ? undefined : current && paceLines(current.beat.lines).timed.find(l => l.mime && l.vo === undefined && clock.t >= l.at && clock.t < l.at + l.hold)
+  const muted = mime ? { id: `${current!.beat.sceneId}/${mime.at}/${mime.mime}`, src: '', duration: mime.hold, speaker: mime.speaker } : undefined
+  AudioManager.setVoiceTiming(voice ?? muted, (voice ?? muted) ? clock.t - (voice?.at ?? mime!.at) : 0)
+  if (audible) AudioManager.voiceAt(voice, voice ? clock.t - voice.at : 0)
 }
 
 // ── Studio preview: one scene, scrubbable, pausable (src/studio). ─────────────────────────────
@@ -89,7 +104,9 @@ export function previewScene(cfg: SceneConfig, t = 0, lines: Line[] = [], flags?
   scene = cfg
   const s = useStore.getState()
   s.set({ phase: 'playing', sceneId: `${cfg.sceneId}@${Date.now()}`, lights: {}, entities: {}, caption: null, choices: [], blackout: 0, showTitle: false, ...(flags ? { flags } : {}) })
+  AudioManager.setSceneMix(cfg.audio)
   cfg.audio.ambience.forEach((a) => AudioManager.ambience(a.sound, a.volume, 0))
+  AudioManager.score(cfg.audio.orchestration?.enabled ? null : cfg.audio.music)
   const { tl, duration, voices } = buildTimeline(cfg, lines)
   current = { tl, duration, voices, beat: { sceneId: cfg.sceneId, lines, choices: [], ended: false }, done: false }
   clock.t = 0
@@ -99,7 +116,10 @@ export function previewScene(cfg: SceneConfig, t = 0, lines: Line[] = [], flags?
     tl.time(Math.min(clock.t, duration), false)
   }
   tl.time(Math.min(Math.max(clock.t, 0.001), duration), false) // t = 0 still applies the first shot
+  AudioManager.adaptScore(cfg.audio.orchestration, clock.t, true)
+  AudioManager.syncMusic(clock.t)
   AudioManager.setScrubbing(false)
+  syncVoiceTiming(false)
   Howler.mute(paused || useStore.getState().muted)
   return duration
 }
@@ -118,13 +138,15 @@ export function tick(dt: number) {
   if (studio) {
     clock.t += Math.min(dt, 0.1)
     if (current) current.tl.time(Math.min(clock.t, current.duration), false)
+    syncVoiceTiming(true)
+    AudioManager.adaptScore(scene.audio.orchestration, clock.t)
     return
   }
   clock.t += Math.min(dt, 0.1)
+  AudioManager.adaptScore(scene.audio.orchestration, clock.t)
   if (!current || current.done) return
   current.tl.time(Math.min(clock.t, current.duration), false)
-  const voice = current.voices.find((v) => clock.t >= v.at && clock.t < v.at + v.duration)
-  AudioManager.voiceAt(voice, voice ? clock.t - voice.at : 0)
+  syncVoiceTiming(true)
   if (clock.t < current.duration) return
   current.done = true
   const { beat } = current

@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
-import type { Vec3 } from './types.ts'
+import { FOOT_ANKLE_HEIGHT, type Vec3 } from './types.ts'
 import type { FaceDetails } from './face.ts'
 import { createFacialFeatures } from './face.ts'
 
@@ -107,7 +107,7 @@ export function createCharacterRig(look: CharacterLook = {}): CharacterRig {
   }
   for (const name of ['leftAnkle', 'rightAnkle'] as const) {
     const g = new THREE.SphereGeometry(0.055, 10, 8)
-    g.scale(0.9, 0.55, 2.35)
+    g.scale(0.9, (FOOT_ANKLE_HEIGHT - .052) / .055, 2.35)
     g.translate(...p(name).add(new THREE.Vector3(0, -0.052, 0.052)).toArray())
     add(g, name, 4)
   }

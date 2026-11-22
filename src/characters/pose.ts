@@ -1,5 +1,6 @@
 import * as THREE from 'three'
 import type { CharacterClip, IKTarget, PositionKey, RotationKey, ScalarKey } from './types.ts'
+import { FOOT_ANKLE_HEIGHT } from './types.ts'
 import type { CharacterRig } from './rig.ts'
 
 export function samplePositionKeys(keys: PositionKey[] | undefined, time: number, out: THREE.Vector3): boolean {
@@ -49,7 +50,8 @@ export function solveTwoBone(root: THREE.Bone, joint: THREE.Bone, tip: THREE.Bon
   const start = root.getWorldPosition(new THREE.Vector3())
   const toTarget = target.clone().sub(start)
   if (toTarget.lengthSq() < 1e-8) toTarget.set(0, -0.001, 0)
-  const a = joint.position.length(), b = tip.position.length()
+  const boneScale = root.getWorldScale(new THREE.Vector3()).y
+  const a = joint.position.length() * boneScale, b = tip.position.length() * boneScale
   const chainLength = a + b
   if (toTarget.length() > chainLength - 1e-5) toTarget.setLength(chainLength - 1e-5)
   const direction = toTarget.clone().normalize()
@@ -98,3 +100,43 @@ const labels: Record<string, string> = {
   rightHip: 'Right thigh', rightKnee: 'Right knee', rightAnkle: 'Right foot',
 }
 export const boneLabel = (part: string) => part.startsWith('ik:') ? `${part.startsWith('ik:left') ? 'Left' : 'Right'} hand IK` : labels[part] ?? part
+
+/** Project the animated stance foot onto the ground; airborne swing feet keep their arc. */
+export function placeFeetOnGround(rig: CharacterRig, groundY = 0, swingHeight = .18, support: number | Partial<Record<'left' | 'right', number>> = 1) {
+  rig.group.updateWorldMatrix(true, true)
+  const scale = new THREE.Vector3()
+  rig.group.getWorldScale(scale)
+  for (const side of ['left', 'right'] as const) {
+    const hip = rig.bones[`${side}Hip`], knee = rig.bones[`${side}Knee`], ankle = rig.bones[`${side}Ankle`]
+    const weight = typeof support === 'number' ? support : support[side] ?? 0
+    const foot = ankle.getWorldPosition(new THREE.Vector3())
+    if (weight <= 0 || foot.y > groundY + swingHeight * scale.y) continue
+    const target = foot.clone()
+    target.y = groundY + FOOT_ANKLE_HEIGHT * scale.y
+    target.y += (foot.y - target.y) * (1 - weight)
+    const pole = rig.group.localToWorld(new THREE.Vector3(side === 'left' ? .085 : -.085, .5, .5))
+    solveTwoBone(hip, knee, ankle, target, pole)
+    const parentInverse = ankle.parent!.getWorldQuaternion(new THREE.Quaternion()).invert()
+    const flat = rig.group.getWorldQuaternion(new THREE.Quaternion())
+    ankle.quaternion.copy(parentInverse.multiply(flat))
+  }
+  rig.group.updateWorldMatrix(true, true)
+  rig.skeleton.update()
+}
+
+/** Bounded joint relaxation during a physical knockdown. The root arc is integrated by the host. */
+export function applyRagdollPose(rig: CharacterRig, fall: number) {
+  if (fall <= 0 || fall >= 3.2) return
+  const smooth = (value: number) => { const t = Math.max(0, Math.min(1, value)); return t * t * t * (t * (t * 6 - 15) + 10) }
+  const down = smooth(fall / .4)
+  const recover = smooth((fall - 2.35) / .85)
+  const weight = down * (1 - recover)
+  for (const side of ['left', 'right'] as const) {
+    rig.bones[`${side}Elbow`].quaternion.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), -.8 * weight))
+    rig.bones[`${side}Shoulder`].quaternion.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), (side === 'left' ? 1 : -1) * .5 * weight))
+    rig.bones[`${side}Knee`].quaternion.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), .55 * weight))
+  }
+  rig.bones.neck.quaternion.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), .22 * weight))
+  rig.bones.hips.position.y -= .08 * weight
+  rig.skeleton.update()
+}

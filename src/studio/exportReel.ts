@@ -5,12 +5,20 @@ import * as player from '../app/player'
 import { useStore } from '../state/store'
 import { clock } from '../cinematic/clock'
 import { cceFrame } from '../cce/runtime'
+import { AudioManager } from '../audio/AudioManager.ts'
+import { EPISODE } from '../story/catalog'
 
 export type ReelSize = '720' | '1080' | '720-landscape' | '1080-landscape'
-export interface ReelOptions { start: number; end: number; size: ReelSize; onProgress?: (done: number, total: number) => void; signal?: AbortSignal }
+export interface ReelOptions { start: number; end: number; size: ReelSize; silent?: boolean; onProgress?: (done: number, total: number) => void; signal?: AbortSignal }
 export interface ReelResult { url: string; file: string; frames: number; duration: number; silent: boolean }
 
 const nextFrame = () => new Promise<void>((resolve) => requestAnimationFrame(() => resolve()))
+const wavBytes = (blob: Blob) => new Promise<string>((resolve, reject) => {
+  const reader = new FileReader()
+  reader.onerror = () => reject(reader.error)
+  reader.onload = () => resolve(String(reader.result).split(',')[1])
+  reader.readAsDataURL(blob)
+})
 function dimensions(size: ReelSize) {
   return size === '1080' ? [1080, 1920] : size === '720' ? [720, 1280] : size === '1080-landscape' ? [1920, 1080] : [1280, 720]
 }
@@ -18,7 +26,7 @@ function fit(ctx: CanvasRenderingContext2D, text: string, max: number, width: nu
   let size = max
   while (ctx.measureText(text).width > width && size > 18) { size -= 2; ctx.font = `600 ${size}px system-ui` }
 }
-function overlay(ctx: CanvasRenderingContext2D, w: number, h: number, marker: string | null, t: number, duration: number, endCard: boolean) {
+export function overlay(ctx: CanvasRenderingContext2D, w: number, h: number, marker: string | null, t: number, duration: number, endCard: boolean) {
   const caption = useStore.getState().caption
   ctx.fillStyle = `rgba(0,0,0,${Math.max(useStore.getState().blackout, cceFrame.blackout)})`
   ctx.fillRect(0, 0, w, h)
@@ -45,7 +53,9 @@ function overlay(ctx: CanvasRenderingContext2D, w: number, h: number, marker: st
   }
   if (useStore.getState().showTitle) {
     ctx.fillStyle = '#ddd3be'; ctx.textAlign = 'center'; ctx.font = `600 ${Math.round(w / 22)}px "Cormorant Garamond", Georgia, serif`
-    ctx.fillText('KAALI RAAT', w / 2, h * .42)
+    ctx.fillText(EPISODE.title, w / 2, h * .42)
+    ctx.font = `500 ${Math.round(w / 45)}px system-ui`; ctx.fillStyle = '#b8b09f'
+    ctx.fillText(EPISODE.subtitle, w / 2, h * .465, w * .9)
   }
 }
 function blob(canvas: HTMLCanvasElement) {
@@ -74,6 +84,7 @@ export async function exportReel(cfg: SceneConfig, lines: Line[], options: ReelO
   state.setDpr(width / state.size.width)
   await nextFrame(); await nextFrame()
   try {
+    AudioManager.startFoleyCapture()
     for (let i = 0; i < total; i++) {
       if (options.signal?.aborted) throw new DOMException('Export cancelled.', 'AbortError')
       const t = options.start + i / 30
@@ -88,13 +99,16 @@ export async function exportReel(cfg: SceneConfig, lines: Line[], options: ReelO
       options.onProgress?.(i + 1, total)
       await nextFrame()
     }
-    const response = await fetch(`/__reel/encode?job=${job}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ job, sceneId: cfg.sceneId, frames: total, width, height, fps: 30, reference: !!cfg.props?.referenceStudy || !!cfg.props?.world?.image?.observation?.projection?.photoUrl }) })
+    const foley = AudioManager.finishFoleyCapture()
+    const audio = await (await import('../audio/sceneMix')).renderSceneAudio(cfg, lines, { ...options, foley })
+    const response = await fetch(`/__reel/encode?job=${job}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ job, sceneId: cfg.sceneId, frames: total, width, height, fps: 30, reference: !!cfg.props?.referenceStudy || !!cfg.props?.world?.image?.observation?.projection?.photoUrl, audio: audio ? await wavBytes(audio.blob) : undefined, audioPeak: audio?.peak }) })
     if (!response.ok) throw new Error(await response.text())
     return (await response.json()) as ReelResult
   } catch (error) {
     await fetch(`/__reel/cancel?job=${encodeURIComponent(job)}`, { method: 'POST' }).catch(() => undefined)
     throw error
   } finally {
+    AudioManager.finishFoleyCapture()
     state.setDpr(originalDpr)
     player.previewScene(cfg, originalTime, lines)
     player.setPaused(true)

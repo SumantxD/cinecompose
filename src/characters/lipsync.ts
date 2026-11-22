@@ -1,4 +1,3 @@
-import { LighterSync } from 'lighter-sync'
 import type { FaceSpeech } from './facial.ts'
 
 export const VISEME_SHAPES = ['rest', 'aa', 'ee', 'ih', 'oh', 'oo', 'fv', 'mbp', 'lth', 'wq'] as const
@@ -139,6 +138,7 @@ export class DialogueController {
       try {
         if (savedTimeline && validTimeline(savedTimeline) && Math.abs(savedTimeline.duration - decoded.duration) < .05) this.timeline = savedTimeline
         else {
+          const { LighterSync } = await import('lighter-sync')
           const engine = new LighterSync({ mode: 'full' })
           const frames = await engine.prepare(decoded, transcript)
           if (request !== this.request) { await context.close(); return }

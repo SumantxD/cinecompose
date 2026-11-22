@@ -1,7 +1,7 @@
 import * as THREE from 'three'
 import { createCharacterRig, type CharacterRig } from './rig.ts'
-import { DEFAULT_MOTION } from './types.ts'
-import { solveTwoBone } from './pose.ts'
+import { DEFAULT_MOTION, FOOT_ANKLE_HEIGHT } from './types.ts'
+import { solveTwoBone, placeFeetOnGround } from './pose.ts'
 import type { CharacterClip } from './types.ts'
 
 const ALIASES: Record<string, string[]> = {
@@ -44,6 +44,7 @@ const CHAIN: [string, string, string][] = [
 interface RetargetOptions {
   target?: CharacterRig
   inPlace?: boolean
+  grounded?: boolean
   loop?: boolean
   id?: string
   name?: string
@@ -63,12 +64,12 @@ export function retargetCharacterClip(source: THREE.Object3D, input: THREE.Anima
   const world = new Map<string, THREE.Vector3>(), tracks: CharacterClip['tracks'] = {}
   const sourceHips: THREE.Vector3[] = [], floorSamples: number[] = []
   const p = (part: string) => world.get(part)!
-  const at = (time: number) => {
-    action.reset().play(); action.time = options.loop !== false && time >= input.duration ? 0 : time
+  const at = (time: number, wrap = true) => {
+    action.reset().play(); action.time = wrap && options.loop !== false && time >= input.duration ? 0 : time
     mixer.update(0); source.updateMatrixWorld(true)
   }
   const snapshot = (time: number) => {
-    at(time)
+    at(time, false)
     for (const name of ['hips', 'leftAnkle', 'rightAnkle']) {
       const position = joints.get(name)!.getWorldPosition(new THREE.Vector3())
       if (!Number.isFinite(position.x + position.y + position.z)) throw new Error('Animation contains invalid joint positions')
@@ -83,7 +84,7 @@ export function retargetCharacterClip(source: THREE.Object3D, input: THREE.Anima
   const hipHeight = restHipHeight
   if (hipHeight < 0.01) throw new Error('Could not measure the bind-pose hip height')
   const scale = rig.rest.hips.position.y / hipHeight
-  const floor = Math.min(...floorSamples) * scale, shift = inPlace ? 0.08 - floor : 0
+  const floor = Math.min(...floorSamples) * scale, shift = inPlace ? FOOT_ANKLE_HEIGHT - floor : 0
   for (const [name, bone] of Object.entries(rig.bones)) {
     bone.position.copy(rig.rest[name].position)
     bone.quaternion.copy(rig.rest[name].quaternion)
@@ -127,8 +128,10 @@ export function retargetCharacterClip(source: THREE.Object3D, input: THREE.Anima
     if (inPlace) for (const side of ['left', 'right'] as const) {
       const legScale = (rig.bones[`${side}Knee`].position.length() + rig.bones[`${side}Ankle`].position.length()) / (joints.get(`${side}Knee`)!.position.length() + joints.get(`${side}Ankle`)!.position.length())
       const hip = rig.bones.hips.getWorldPosition(new THREE.Vector3())
-      const anchor = p(`${side}Ankle`).clone().sub(sourceHips[frame]).multiplyScalar(legScale).add(hip)
-      const knee = p(`${side}Knee`).clone().sub(sourceHips[frame]).multiplyScalar(legScale).add(hip)
+      // Anchor to the hips sampled in this same frame. Using the pre-measured endpoint
+      // here would mix wrapped and unwrapped poses and corrupt the loop's last key.
+      const anchor = p(`${side}Ankle`).clone().sub(p('hips')).multiplyScalar(legScale).add(hip)
+      const knee = p(`${side}Knee`).clone().sub(p('hips')).multiplyScalar(legScale).add(hip)
       solveTwoBone(rig.bones[`${side}Hip`], rig.bones[`${side}Knee`], rig.bones[`${side}Ankle`], anchor, knee)
       rig.group.updateMatrixWorld(true)
       aim(`${side}Ankle`, `${side}Toe`, `${side}Ankle`)
@@ -137,6 +140,23 @@ export function retargetCharacterClip(source: THREE.Object3D, input: THREE.Anima
     rig.skinned.computeBoundingBox()
     const lowest = rig.bones.root.worldToLocal(rig.skinned.boundingBox.min.clone()).y
     if (lowest < .025) { rig.bones.hips.position.y += .025 - lowest; rig.group.updateMatrixWorld(true) }
+    if (options.inPlace && options.grounded) {
+      const stance = (['left', 'right'] as const)
+        .map(side => ({ hip: rig.bones[`${side}Hip`], knee: rig.bones[`${side}Knee`], ankle: rig.bones[`${side}Ankle`] }))
+        .sort((a, b) => a.ankle.getWorldPosition(new THREE.Vector3()).y - b.ankle.getWorldPosition(new THREE.Vector3()).y)[0]
+      const foot = stance.ankle.getWorldPosition(new THREE.Vector3())
+      const supportT = Math.max(0, Math.min(1, (foot.y - .24) / .16))
+      const support = 1 - supportT * supportT * supportT * (supportT * (supportT * 6 - 15) + 10)
+      if (support > 1e-5 && stance.hip.parent) {
+        const reach = foot.clone().setY(foot.y + (FOOT_ANKLE_HEIGHT - foot.y) * support).distanceTo(stance.hip.getWorldPosition(new THREE.Vector3()))
+        const legLength = stance.knee.position.length() + stance.ankle.position.length()
+        if (reach > legLength - .01) stance.hip.parent.position.y -= reach - legLength + .01
+        rig.group.updateMatrixWorld(true)
+        const side = stance.hip === rig.bones.leftHip ? 'left' : 'right'
+        placeFeetOnGround(rig, 0, Infinity, { [side]: support })
+        rig.group.updateMatrixWorld(true)
+      }
+    }
     for (const [name, bone] of Object.entries(rig.bones)) {
       if (!Number.isFinite(bone.quaternion.x + bone.quaternion.y + bone.quaternion.z + bone.quaternion.w + bone.position.x + bone.position.y + bone.position.z)) throw new Error('Retargeting produced invalid transforms')
       tracks[name].rotation!.push({ t: time, q: bone.quaternion.toArray() })

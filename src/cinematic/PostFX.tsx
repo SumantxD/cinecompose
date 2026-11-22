@@ -1,4 +1,4 @@
-import { useMemo, useEffect } from 'react'
+import { useMemo, useEffect, useRef, useSyncExternalStore } from 'react'
 import { useFrame, useThree } from '@react-three/fiber'
 import {
   EffectComposer, Bloom, Noise, Vignette, HueSaturation, BrightnessContrast,
@@ -12,6 +12,8 @@ import * as player from '../app/player'
 import { cam } from './timeline'
 import { applyShadowBudget, applyTextureQuality, resolveRenderSettings } from './rendering'
 import type { RenderSettings } from './types'
+import type { DepthOfFieldEffect } from 'postprocessing'
+import { characterRuntime, characterFocusVersion, subscribeCharacterFocus } from './CharacterCameraRig'
 import { RenderProbe } from '../studio/RenderProbe'
 
 /** Series exposure; scenes scale it with `lighting.exposure`. Tuned against scripts/analyze-video.sh targets. */
@@ -37,6 +39,18 @@ function ResourceQuality({ settings }: { settings: RenderSettings }) {
     return () => window.clearInterval(interval)
   }, [scene, gl, settings.shadows, settings.shadowMapSize, settings.textureAnisotropy])
   return null
+}
+
+function CharacterFocus() {
+  const enabled = useSyncExternalStore(subscribeCharacterFocus, characterFocusVersion)
+  const effect = useRef<DepthOfFieldEffect>(null)
+  useFrame(() => {
+    if (!effect.current || !enabled) return
+    effect.current.target = characterRuntime.focusPoint
+    effect.current.cocMaterial.focusRange = characterRuntime.focusRange
+    effect.current.bokehScale = Math.min(2.4, 1.35 * 2.8 / characterRuntime.aperture)
+  })
+  return enabled ? <DepthOfField ref={effect} resolutionScale={.5} focusDistance={3} focusRange={characterRuntime.focusRange} bokehScale={1.1} /> : null
 }
 
 /** The series grade stays unchanged for scenes without a rendering block. Opt-in controls affect the film preview/export. */
@@ -68,6 +82,7 @@ export function PostFX() {
       {settings.ao.enabled && <N8AO quality={settings.ao.quality} aoRadius={settings.ao.radius} intensity={settings.ao.intensity} halfRes={settings.ao.halfRes} />}
       {bloom && <Bloom mipmapBlur luminanceThreshold={settings.bloom.threshold} luminanceSmoothing={0.2} intensity={settings.bloom.intensity} />}
       {settings.dof.enabled && <DepthOfField focusDistance={settings.dof.focusDistance} focalLength={settings.dof.focalLength} bokehScale={settings.dof.bokeh * (2.8 / settings.dof.fStop)} />}
+      <CharacterFocus />
       {(settings.chromatic.enabled || !!player.scene.props?.cce?.clips.length) && <ChromaticAberration offset={chromaticOffset} />}
       {settings.godRays.enabled && <GodRays sun={sun} density={settings.godRays.density} decay={settings.godRays.decay} opacity={settings.godRays.intensity} clampMax={1.2} samples={32} />}
       <HueSaturation saturation={settings.grade.saturation} />

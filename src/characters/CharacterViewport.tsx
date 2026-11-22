@@ -9,19 +9,26 @@ import { samplePositionKeys, fitPoseCamera } from './pose.ts'
 import { exportCharacterGLB } from './export.ts'
 import type { CharacterClip, IKTarget } from './types.ts'
 import { freeDolly, touchDollyPan } from '../studio/navigation.ts'
+import { RouteScene } from './RoutePanel.tsx'
+import { CrowdScene } from './CrowdPanel.tsx'
+import { HorrorAIWorld } from './HorrorAIPanel.tsx'
+import type { CrowdState } from './crowd.ts'
+import { useHorrorAI } from './horrorAIStore.ts'
 
 export type CharacterPart = 'root' | string
-interface Props { controller: CharacterController; selected: CharacterPart; mode: 'rotate' | 'translate'; joints: boolean; faceMode?: boolean; onSelect: (part: string) => void; onCamera: (camera: THREE.Camera) => void; preview?: CharacterClip; onFinish?: (finished: boolean) => void; onTogglePlayback?: () => void; onPoseValues?: (key: string, values: number[]) => void }
+interface Props { controller: CharacterController; selected: CharacterPart; mode: 'rotate' | 'translate'; joints: boolean; faceMode?: boolean; route?: boolean; crowd?: boolean; horror?: boolean; onSelect: (part: string) => void; onCamera: (camera: THREE.Camera) => void; onStatus?: (status: string) => void; preview?: CharacterClip; onFinish?: (finished: boolean) => void; onTogglePlayback?: () => void; onPoseValues?: (key: string, values: number[]) => void }
 const HANDS: IKTarget[] = ['leftHand', 'rightHand']
 
-function BodyViewport({ controller, selected, mode, joints, faceMode = false, onSelect, onCamera, preview, onFinish, onTogglePlayback, onPoseValues }: Props) {
+function BodyViewport({ controller, selected, mode, joints, faceMode = false, route = false, crowd = false, horror = false, onSelect, onCamera, onStatus, preview, onFinish, onTogglePlayback, onPoseValues }: Props) {
   const camera = useThree((state) => state.camera)
   const gl = useThree((state) => state.gl)
   const getScene = useThree((state) => state.get)
   const rig = controller.rig
   const orbit = useRef<OrbitImpl | null>(null)
   const faceViewBackup = useRef<{ position: THREE.Vector3; target: THREE.Vector3; fov: number } | null>(null)
+  const routeViewBackup = useRef<{ position: THREE.Vector3; target: THREE.Vector3; fov: number } | null>(null)
   const transform = useRef<TransformImpl | null>(null)
+  const horrorSnapshot = useRef<CrowdState | null>(null)
   const activeAxis = () => (transform.current as unknown as { axis: string | null } | null)?.axis
   const pick = (event: ThreeEvent<PointerEvent>, part: string) => {
     event.stopPropagation()
@@ -48,10 +55,25 @@ function BodyViewport({ controller, selected, mode, joints, faceMode = false, on
   useEffect(() => {
     onCamera(camera)
     if (import.meta.env.DEV) (window as unknown as { characterLab: unknown }).characterLab = {
-      controller, rig, store: useCharacter, r3f: getScene(), THREE,
+      controller, rig, store: useCharacter, horrorAI: useHorrorAI, r3f: getScene(), THREE,
       export: () => exportCharacterGLB(rig, activeClip(), { cameraPosition: camera.position.clone() }),
     }
   }, [camera, controller, getScene, onCamera, rig])
+
+  useEffect(() => {
+    const perspective = camera as THREE.PerspectiveCamera, control = orbit.current
+    if (route || crowd || horror) {
+      routeViewBackup.current ??= { position: camera.position.clone(), target: control?.target.clone() ?? new THREE.Vector3(0, .92, 0), fov: perspective.fov }
+      camera.position.set(crowd || horror ? 8.5 : 6.5, crowd || horror ? 8 : 6, crowd || horror ? 9.5 : 7.5)
+      perspective.fov = 42; camera.updateProjectionMatrix()
+    } else if (routeViewBackup.current) {
+      camera.position.copy(routeViewBackup.current.position)
+      perspective.fov = routeViewBackup.current.fov; camera.updateProjectionMatrix()
+      if (control) control.target.copy(routeViewBackup.current.target)
+      routeViewBackup.current = null
+    }
+    control?.update()
+  }, [route, crowd, horror, camera])
 
   useEffect(() => {
     const dom = gl.domElement
@@ -131,10 +153,15 @@ function BodyViewport({ controller, selected, mode, joints, faceMode = false, on
       const control = orbit.current
       if (!control) return
       if (event.code === 'Home') {
-        faceViewBackup.current = null
-        const overview = fitPoseCamera(rig, camera as THREE.PerspectiveCamera)
-        camera.position.copy(overview.position)
-        control.target.copy(overview.target)
+        if (route || crowd || horror) {
+          camera.position.set(crowd || horror ? 8.5 : 6.5, crowd || horror ? 8 : 6, crowd || horror ? 9.5 : 7.5)
+          control?.target.set(0, .6, 0)
+        } else {
+          faceViewBackup.current = null
+          const overview = fitPoseCamera(rig, camera as THREE.PerspectiveCamera)
+          camera.position.copy(overview.position)
+          control?.target.copy(overview.target)
+        }
       }
       if (event.code === 'KeyF') {
         const object = faceMode ? rig.bones.head : selected.startsWith('ik:') ? targetGroups[selected.slice(3) as IKTarget] : controller.rig.bones[selected]
@@ -156,6 +183,10 @@ function BodyViewport({ controller, selected, mode, joints, faceMode = false, on
   }, [camera, controller, gl, selected, targetGroups, faceMode])
 
   useFrame(({ camera }, delta) => {
+    if (route || crowd || horror) return
+    rig.group.position.set(0, 0, 0)
+    rig.group.rotation.set(0, 0, 0)
+    rig.group.scale.setScalar(1)
     const state = useCharacter.getState(), clip = activeClip()
     let time = state.time
     const facePreview = !!preview?.source?.id.startsWith('face-')
@@ -232,7 +263,7 @@ function BodyViewport({ controller, selected, mode, joints, faceMode = false, on
   const isIK = selected.startsWith('ik:')
   const object = isIK ? targetGroups[selected.slice(3) as IKTarget] : rig.bones[selected]
   useEffect(() => {
-    if (faceMode || !faceViewBackup.current) return
+    if (faceMode || route || crowd || horror || !faceViewBackup.current) return
     camera.position.copy(faceViewBackup.current.position)
     if (camera instanceof THREE.PerspectiveCamera) camera.fov = faceViewBackup.current.fov
     camera.updateProjectionMatrix()
@@ -241,7 +272,7 @@ function BodyViewport({ controller, selected, mode, joints, faceMode = false, on
       orbit.current.update()
     }
     faceViewBackup.current = null
-  }, [camera, controller, faceMode, rig])
+  }, [camera, controller, faceMode, route, rig])
   const gazeDriven = selected === 'head' && ['camera', 'target'].includes(clip.motion.gaze)
   return <>
     <color attach="background" args={['#111a22']} />
@@ -251,10 +282,10 @@ function BodyViewport({ controller, selected, mode, joints, faceMode = false, on
     <directionalLight position={[2, 2, 5]} intensity={1.1} color="#c8d4d8" />
     <directionalLight position={[3, 2, -4]} intensity={1.5} color="#829eb8" />
     <mesh rotation-x={-Math.PI / 2} receiveShadow>
-      <circleGeometry args={[6, 64]} />
-      <meshStandardMaterial color="#19242e" roughness={0.94} />
+      {(route || crowd || horror) ? <planeGeometry args={[crowd || horror ? 16 : 10, crowd || horror ? 16 : 16]} /> : <circleGeometry args={[6, 64]} />}
+      <meshStandardMaterial color={route || crowd || horror ? '#23312b' : '#19242e'} roughness={0.94} />
     </mesh>
-    <primitive object={rig.group} onPointerDown={selectBody} />
+    <primitive object={rig.group} onPointerDown={route || crowd || horror ? undefined : selectBody} />
     {joints && Object.entries(rig.bones).map(([name]) => <group key={name} ref={node => { markers.current[name] = node }}>
       <mesh renderOrder={20} onPointerDown={(event) => pick(event, name)}>
         <sphereGeometry args={[selected === name ? 0.028 : 0.018, 10, 8]} />
@@ -273,7 +304,7 @@ function BodyViewport({ controller, selected, mode, joints, faceMode = false, on
         </mesh>
       </primitive>)}
     </primitive>, rig.bones.root)}
-    {!faceMode && !preview && object && !gazeDriven && (!isIK || clip.motion.reach?.[selected.slice(3) as IKTarget]) && <TransformControls ref={transform} object={object} mode={isIK ? 'translate' : mode} space={isIK ? 'world' : 'local'} size={0.75}
+    {!route && !crowd && !horror && !faceMode && !preview && object && !gazeDriven && (!isIK || clip.motion.reach?.[selected.slice(3) as IKTarget]) && <TransformControls ref={transform} object={object} mode={isIK ? 'translate' : mode} space={isIK ? 'world' : 'local'} size={0.75}
       onMouseDown={() => { controller.stopClip(useCharacter.getState().time); useCharacter.getState().begin(); useCharacter.setState({ playing: false }); dragging.current = true; if (orbit.current) orbit.current.enabled = false }}
       onMouseUp={() => { dragging.current = false; if (orbit.current) orbit.current.enabled = true }}
       onObjectChange={() => {
@@ -284,6 +315,9 @@ function BodyViewport({ controller, selected, mode, joints, faceMode = false, on
         else keyRotation(time, selected, object.quaternion.toArray())
       }}
     />}
+    <RouteScene controller={controller} active={route} onStatus={onStatus} onDrag={isDragging => { dragging.current = isDragging; if (orbit.current) orbit.current.enabled = !isDragging }} />
+    <CrowdScene controller={controller} active={crowd} onStatus={onStatus} />
+    <HorrorAIWorld controller={controller} active={horror} snapshot={horrorSnapshot} onStatus={onStatus} />
     <OrbitControls ref={orbit} makeDefault domElement={gl.domElement} target={[0, 0.92, 0]} enableDamping={false} enableZoom enablePan screenSpacePanning />
   </>
 }

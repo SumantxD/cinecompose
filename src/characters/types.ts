@@ -2,6 +2,9 @@ import { validFaceSettings } from './facial.ts'
 import type { FaceSettings } from './facial.ts'
 
 export type Vec3 = [number, number, number]
+
+/** Ankle pivot height that puts the procedural boot sole at ground level. */
+export const FOOT_ANKLE_HEIGHT = .107
 export type QuaternionValue = [number, number, number, number]
 export type IKTarget = 'leftHand' | 'rightHand'
 
@@ -53,6 +56,11 @@ export interface AnimationContext {
   groundY?: number
   clip?: CharacterClip
   clipTime?: number
+  previousClip?: CharacterClip
+  previousClipTime?: number
+  blend?: number
+  /** Constrain near-ground feet on the actual animated skeleton after clip evaluation. */
+  footPlacement?: { groundY?: number; swingHeight?: number }
   paused?: boolean
   transitionSeconds?: number
 }

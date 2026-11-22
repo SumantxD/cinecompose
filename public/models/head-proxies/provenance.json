@@ -1,0 +1,100 @@
+{
+  "asset": "public/models/head-proxies/house-hair.glb",
+  "application": "THE HOUSE THAT CHOOSES film and application, not a standalone stock-asset pack",
+  "author": "Quaternius",
+  "pack": "Ultimate Animated Character Pack",
+  "packUrl": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+  "sourceFolder": "https://drive.google.com/drive/folders/1sNi1AfenfPRrvRt5yfaj5QMMd6KKcUJ5?usp=sharing",
+  "license": "QAL-1.0",
+  "licenseUrl": "https://quaternius.com/license.html",
+  "licensingNote": "The pack page also labels this release CC0. Current QAL explicitly permits original/modified assets inside a distributed completed film, game or application, while forbidding redistribution as a standalone stock asset/pack. This file is incorporated into the film application.",
+  "construction": "Extract Hair-material primitives, preserve global source-transform orientation, remove skin bindings, normalize width and top in the existing normalized actor-head coordinates, replace material with rough matte shading.",
+  "height": "The source body/head is discarded. Existing House head sizes, head scales and head poses remain in charge, including the children.",
+  "licenseChecked": "2026-11-22",
+  "sha256": "25d6420f612a8862b2b96dd1b529196003786d29d43010d76531297b2b289a9c",
+  "vertices": 5230,
+  "triangles": 4420,
+  "styles": [
+    {
+      "role": "player",
+      "sourceFile": "Casual_Male.gltf",
+      "sourceFileId": "1rrj82IYNaSWj5ySxR6fW9oojyHFiW7_r",
+      "sourceSha256": "db66b2424af60d7799760795ca63c8a5be1c8af64e9f134217f0a3ff9e405379",
+      "sourceSize": [
+        1.1764290630817413,
+        1.1082909107208252,
+        1.348227322101593
+      ],
+      "vertices": 1082,
+      "triangles": 920,
+      "normalizedBounds": {
+        "width": 0.224,
+        "topY": 0.197
+      },
+      "simplification": 0.22,
+      "materialSelection": "Hair",
+      "omitted": "Body, head, face, skeleton, animation, source textures and all other materials"
+    },
+    {
+      "role": "mother",
+      "sourceFile": "Casual2_Female.gltf",
+      "sourceFileId": "1ou-CadwWpR_ita6L96e169IrVUFCqWBN",
+      "sourceSha256": "b614bfe01ae69e0d9dfdfb6ff74fb53abfcc32be59858a9b89fb05ffd3062324",
+      "sourceSize": [
+        1.2272025346755981,
+        1.626210331916809,
+        1.480763852596283
+      ],
+      "vertices": 1200,
+      "triangles": 984,
+      "normalizedBounds": {
+        "width": 0.224,
+        "topY": 0.197
+      },
+      "simplification": 0.22,
+      "materialSelection": "Hair",
+      "omitted": "Body, head, face, skeleton, animation, source textures and all other materials"
+    },
+    {
+      "role": "girl",
+      "sourceFile": "Casual3_Female.gltf",
+      "sourceFileId": "1fjKYtYFGqBsfgCwRxRc3Zp4blfxXFSRu",
+      "sourceSha256": "75cb6d7fa20674cb6b1dc3ad4e3c6d0d1de03f0128817ba60dcc4fad4ca008a2",
+      "sourceSize": [
+        1.2051565647125244,
+        1.2340433597564697,
+        1.3891392350196838
+      ],
+      "vertices": 1606,
+      "triangles": 1366,
+      "normalizedBounds": {
+        "width": 0.224,
+        "topY": 0.197
+      },
+      "simplification": 0.22,
+      "materialSelection": "Hair",
+      "omitted": "Body, head, face, skeleton, animation, source textures and all other materials"
+    },
+    {
+      "role": "boy",
+      "sourceFile": "Ninja_Male_Hair.gltf",
+      "sourceFileId": "1EAtWWv16jy0mZc_31sq2OlwOpuEZLbSk",
+      "sourceSha256": "f7c55a17f858bfbecd0006d531840d7c2447ec37b4b40845a7561f75f5b69cd7",
+      "sourceSize": [
+        1.1838598847389221,
+        1.230116844177246,
+        1.1604397892951965
+      ],
+      "vertices": 1342,
+      "triangles": 1150,
+      "normalizedBounds": {
+        "width": 0.224,
+        "topY": 0.197
+      },
+      "simplification": 0.22,
+      "materialSelection": "Hair",
+      "omitted": "Body, head, face, skeleton, animation, source textures and all other materials"
+    }
+  ],
+  "subjectiveArtApproval": false
+}

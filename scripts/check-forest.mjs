@@ -14,12 +14,22 @@ const provenance = JSON.parse(fs.readFileSync('public/models/forest/provenance.j
 const credits = fs.readFileSync('public/CREDITS.md', 'utf8')
 for (const [id, source] of Object.entries(SCENE_MODELS)) {
   const { bytes, json } = glb(`public${source.file}`)
-  const record = provenance.models[id]
-  assert.equal(source.license, 'CC0-1.0')
-  assert.equal(record.license, 'CC0 1.0')
-  assert.equal(record.source, source.source)
-  assert.equal(createHash('sha256').update(bytes).digest('hex'), record.sha256, `${id}: provenance hash mismatch`)
-  assert(credits.includes(source.file.slice(1)), `${id}: credit is required`)
+  if (id === 'house_hair') continue // Separate asset/license check: scripts/check-house-hair.mjs
+  if (id === 'house_family') {
+    const record = JSON.parse(fs.readFileSync('public/models/house/provenance.json', 'utf8'))
+    assert.equal(source.license, 'CC-BY-4.0')
+    assert.equal(record.licenseUrl, 'https://creativecommons.org/licenses/by/4.0/')
+    assert(record.credit.includes('vinish.dev') && record.credit.includes('CC BY 4.0'))
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), record.sha256)
+    assert(credits.includes(source.file.slice(1)) && credits.includes('Family House') && credits.includes('CC BY 4.0'))
+  } else {
+    const record = provenance.models[id]
+    assert.equal(source.license, 'CC0-1.0')
+    assert.equal(record.license, 'CC0 1.0')
+    assert.equal(record.source, source.source)
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), record.sha256, `${id}: provenance hash mismatch`)
+    assert(credits.includes(source.file.slice(1)), `${id}: credit is required`)
+  }
   assert.equal(bytes.subarray(0, 4).toString(), 'glTF')
   assert.equal(json.asset.version, '2.0')
   const triangles = json.meshes.reduce((sum, mesh) => sum + mesh.primitives.reduce((n, p) => n + (json.accessors[p.indices] ?? json.accessors[p.attributes.POSITION]).count / 3, 0), 0)

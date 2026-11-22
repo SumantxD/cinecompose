@@ -112,7 +112,7 @@ export class AnimationLibrary {
           const input = source.animations.get(definition.sourceClip)
           if (!input) throw new Error(`Missing clip in source pack: ${definition.sourceClip}`)
           const clip = retargetCharacterClip(source.root.clone(true), input, {
-            inPlace: definition.category === 'Locomotion' || definition.id.includes('walk'), loop: definition.loop,
+            inPlace: definition.category === 'Locomotion' || definition.id.includes('walk'), grounded: definition.category === 'Locomotion' || definition.id.includes('walk'), loop: definition.loop,
           })
           return this.vary(clip, definition, options)
         }

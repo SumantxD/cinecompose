@@ -1,0 +1,63 @@
+{
+  "source": "Original project-owned procedural synthesis; no third-party recordings, samples or model weights.",
+  "renderer": "scripts/render-audio-design.mjs",
+  "sampleRate": 44100,
+  "channels": 2,
+  "format": "160 kbps MP3",
+  "files": [
+    {
+      "id": "road_score",
+      "file": "audio/design/road_score.mp3",
+      "seconds": 24,
+      "sourceRms": 0.17063,
+      "sha256": "9f0f6ee5e8a07846706114111176d5e5834328e44ce299905f0b14ad6d69f35f",
+      "bytes": 481220,
+      "seed": 1877
+    },
+    {
+      "id": "crossing_score",
+      "file": "audio/design/crossing_score.mp3",
+      "seconds": 24,
+      "sourceRms": 0.15651,
+      "sha256": "76d887489ad6af08dcaa4dde9b9db1a3ea948f044d35dfe5ce6b4ee723b4c945",
+      "bytes": 481220,
+      "seed": 1877
+    },
+    {
+      "id": "room_score",
+      "file": "audio/design/room_score.mp3",
+      "seconds": 18,
+      "sourceRms": 0.12301,
+      "sha256": "db294b32cfc5c950be98383fe92b87c4b6cb4d26c815cbd13c0307cc79e37cbe",
+      "bytes": 361579,
+      "seed": 1877
+    },
+    {
+      "id": "wood_creak",
+      "file": "audio/design/wood_creak.mp3",
+      "seconds": 2.7,
+      "sourceRms": 0.06753,
+      "sha256": "2d4668e7989245828d47e4e9e6fcba46f780bcf00f47db772cd91ee5d8d67562",
+      "bytes": 55424,
+      "seed": 1877
+    },
+    {
+      "id": "iron_creak",
+      "file": "audio/design/iron_creak.mp3",
+      "seconds": 3.1,
+      "sourceRms": 0.06737,
+      "sha256": "b6e2923dbca0410e53a2659bbf9d5779e9746ca29fbd54091ea3913b7de83a03",
+      "bytes": 63261,
+      "seed": 1877
+    },
+    {
+      "id": "breath_tense",
+      "file": "audio/design/breath_tense.mp3",
+      "seconds": 5.5,
+      "sourceRms": 0.17631,
+      "sha256": "c94c8eb52692e95bd38e3d57de1ffed2e571cc6d3b9390366654829b355cef0c",
+      "bytes": 111326,
+      "seed": 1877
+    }
+  ]
+}

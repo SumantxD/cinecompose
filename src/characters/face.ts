@@ -54,14 +54,15 @@ function mouthGeometry() {
   return geometry
 }
 
-export function createFacialFeatures(): FacialRig {
+export function createFacialFeatures(options?: { surfaceOffset?: number; skin?: string }): FacialRig {
   const group = new THREE.Group()
   group.name = 'facialFeatures'
+  group.position.z = options?.surfaceOffset ?? 0
   const white = new THREE.MeshStandardMaterial({ color: '#d0c9ba', roughness: 0.72 })
   const dark = new THREE.MeshStandardMaterial({ color: '#19181a', roughness: 0.68 })
   const hair = new THREE.MeshStandardMaterial({ color: '#16181b', roughness: 0.82 })
   const lips = new THREE.MeshStandardMaterial({ color: '#58392c', roughness: 0.86 })
-  const skin = new THREE.MeshStandardMaterial({ color: '#594033', roughness: 0.82 })
+  const skin = new THREE.MeshStandardMaterial({ color: new THREE.Color(options?.skin ?? '#594033').multiplyScalar(options?.skin ? .66 : 1), roughness: 0.82 })
   const teeth = new THREE.MeshStandardMaterial({ color: '#d8cdb9', roughness: 0.68, transparent: true })
   const tongue = new THREE.MeshStandardMaterial({ color: '#a46b71', roughness: 0.85, transparent: true })
   const tears = new THREE.MeshStandardMaterial({ color: '#87bbcc', roughness: 0.22, transparent: true, depthWrite: false })
@@ -71,7 +72,7 @@ export function createFacialFeatures(): FacialRig {
 
   const eyeGeometry = new THREE.SphereGeometry(0.014, 16, 10)
   const pupilGeometry = new THREE.CircleGeometry(0.0045, 14)
-  const pupils: THREE.Mesh[] = [], spirals: THREE.Mesh[] = [] = []
+  const pupils: THREE.Mesh[] = [], spirals: THREE.Mesh[] = []
   const spiralGeometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(Array.from({ length: 27 }, (_, index) => {
     const angle = index / 26 * Math.PI * 3.5, radius = .0003 + index / 26 * .0038
     return new THREE.Vector3(Math.cos(angle) * radius, Math.sin(angle) * radius, 0)

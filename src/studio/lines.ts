@@ -1,5 +1,5 @@
-import episode from '../story/episode-001.ink'
 import { StoryEngine, type Line } from '../story/StoryEngine'
+import { EPISODE } from '../story/catalog'
 
 // The Studio previews a scene with its real captions: walk the story (all branches) to the first beat
 // that plays this scene and take its lines. Cached per scene.
@@ -9,7 +9,7 @@ export function linesForScene(sceneId: string): Line[] {
   if (cache.has(sceneId)) return cache.get(sceneId)!
   let found: Line[] = []
   const walk = (picks: number[]): boolean => {
-    const e = new StoryEngine(episode)
+    const e = new StoryEngine(EPISODE.story)
     let i = 0
     for (let guard = 0; guard < 200; guard++) {
       const beat = e.next()

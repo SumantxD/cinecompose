@@ -1,0 +1,95 @@
+{
+  "key": "houses/family-house",
+  "url": "https://models.vinish.dev/houses/family-house.glb",
+  "file": "family-house.glb",
+  "title": "Family House",
+  "kind": "model",
+  "view": [
+    32,
+    14,
+    1
+  ],
+  "t": 0,
+  "bytes": 709140,
+  "tris": 7080,
+  "dims": "14.20 × 10.99 × 10.14 m (W × D × H)",
+  "label": "House",
+  "desc": "A two-storey family house with lap siding, black shutters, a gabled porch on two columns, a garage wing, a brick chimney and gutters.",
+  "credit": "\"Family House\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+  "link": "https://vinish.dev/free-3d-models/houses#family-house",
+  "sha256": "b0582892b058a72c0b6c3499ea05748f489211742f5dee9642f9692b76f596ae",
+  "receivedBytes": 709140,
+  "licenceChecked": "CC BY 4.0, explicitly stated in source catalogue and per-asset credit",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseAndAuthorRecordedBeforeAssetCommit": true,
+  "sourceCreditRecordedIn": "public/CREDITS.md",
+  "adaptation": "Original geometry; shared project materials/exposure only. No Blender or third-party geometry.",
+  "gltfNodes": [
+    {
+      "name": "Family_House"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Siding",
+      "hasBaseColourTexture": true
+    },
+    {
+      "name": "Brick_Red",
+      "hasBaseColourTexture": true
+    },
+    {
+      "name": "Shingles",
+      "hasBaseColourTexture": true
+    },
+    {
+      "name": "Concrete",
+      "hasBaseColourTexture": true
+    },
+    {
+      "name": "Stone_Trim",
+      "hasBaseColourTexture": true
+    },
+    {
+      "name": "Trim",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Fascia",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Soffit",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Glass",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Door_Red",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Shutter_Black",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Garage",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Gutter",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Brass",
+      "hasBaseColourTexture": false
+    },
+    {
+      "name": "Flue",
+      "hasBaseColourTexture": false
+    }
+  ],
+  "downloadDate": "2026-11-22"
+}

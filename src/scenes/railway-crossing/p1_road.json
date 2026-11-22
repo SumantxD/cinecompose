@@ -155,7 +155,7 @@
         "volume": 0.25
       }
     ],
-    "music": null
+    "music": "road_score"
   },
   "cues": [
     {
@@ -270,6 +270,12 @@
       "visible": true,
       "keep": true,
       "headYaw": 1
+    },
+    {
+      "at": 13.3,
+      "action": "sfx",
+      "sound": "breath_tense",
+      "volume": 0.55
     },
     {
       "at": 17.5,

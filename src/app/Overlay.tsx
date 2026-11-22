@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useStore } from '../state/store'
 import { AudioManager } from '../audio/AudioManager'
 import * as player from './player'
+import { EPISODE } from '../story/catalog'
 import { ChoreographyOverlay } from '../components/ChoreographyOverlay'
 
 const params = new URLSearchParams(location.search)
@@ -11,14 +12,27 @@ const START = params.get('start') ?? undefined
 AudioManager.mute(true) // Sound is opt-in; also silence a live page when this module reloads.
 export const audioReady = params.has('characters') ? Promise.resolve() : AudioManager.init()
 
+const HOUSE_HOOKS = new Set(['run_with_photograph', 'return_to_mother'])
+export function saveNextEpisodeHook() {
+  if (!EPISODE.hookStorageKey) return false
+  const hook = useStore.getState().flags.next_episode
+  if (typeof hook !== 'string' || !HOUSE_HOOKS.has(hook)) return false
+  try { localStorage.setItem(EPISODE.hookStorageKey, hook); return true } catch { return false }
+}
+
 function Gate() {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(false)
+  const subtitle = EPISODE.id === 'house-in-rain' ? 'THE HOUSE THAT CHOOSES · The House in the Rain' : 'हेडफ़ोन लगाइए। बत्ती बुझाइए।'
   const begin = async (fromBeginning: boolean) => {
     setLoading(true)
     setError(false)
     try {
       await audioReady
+      if (EPISODE.startWithSound) {
+        AudioManager.mute(false)
+        useStore.getState().set({ muted: false })
+      }
       player.start(fromBeginning ? undefined : START)
     } catch (error) {
       console.error('Chapter could not start', error)
@@ -27,10 +41,10 @@ function Gate() {
     }
   }
   return (
-    <button className="gate" onClick={() => begin(error)} disabled={loading} aria-label="Enter KAALI RAAT episode 1">
-      <span className="gate-hint">Headphones. Lights off.</span>
-      <span className="gate-hint hi">हेडफ़ोन लगाइए। बत्ती बुझाइए।</span>
-      <span className="gate-cta">{loading ? '…' : error ? 'Start over' : 'Tap to begin'}</span>
+    <button className="gate" onClick={() => begin(error)} disabled={loading} aria-label={`Enter ${EPISODE.title}`}>
+      <span className="gate-hint">{EPISODE.gateLabel}</span>
+      <span className="gate-hint hi">{subtitle}</span>
+      <span className="gate-cta">{loading ? '…' : error ? 'Start over' : EPISODE.startWithSound ? 'Play with sound' : 'Tap to begin'}</span>
       {error && <span className="gate-hint" role="alert">This chapter could not start.</span>}
     </button>
   )
@@ -58,7 +72,7 @@ function Choices() {
 function Dead() {
   const { epitaph, canRetry } = useStore()
   useEffect(() => {
-    const t = setTimeout(() => AudioManager.sfx('anklets', 0.25, [-6, 0.2, -10]), 1800)
+    const t = setTimeout(() => AudioManager.sfx(EPISODE.deathSound, 0.25, [-6, 0.2, -10]), 1800)
     return () => clearTimeout(t)
   }, [])
   return (
@@ -68,7 +82,7 @@ function Dead() {
           <span key={i} style={{ animationDelay: `${1.2 + i * 0.16 + (i % 3) * 0.07}s` }}>{ch === ' ' ? '\u00a0' : ch}</span>
         ))}
       </h2>
-      <p className="died-hi" lang="hi">तुम मर चुके हो</p>
+      {EPISODE.id === 'kaali-raat-episode-1' && <p className="died-hi" lang="hi">तुम मर चुके हो</p>}
       {epitaph && <p className="epitaph">{epitaph}</p>}
       <div className="dead-options">
         {canRetry && <button className="choice" onClick={player.retry}>Return to the last decision</button>}
@@ -79,9 +93,12 @@ function Dead() {
 }
 
 function Ended() {
+  const [saved, setSaved] = useState(() => EPISODE.id !== 'house-in-rain' || saveNextEpisodeHook())
+  useEffect(() => { if (!saved) setSaved(saveNextEpisodeHook()) }, [saved])
   return (
     <div className="ended">
-      <button className="choice" onClick={() => player.start(START)}>Watch again</button>
+      <p className="gate-hint">{EPISODE.id === 'house-in-rain' ? (saved ? 'Your choice is saved on this device for Episode 2. That episode has not been made yet.' : 'Hook selected for this session. Episode 2 has not been made yet.') : ''}</p>
+      <button className="choice" onClick={() => player.start(START)}>{EPISODE.replay}</button>
     </div>
   )
 }
@@ -100,8 +117,8 @@ export function Overlay() {
       <div className="blackout" style={{ opacity: blackout }} />
       <ChoreographyOverlay />
       <div className={`title ${showTitle ? 'on' : ''}`} aria-hidden={!showTitle}>
-        <h1>KAALI RAAT</h1>
-        <p>The Road That Remembers</p>
+        <h1>{EPISODE.title}</h1>
+        <p>{EPISODE.subtitle}</p>
       </div>
       {caption && (
         <p key={caption.text} className={`caption sp-${caption.speaker.toLowerCase()}`} aria-live="polite">

@@ -30,7 +30,7 @@ export interface StudioState {
   gizmoDragging: boolean
   view: ViewMode
   aspect: '9:16' | '16:9'
-  panelTab: 'scene' | 'render' | 'world' | 'fx' | 'choreography'
+  panelTab: 'scene' | 'face' | 'audio' | 'render' | 'world' | 'fx' | 'choreography'
   /** Live renderer telemetry for the render panel. Editor-only; not visual clock state. */
   metrics?: { fps: number; calls: number; triangles: number; textures: number; geometries: number; programs: number }
   sel: Selection
@@ -53,7 +53,7 @@ export interface StudioState {
 const KEY = 'kr-studio'
 const remembered = (() => {
   try {
-    return JSON.parse(sessionStorage.getItem(KEY) ?? '{}') as { sceneId?: string; t?: number; aspect?: '9:16' | '16:9'; panelTab?: 'scene' | 'render' | 'world' | 'fx' | 'choreography' }
+    return JSON.parse(sessionStorage.getItem(KEY) ?? '{}') as { sceneId?: string; t?: number; aspect?: '9:16' | '16:9'; panelTab?: 'scene' | 'face' | 'audio' | 'render' | 'world' | 'fx' | 'choreography' }
   } catch {
     return {}
   }
@@ -95,7 +95,7 @@ export const useStudio = create<StudioState>((set, get) => ({
   gizmoDragging: false,
   view: 'orbit',
   aspect: remembered.aspect ?? '9:16',
-  panelTab: remembered.panelTab && ['scene', 'render', 'world', 'fx', 'choreography'].includes(remembered.panelTab) ? remembered.panelTab : 'scene',
+  panelTab: new URLSearchParams(location.search).has('audio') ? 'audio' : remembered.panelTab && ['scene', 'face', 'audio', 'render', 'world', 'fx', 'choreography'].includes(remembered.panelTab) ? remembered.panelTab : 'scene',
   sel: null,
   pointLocks: {},
   cceSelection: null,

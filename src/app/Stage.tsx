@@ -8,7 +8,7 @@ import { ENVIRONMENTS } from '../scenes/registry'
 import { useStore } from '../state/store'
 import * as player from './player'
 import { StudioRig } from '../studio/StudioRig'
-import { StageModeContext } from './StageContext'
+import { StageModeContext, ActingContext } from './StageContext'
 import { EnvironmentEffects } from '../environment/EnvironmentEffects'
 import { EnvironmentLighting } from '../components/EnvironmentLighting'
 import { resolveRenderSettings, RenderSettingsContext } from '../cinematic/rendering'
@@ -30,7 +30,7 @@ function Environment() {
   useStore((s) => s.sceneId)
   const Env = ENVIRONMENTS[player.environment] ?? ENVIRONMENTS.void
   return <>
-    <Env key={player.environment} lighting={player.lighting} scene={player.scene} />
+    <ActingContext.Provider value={player.scene.props?.acting ?? {}}><Env key={player.environment} lighting={player.lighting} scene={player.scene} /></ActingContext.Provider>
     <EnvironmentLighting environment={player.scene.rendering?.environment} />
     <EnvironmentEffects effects={player.scene.effects ?? []} />
   </>

@@ -6,6 +6,12 @@ import { validateRenderSettings } from './rendering.ts'
 import { validateReferenceStudy } from '../reference/compose.ts'
 import { validateChoreography } from './choreography.ts'
 import { compileCues, validateCceTrack } from '../cce/engine.ts'
+import { validateCharacterSequence } from './characterChoreography.ts'
+import { validateScorePlan } from '../audio/orchestration.ts'
+import { SOUNDS } from '../audio/manifest.ts'
+import { resolveVariation } from '../audio/variation.ts'
+import { validFaceSettings } from '../characters/facial.ts'
+import { LIBRARY_DEFINITIONS } from '../characters/motion-pack.ts'
 
 const record = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v)
 const finite = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v)
@@ -55,6 +61,20 @@ export function validateScene(value: unknown): string[] {
   if (!record(value) || typeof value.sceneId !== 'string' || !/^[a-z][\w-]*$/.test(value.sceneId)) err('sceneId must start with a lowercase letter and contain only letters, numbers, _ or -.')
   if (typeof value.environment !== 'string' || !value.environment) err('environment is required.')
   const props = record(value.props) ? value.props : null
+  if (props?.acting !== undefined) {
+    if (!record(props.acting) || Object.keys(props.acting).length > 16) err('acting needs 1–16 facial profiles, keyed by actor id.')
+    else for (const [actor, raw] of Object.entries(props.acting)) {
+      if (!actor || actor.length > 64) err('acting actor ids must be nonempty and at most 64 characters.')
+      if (!record(raw) || !validFaceSettings(raw, finite(value.duration) ? value.duration : 0)) { err(`acting ${actor} has invalid face settings or event timing.`); continue }
+      if (raw.speaker !== undefined && (typeof raw.speaker !== 'string' || !/^[A-Z]{2,12}$/.test(raw.speaker))) err(`acting ${actor} speaker must be a declared Ink speaker.`)
+      for (const channel of ['eyeColor', 'skinColor']) if (raw[channel] !== undefined && (typeof raw[channel] !== 'string' || !/^#[0-9a-f]{6}$/i.test(raw[channel]))) err(`acting ${actor} ${channel} must be a six-digit hex colour.`)
+      const variation = raw.clip as unknown
+      if (variation !== undefined && (!record(variation) || typeof variation.id !== 'string' || !LIBRARY_DEFINITIONS.some(clip => clip.id === variation.id && clip.category === 'Face')
+        || variation.speed !== undefined && (!finite(variation.speed) || variation.speed < .2 || variation.speed > 4)
+        || variation.strength !== undefined && (!finite(variation.strength) || variation.strength < 0 || variation.strength > 1.5)
+        || variation.mirror !== undefined && typeof variation.mirror !== 'boolean')) err(`acting ${actor} needs a valid facial library clip and variation.`)
+    }
+  }
   if (value.environment === 'procedural-world' && !record(props?.world)) err('procedural-world scenes need props.world.')
   if (record(props?.world)) errors.push(...validateWorld(props.world))
   if (!finite(value.duration) || value.duration <= 0) err('duration must be a positive number.')
@@ -64,6 +84,9 @@ export function validateScene(value: unknown): string[] {
   else value.audio.ambience.forEach((a, i) => {
     if (!record(a) || typeof a.sound !== 'string' || !finite(a.volume)) err(`ambience ${i + 1} needs a sound id and numeric volume.`)
   })
+  if (!record(value.audio) || (value.audio.music !== null && (typeof value.audio.music !== 'string' || !value.audio.music.trim()))) err('audio.music must be null or a nonempty sound id.')
+  for (const key of ['backgroundVolume', 'ducking']) if (record(value.audio) && value.audio[key] !== undefined && (!finite(value.audio[key]) || value.audio[key] < 0 || value.audio[key] > 1)) err(`audio.${key} must be within 0–1.`)
+  if (record(value.audio) && value.audio.orchestration !== undefined) errors.push(...validateScorePlan(value.audio.orchestration, finite(value.duration) ? value.duration : 0, id => !!SOUNDS[resolveVariation(id)]).map(error => `${id}: adaptive score: ${error}`))
 
   if (value.props !== undefined && !record(value.props)) err('props must be an object.')
   const burn = record(value.props) ? value.props.paperBurn : undefined
@@ -115,6 +138,7 @@ export function validateScene(value: unknown): string[] {
   errors.push(...validateReferenceStudy(props?.referenceStudy, shots as SceneConfig['shots']))
   errors.push(...validateChoreography(props?.choreography))
   errors.push(...validateCceTrack(props?.cce, finite(value.duration) ? value.duration : undefined))
+  if (record(value.props)) errors.push(...validateCharacterSequence(props?.characterChoreography, finite(value.duration) ? value.duration : undefined))
   if (!shots.length) err('at least one shot is required.')
   let total = 0
   shots.forEach((shot, i) => {
@@ -147,6 +171,12 @@ export function validateScene(value: unknown): string[] {
     if (!finite(cue.at) || cue.at < 0) err(`cue ${i + 1} needs a non-negative at time.`)
     else if (finite(value.duration) && cue.at > value.duration) err(`cue at ${cue.at}s is past the end.`)
     if (!['light', 'entity', 'sfx', 'ambience', 'title', 'fade', 'train'].includes(String(cue.action))) err(`cue ${i + 1} has unknown action "${String(cue.action)}".`)
+    if (cue.action === 'sfx') {
+      if (typeof cue.sound !== 'string' || !cue.sound || !SOUNDS[resolveVariation(cue.sound)]) err(`sfx cue ${i + 1} has an unknown sound.`)
+      if (cue.volume !== undefined && (!finite(cue.volume) || cue.volume < 0 || cue.volume > 2)) err(`sfx cue ${i + 1} volume must be within 0–2.`)
+      if (cue.position !== undefined && !vector(cue.position)) err(`sfx cue ${i + 1} position must be [x, y, z].`)
+      if (cue.duration !== undefined && (!finite(cue.duration) || cue.duration <= 0 || finite(value.duration) && finite(cue.at) && cue.at + cue.duration > value.duration)) err(`sfx cue ${i + 1} needs a positive duration within the scene.`)
+    }
     if (cue.action === 'train') {
       if (!vector(cue.from) || !vector(cue.to)) err(`train cue ${i + 1} needs from/to positions.`)
       if (!finite(cue.duration) || cue.duration <= 0) err(`train cue ${i + 1} needs a positive duration.`)

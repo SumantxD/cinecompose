@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
-import { ChoreographyStudio } from './ChoreographyStudio'
+import { ChoreographyWorkspace } from './ChoreographyWorkspace'
 import { SCENES, SCENE_FILES } from '../scenes/registry'
 import { validateScene } from '../cinematic/validate.ts'
 import { CHOREOGRAPHY_PRESETS, DEFAULT_OUTLINE, choreographScene, inkOutline, parseOutline, type ChoreographyPlan } from '../cinematic/choreography.ts'
 import { useStudio } from './studioStore'
 import { exportReel, type ReelResult, type ReelSize } from './exportReel.ts'
 import { linesForScene } from './lines'
+import { EPISODE } from '../story/catalog'
 
 export function ChoreographyPanel({ onStatus }: { onStatus: (text: string) => void }) {
   const [mode, setMode] = useState<'studio' | 'reels'>('studio')
@@ -17,6 +18,7 @@ export function ChoreographyPanel({ onStatus }: { onStatus: (text: string) => vo
   const [lens, setLens] = useState(0)
   const [cut, setCut] = useState<ChoreographyPlan['cut']>('hard')
   const [endCard, setEndCard] = useState(true)
+  const [includeAudio, setIncludeAudio] = useState(true)
   const [size, setSize] = useState<ReelSize>('720')
   const [inPoint, setInPoint] = useState(0)
   const [outPoint, setOutPoint] = useState(Math.min(15, st.cfg.duration))
@@ -80,8 +82,8 @@ export function ChoreographyPanel({ onStatus }: { onStatus: (text: string) => vo
     st.set({ exporting: true, playing: false, aspect })
     try {
       await new Promise<void>((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => resolve())))
-      const result = await exportReel(st.cfg, linesForScene(st.sceneId), { start: inPoint, end: outPoint, size, signal: controller.signal, onProgress: (done, total) => setProgress(`Capturing frame ${done}/${total} · keep this tab visible`) })
-      setResult(result); setProgress(`${result.frames} frames at 30 fps · ${result.duration.toFixed(2)} s · silent MP4`)
+      const result = await exportReel(st.cfg, linesForScene(st.sceneId), { start: inPoint, end: outPoint, size, silent: !includeAudio, signal: controller.signal, onProgress: (done, total) => setProgress(`Capturing frame ${done}/${total} · keep this tab visible`) })
+      setResult(result); setProgress(`${result.frames} frames at 30 fps · ${result.duration.toFixed(2)} s · ${result.silent ? 'silent MP4' : 'stereo AAC · score & scene audio'}`)
       onStatus(`Reel ready: ${result.file}. No source video or private images were uploaded.`)
     } catch (error) {
       const message = controller.signal.aborted ? 'Export cancelled. Partial local frames were removed.' : error instanceof Error ? error.message : 'Export failed.'
@@ -94,7 +96,7 @@ export function ChoreographyPanel({ onStatus }: { onStatus: (text: string) => vo
 
   return <>
     <div className="cce-workspace-switch"><button aria-pressed={mode === 'studio'} className={mode === 'studio' ? 'on' : ''} onClick={() => setMode('studio')}>Technique Studio</button><button aria-pressed={mode === 'reels'} className={mode === 'reels' ? 'on' : ''} onClick={() => setMode('reels')}>Beat plan &amp; MP4</button></div>
-    {mode === 'studio' ? <ChoreographyStudio onStatus={onStatus} onExport={() => setMode('reels')} /> : <div className="st-choreography">
+    {mode === 'studio' ? <ChoreographyWorkspace onStatus={onStatus} onExport={() => setMode('reels')} /> : <div className="st-choreography">
     <section>
       <h3>Control-room choreography</h3>
       <p className="st-help">A repeatable film grammar, not an animated-video wrapper: a visual beat outline becomes editable shot directions, cameras and timing.</p>
@@ -123,12 +125,14 @@ export function ChoreographyPanel({ onStatus }: { onStatus: (text: string) => vo
     </section>
     <section>
       <h3>3 · Director reel export</h3>
+      {EPISODE.id === 'house-in-rain' && <section><h4>Bad choice → rewind → correct choice</h4><p className="st-help">Capture the real early wrong-choice consequence, reverse before the death, then take the correct choice. Uses the actual film frames and local scene audio. Use the 720×1280 portrait film canvas.</p><button disabled={exporting} onClick={async () => { setExporting(true); try { const { exportDecisionRewind } = await import('../reels/decisionRewind'); const result = await exportDecisionRewind(setProgress); setResult(result) } catch (error) { setProgress(error instanceof Error ? error.message : String(error)) } finally { setExporting(false) } }}>Export decision rewind Reel</button></section>}
       <label className="st-field"><span>Output size</span><select aria-label="Reel output size" value={size} onChange={(e) => setSize(e.target.value as ReelSize)}><option value="720">Draft portrait · 720×1280</option><option value="1080">Reel portrait · 1080×1920</option><option value="720-landscape">Draft landscape · 1280×720</option><option value="1080-landscape">Landscape · 1920×1080</option></select></label>
       <label className="st-field"><span>In (seconds)</span><input aria-label="Reel in point" type="number" min={0} max={st.cfg.duration} step={.1} value={inPoint} onChange={(e) => setInPoint(+e.target.value)} /></label>
       <label className="st-field"><span>Out (seconds)</span><input aria-label="Reel out point" type="number" min={.1} max={st.cfg.duration} step={.1} value={outPoint} onChange={(e) => setOutPoint(+e.target.value)} /></label>
+      <label className="st-check"><input type="checkbox" checked={includeAudio} disabled={exporting} onChange={(e) => setIncludeAudio(e.target.checked)} /> Include score &amp; scene audio</label>
       <button className="st-primary" disabled={exporting} onClick={runExport}>{exporting ? 'Exporting director frames…' : 'Export stepped MP4'}</button>
       {exporting && <button onClick={() => abort.current?.abort()}>Cancel export</button>}
-      <p className="st-hint">Deterministic 30 fps scene-clock stepping, actual postprocessed film frames, burned-in captions/title and fades. No editor chrome or choice buttons. <b>Silent in this first version</b>; Record clip is the separate real-time option with audio. Local FFmpeg required. Duration: {st.cfg.duration.toFixed(2)}s.</p>
+      <p className="st-hint">Deterministic 30 fps scene-clock stepping, actual postprocessed film frames, burned-in captions/title and fades. No editor chrome or choice buttons. <b>Optional audio is on by default.</b> Record clip is a separate real-time option. The audio mix bakes saved ambience, score, recorded voice and explicit cues; real-time rain drops and live variation are not baked. Local FFmpeg required. Duration: {st.cfg.duration.toFixed(2)}s.</p>
       {progress && <p className="st-export-status" role="status" aria-live="polite">{progress}</p>}
       {result && <p><a className="st-download" href={result.url} download>Download MP4 · {result.file}</a></p>}
       {st.cfg.props?.referenceStudy && <p className="st-warning">Reference frames are rights-unverified and marked in the export as unreleased. This is a local 2.5D study, not approved reconstruction or release footage.</p>}

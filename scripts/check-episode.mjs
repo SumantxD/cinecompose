@@ -22,7 +22,7 @@ for (const dir of readdirSync('src/scenes', { withFileTypes: true })) {
 
 const sounds = readFileSync('src/audio/manifest.ts', 'utf8')
 for (const cfg of scenes.values()) {
-  const used = [...cfg.audio.ambience.map((a) => a.sound), ...cfg.cues.filter((c) => c.sound).map((c) => c.sound)]
+  const used = [...cfg.audio.ambience.map((a) => a.sound), ...cfg.cues.filter((c) => c.sound).map((c) => c.sound), cfg.audio.music].filter(Boolean)
   for (const s of used) if (!new RegExp(`^\\s*${s}:`, 'm').test(sounds)) errors.push(`${cfg.sceneId}: sound "${s}" not in manifest`)
 }
 

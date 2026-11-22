@@ -25,6 +25,8 @@ Then open one of these:
 | `http://localhost:5173/?studio` | **Director Studio** — the film editor |
 | `http://localhost:5173/?characters` | **Character Lab** — the rig & motion editor |
 | `http://localhost:5173/?start=prototype` | A 27-second cut, for a fast look at the look-dev |
+| `http://localhost:5173/?episode=house-in-rain` | Separate English episode: **THE HOUSE THAT CHOOSES — Episode 1**, with death/retry and two saved Episode 2 hooks |
+| `http://localhost:5173/?voice-director` | Development-only, whole-story **House Voice Director**: emotional beats, fixed speakers, editable multi-take audition and A/B; no automatic film assignment |
 
 ```bash
 npm run check      # walk every branch + validate scenes/sounds/timings — run before every commit
@@ -39,6 +41,8 @@ npm run build      # static dist/, deployable anywhere
 ### 1. Director Studio (`/?studio`)
 Dual-view film editor: a free director camera on the left, the live film camera on the right. Everything you touch writes straight into the scene's JSON — no separate project file, no export step.
 
+**Facial acting:** open **Face**, select a film actor and use the same facial library, expression presets and fine controls as Character Lab. Profiles save in `scene.props.acting`. Bound Ink dialogue can use visemes analysed from the actual local WAVs, with deterministic blinking and gaze. No inference runs in film playback. Actors without profiles keep their existing presentation.
+
 ![Studio camera tools](docs/screenshots/studio-camera-tools.png)
 
 ### 2. Character Lab (`/?characters`)
@@ -47,6 +51,8 @@ A specialized rig and motion editor for procedural character performance.
 
 ### 3. Story pipeline (`src/story/episode-001.ink`)
 Branching narrative authored in **Ink**. The story decides *what happens*; the scene JSON decides *how you experience it*. Never mix the two.
+
+**House sound and decision Reels:** 33 spatial micro-sound cues use 19 local MCP-generated assets. The girl’s “Don’t enter” remains subtitled/mimed rather than spoken. Studio’s decision-rewind exporter captures the real bad and correct choices with an editorial reverse of the early consequence. Review candidate audio before approval. See `docs/pipeline.md` and `docs/house/story.md`.
 
 ### 4. World Builder (Studio workspace)
 
@@ -279,6 +285,8 @@ Everything is local, with provenance. See [`public/CREDITS.md`](public/CREDITS.m
 
 Characters are **procedural stylized rigs** — no scanned human heads are integrated. Historical 3DAssets.dev content is not automatically CC0; NC/ND/paid/unclear-license content is excluded.
 
+For local development, **Sound & BGM** also opens the complete Audio Studio and **Voice Acting Studio** workspaces. Voice acting uses Aviary with acting-direction presets and the verified Qwen3-TTS CustomVoice BF16/MLX study; the local hub must be running. The House has separately generated outdoor and indoor rain loops in local 48kHz/24-bit PCM; KAALI RAAT's existing rain remains unchanged. The House audio is still provisional pending listening review. Neither editor nor any model is a production/film dependency. Setup and listening-approval boundaries: [`docs/pipeline.md`](docs/pipeline.md).
+
 ---
 
 ## Contributing
@@ -313,6 +321,6 @@ The full decision log is in [`docs/decisions.md`](docs/decisions.md). Production
 - **Branch-video export and player** — the Studio currently captures the live film view with MediaRecorder. A complete offline branch-video library and player have not been built.
 - **Full Hindi voiceover** — 149 clips are generated and the opening is wired; the rest of the episode is captioned. Timing collisions across conditional branches are being resolved before the full dub ships.
 
-**Known gaps:** episode characters are procedural mannequins in close-up (licensed human/hair assets not yet integrated); no public hosting provider is configured yet.
+**Known gaps:** episode characters remain procedural mannequins. The separate House cast has lightweight licensed hair proxies and matte skin, not photorealistic faces or strand simulation; no public hosting provider is configured yet.
 
 No future seasons or episodes are planned in this repo.

@@ -1,0 +1,117 @@
+{
+  "status": "provisional-technical-candidate",
+  "approved": false,
+  "application": "Audio Studio MCP",
+  "applicationVersion": "1.2.0",
+  "applicationRevision": "9ee4eca519fa93a93f7e9f60cee18c64aa095fe0",
+  "model": "sm-sfx + same-s",
+  "modelSource": "stabilityai/stable-audio-3-optimized",
+  "modelSourceRevision": "77e0398c26f7d22d801ec1bb036307e8b231f741",
+  "weightRevision": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+  "license": "Stability AI Community License",
+  "generation": {
+    "prompt": "Restrained instrumental horror underscore for a rainy old house: a low sustained felt-piano chord, distant bowed-metal hush and very quiet, patient dynamics. No voices, drums, rhythmic pulse, distinctive three-note motif, cinematic climax, stinger or jump-scare hit. Continuous sparse, subdued atmosphere beneath spoken dialogue.",
+    "audio_type": "music",
+    "duration_seconds": 12,
+    "seed": 197,
+    "bpm": 40,
+    "title": "House in the Rain - restrained score candidate"
+  },
+  "sourceFile": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_restrained_score_candidate.wav",
+  "sourceSha256": "655d459694a9b529b3fc017ce2e21a34eac75513e87d6bbee4cb621a312e8ef8",
+  "sourcePlayback": {
+    "time": 0.630887,
+    "paused": false,
+    "muted": false,
+    "volume": 1,
+    "file": "House_in_the_Rain_-_restrained_score_candidate.wav"
+  },
+  "nativeExport": {
+    "preset": {
+      "preset": "game_loop",
+      "normalize": "loudness",
+      "targetLUFS": "-16",
+      "loop": true,
+      "crossfade": "200",
+      "sampleRate": "48000",
+      "format": "ogg",
+      "peak": "-1"
+    },
+    "job": {
+      "id": "01e1c46f6012",
+      "tool": "process_audio",
+      "arguments": {
+        "input_audio": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_restrained_score_candidate.wav",
+        "trim_silence": false,
+        "mono": false,
+        "normalize": "loudness",
+        "loop": true,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "format": "ogg",
+        "sample_rate": 48000,
+        "peak_ceiling_db": -1,
+        "target_lufs": -16,
+        "loop_crossfade_ms": 200,
+        "title": "House in the Rain - master loop candidate"
+      },
+      "status": "done",
+      "position": null,
+      "created": 1795308007.0819662,
+      "started": 1795308007.082117,
+      "finished": 1795308007.847378,
+      "elapsed": 0.8,
+      "waited": 0,
+      "result": {
+        "path": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_master_loop_candidate_2.ogg",
+        "format": "ogg",
+        "sample_rate": 48000,
+        "channels": 2,
+        "seconds": 11.8,
+        "steps": [
+          "resample 44100→48000",
+          "loudnorm -16.0 LUFS",
+          "loop xfade 200.0 ms",
+          "peak ceiling -1.0 dBFS (-0.00 dB)"
+        ],
+        "peak": 0.891,
+        "peak_dbfs": -1,
+        "rms": 0.1395,
+        "input_lufs": -25.75,
+        "input_true_peak_db": -6.22,
+        "output_lufs": -16.37,
+        "loudnorm_mode": "dynamic",
+        "metadata": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_master_loop_candidate_2.ogg.json"
+      },
+      "error": null
+    },
+    "master": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_master_loop_candidate_2.ogg",
+    "sha256": "5e4e5433f2da5e129fac47da7e117ffa5fb90059f62e0d31250a5be9ee7a02ac",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "11.800000"
+        }
+      ]
+    },
+    "playback": {
+      "time": 0.640663,
+      "paused": false,
+      "muted": false,
+      "volume": 1,
+      "file": "House_in_the_Rain_-_master_loop_candidate_2.ogg"
+    },
+    "stopped": true
+  },
+  "errors": [],
+  "notes": [
+    "Generated through Audio Studio MCP and prepared with its native game-loop waveform export.",
+    "No KAALI RAAT score, performer recording or third-party music recording is included.",
+    "Playback, waveform and codec checks are not a listening or mix-quality approval."
+  ]
+}

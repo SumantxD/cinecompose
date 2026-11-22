@@ -1,5 +1,5 @@
 import { useContext, useEffect, useMemo, useRef } from 'react'
-import { useFrame } from '@react-three/fiber'
+import { useFrame, useThree } from '@react-three/fiber'
 import * as THREE from 'three'
 import { clock } from '../cinematic/clock'
 import { useGlide } from './useGlide'
@@ -8,9 +8,13 @@ import type { Vec3 } from '../cinematic/types'
 import { WoodenHorse, periodMaterial } from './DomesticProps'
 import { loadSurfacePack } from './SurfaceTextures'
 import { HeadDetails } from './HeadDetails'
-import { StageModeContext } from '../app/StageContext'
+import { HousePhotograph } from './HousePhotograph'
+import { StageModeContext, ActingContext } from '../app/StageContext'
 import { createFacialFeatures, applyExpression } from '../characters/face.ts'
+import { registerCharacterActor } from '../cinematic/CharacterCameraRig.ts'
+import { FacePerformance } from '../characters/performance.ts'
 import { useStore } from '../state/store'
+import { advanceArmPose, hasShoulderBag } from '../characters/actorPose'
 
 // A person on screen (Aarav, the driver). Procedural, rigged by nested pivots, animated in code:
 // walk is distance-driven (feet don't slide), idle breathes, sit folds the legs. Faces +z at rotation 0.
@@ -19,22 +23,28 @@ import { useStore } from '../state/store'
 
 const STRIDE = 1.25 // metres per full cycle (two steps)
 
-interface Look {
+export interface Look {
   jacket: string
   trousers: string
   skin: string
   hair: string
 }
 
+export type ActorRole = 'adult' | 'mother' | 'girl' | 'boy'
+
 const AARAV: Look = { jacket: '#2b2a26', trousers: '#1b1c20', skin: '#4e3a2e', hair: '#080808' }
 
-/** `steps`: sound played at each foot contact, at his position (footsteps always match the walk). */
-export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, height = 1.74, steps = 'footstep', carrying = false, groundAt }: { id: string; position?: Vec3; rotationY?: number; look?: Look; height?: number; steps?: string; carrying?: boolean; groundAt?: (x: number, z: number) => number }) {
+/** Steps follow the posed foot contact; stable event keys choose surface variations. */
+export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, height = 1.74, steps = 'footstep', carrying = false, groundAt, role = 'adult', heldPhoto = false, photoBack = false }: { id: string; position?: Vec3; rotationY?: number; look?: Look; height?: number; steps?: string; carrying?: boolean; groundAt?: (x: number, z: number) => number; role?: ActorRole; heldPhoto?: boolean; photoBack?: boolean | { at: number } }) {
   const { state, root, update } = useGlide(id, position, rotationY)
   const { director } = useContext(StageModeContext)
-  const holdingObject = useStore(s => carrying && s.entities[id]?.visible && s.entities[id]?.anim !== 'walk')
+  const acting = useContext(ActingContext)[id]
+  const camera = useThree(s => s.camera)
+  useEffect(() => registerCharacterActor(id, root.current!), [id, root])
+  const holdingObject = useStore(s => (carrying || heldPhoto) && s.entities[id]?.visible && s.entities[id]?.anim !== 'walk')
   useEffect(() => { void loadSurfacePack(['denim']) }, [])
-  const face = useMemo(createFacialFeatures, [])
+  const face = useMemo(() => createFacialFeatures(acting ? { surfaceOffset: .012, skin: look.skin } : undefined), [!!acting, look.skin])
+  const performance = useMemo(() => acting ? new FacePerformance(face, [...id].reduce((sum, char) => sum + char.charCodeAt(0), 0)) : undefined, [face, !!acting])
   useEffect(() => () => face.dispose(), [face])
   const held = useRef<THREE.Group>(null!)
   const hands = [useRef<THREE.Group>(null!), useRef<THREE.Group>(null!)]
@@ -42,11 +52,13 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
   const footBounds = useMemo(() => new THREE.Box3(), [])
   const leftHand = useMemo(() => new THREE.Vector3(), [])
   const rightHand = useMemo(() => new THREE.Vector3(), [])
+  const footPosition = useMemo(() => new THREE.Vector3(), [])
   const j = {
     hips: useRef<THREE.Group>(null!), chest: useRef<THREE.Group>(null!), head: useRef<THREE.Group>(null!),
     lThigh: useRef<THREE.Group>(null!), rThigh: useRef<THREE.Group>(null!), lKnee: useRef<THREE.Group>(null!), rKnee: useRef<THREE.Group>(null!),
     lArm: useRef<THREE.Group>(null!), rArm: useRef<THREE.Group>(null!), lElbow: useRef<THREE.Group>(null!), rElbow: useRef<THREE.Group>(null!),
   }
+  const posedHead = useRef<THREE.Group>(null!)
   const m = useMemo(() => ({
     jacket: periodMaterial('denim', look.jacket),
     trousers: periodMaterial('denim', look.trousers),
@@ -54,6 +66,7 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
     hair: new THREE.MeshStandardMaterial({ color: look.hair, roughness: 0.35 }),
     shoe: new THREE.MeshStandardMaterial({ color: '#0e0e0e', roughness: 0.4 }),
   }), [look])
+  const headScale: Vec3 = role === 'girl' || role === 'boy' ? [1.27, 1.16, 1.12] : id === 'meera' ? [1.18, 1.08, 1.08] : [1, 1, 1]
   const torso = useMemo(() => {
     const prof: [number, number][] = [[0.15, 0], [0.165, 0.12], [0.175, 0.3], [0.19, 0.42], [0.2, 0.5], [0.13, 0.56], [0.05, 0.6]]
     const g = new THREE.LatheGeometry(prof.map(([r, y]) => new THREE.Vector2(r, y)), 24)
@@ -70,18 +83,27 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
     }
     const { moving, travelled } = update()
     const ground = groundAt
-    applyExpression(face, id === 'meera' ? 'trust' : 'guarded')
-    const anim = carrying && state?.anim !== 'walk' ? 'hold' : state?.anim ?? (moving ? 'walk' : carrying ? 'hold' : 'idle')
+    if (!performance) {
+      posedHead.current.rotation.set(0, 0, 0)
+      posedHead.current.scale.set(1, 1, 1)
+      applyExpression(face, role === 'boy' || state?.smile || id === 'meera' ? 'trust' : role === 'girl' ? 'grief' : 'guarded')
+      if (role === 'girl') face.details.tears.forEach(tear => { tear.visible = true })
+      if (role === 'girl' && state?.anim === 'mouth') face.mouth.morphTargetInfluences = [Math.max(0, Math.sin(clock.t * 7) * .14), 0, .3]
+    }
+    if (role === 'mother') {
+      m.skin.color.set(acting?.skinColor ?? (state?.face ? '#bab9b1' : look.skin))
+      ;(face.eyes[0].material as THREE.MeshStandardMaterial).color.set(acting?.eyeColor ?? (state?.face ? '#07080c' : '#d0c9ba'))
+    }
+    const anim = (carrying || heldPhoto) && state?.anim !== 'walk' ? 'hold' : state?.anim ?? (moving ? 'walk' : carrying || heldPhoto ? 'hold' : 'idle')
     const ph = (travelled / STRIDE) * Math.PI * 2
     const step = Math.floor(ph / Math.PI + 0.25)
-    if (!director && moving && step !== lastStep.current) {
-      const p = root.current.position
-      AudioManager.sfx(steps, 0.55 + 0.1 * Math.sin(step * 2.3), [p.x, 0.1, p.z], 0.92 + 0.08 * Math.sin(step * 1.7))
-    }
+    const stepChanged = !director && moving && step !== lastStep.current
     lastStep.current = moving ? step : 0
     const s = Math.sin(ph), c = Math.cos(ph)
-    const breathe = Math.sin(clock.t * 1.6) * 0.012
+    const breathe = role === 'adult' || performance ? Math.sin(clock.t * (role === 'adult' ? 1.6 : 2.1)) * (role === 'adult' ? .012 : .007) : 0
     const ease = (r: { current: THREE.Group }, x: number, k = 0.25) => (r.current.rotation.x += (x - r.current.rotation.x) * k)
+    advanceArmPose(j.rArm.current.rotation, j.rElbow.current.rotation, 1, anim === 'wave', clock.t)
+    advanceArmPose(j.lArm.current.rotation, j.lElbow.current.rotation, -1, anim === 'wave', clock.t)
 
     if (anim === 'walk' && moving) {
       j.hips.current.position.y = 0.94 + Math.abs(c) * 0.035 - 0.02
@@ -99,6 +121,10 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
       ease(j.lArm, -0.58, 0.15); ease(j.rArm, -0.58, 0.15)
       ease(j.lElbow, -0.5, 0.15); ease(j.rElbow, -0.5, 0.15)
       j.chest.current.rotation.x = 0.03 + breathe
+    } else if (anim === 'wave') {
+      j.hips.current.position.y += (0.94 - j.hips.current.position.y) * 0.2
+      for (const r of [j.lThigh, j.rThigh, j.lKnee, j.rKnee]) ease(r, 0.02, 0.15)
+      ease(j.lArm, 0.04, 0.15); ease(j.lElbow, -0.12, 0.15)
     } else if (anim === 'sit') {
       j.hips.current.position.y = 0.52
       ease(j.lThigh, -1.45); ease(j.rThigh, -1.45); ease(j.lKnee, 1.45); ease(j.rKnee, 1.45)
@@ -117,8 +143,22 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
       const right = footBounds.setFromObject(feet[1].current).min.y
       root.current.position.y += ground(root.current.position.x, root.current.position.z) + 0.0005 - Math.min(left, right)
     }
+    if (stepChanged) {
+      const side = step % 2 === 1 ? 0 : 1
+      root.current.updateWorldMatrix(false, true)
+      feet[side].current.getWorldPosition(footPosition)
+      AudioManager.sfx(steps, 0.55 + 0.06 * Math.sin(step * 2.3), footPosition.toArray(), 0.96 + 0.04 * Math.sin(step * 1.7), { key: id, index: step, fixed: id === 'meera' })
+    }
     // Head turns independently (toward a sound, a door, behind him).
     j.head.current.rotation.y += ((state?.headYaw ?? 0) - j.head.current.rotation.y) * 0.08
+    if (!performance) {
+      j.head.current.rotation.x = 0; j.head.current.rotation.z = 0
+      j.head.current.scale.set(...headScale)
+    }
+    if (performance && acting) {
+      performance.setProfile(acting, clock.t)
+      performance.update(clock.t, camera.position, posedHead.current, headScale)
+    }
     if (holdingObject) {
       hands[0].current.getWorldPosition(leftHand)
       hands[1].current.getWorldPosition(rightHand)
@@ -138,7 +178,8 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
 
   return (
     <group name={id} ref={root} position={position} visible={!!state?.visible} scale={scale}>
-      {carrying && holdingObject && <group ref={held} visible={false}><WoodenHorse id='horse' position={[0, 0, 0]} scale={0.58 / scale} rotationY={-0.2} /></group>}
+      <object3D name={`${id}:anchor:body`} position={[0, .95, 0]} />
+      {(carrying || heldPhoto) && holdingObject && <group ref={held} visible={false}>{heldPhoto ? <HousePhotograph back={photoBack} /> : <WoodenHorse id='horse' position={[0, 0, 0]} scale={0.58 / scale} rotationY={-0.2} />}</group>}
       <group ref={j.hips} position={[0, 0.94, 0]}>
         {/* pelvis */}
         <mesh position={[0, 0.02, 0]} scale={[1, 0.7, 0.68]} material={m.trousers} castShadow>
@@ -156,36 +197,49 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
           </group>
         ))}
         <group ref={j.chest} position={[0, 0.04, 0]}>
+          <object3D name={`${id}:anchor:chest`} position={[0, .32, 0]} />
           <mesh geometry={torso} material={m.jacket} castShadow receiveShadow />
+          {role === 'mother' && <mesh position={[0, -0.25, 0]} material={m.jacket} castShadow><cylinderGeometry args={[.16, .28, .64, 18]} /></mesh>}
           {/* raised collar against the rain */}
           <mesh position={[0, 0.575, -0.01]} scale={[1, 1, 0.8]} material={m.jacket} castShadow>
             <cylinderGeometry args={[0.075, 0.1, 0.09, 14, 1, true]} />
           </mesh>
-          {/* jhola: cloth shoulder bag on a strap across the chest */}
-          <mesh position={[0.02, 0.32, 0.005]} rotation-z={-0.75} scale={[1, 1, 0.66]}>
-            <torusGeometry args={[0.24, 0.012, 4, 24, Math.PI * 0.62]} />
-            <meshStandardMaterial color="#3b3024" roughness={0.9} />
-          </mesh>
-          <mesh position={[-0.2, 0.05, 0.02]} rotation-z={0.08} castShadow>
-            <boxGeometry args={[0.07, 0.3, 0.26]} />
-            <meshStandardMaterial color="#3b3024" roughness={0.95} />
-          </mesh>
-          <group ref={j.head} position={[0, 0.64, 0.01]} scale={id === 'meera' ? [1.18, 1.08, 1.08] : 1}>
+          {hasShoulderBag(id) && <group name={`${id}:costume:shoulderBag`}>
+            {/* jhola: cloth shoulder bag on a strap across the chest */}
+            <mesh position={[0.02, 0.32, 0.005]} rotation-z={-0.75} scale={[1, 1, 0.66]}>
+              <torusGeometry args={[0.24, 0.012, 4, 24, Math.PI * 0.62]} />
+              <meshStandardMaterial color="#3b3024" roughness={0.9} />
+            </mesh>
+            <mesh position={[-0.2, 0.05, 0.02]} rotation-z={0.08} castShadow>
+              <boxGeometry args={[0.07, 0.3, 0.26]} />
+              <meshStandardMaterial color="#3b3024" roughness={0.95} />
+            </mesh>
+          </group>}
+          <group ref={j.head} position={[0, 0.64, 0.01]} scale={headScale}>
+            <group ref={posedHead}>
+            <object3D name={`${id}:anchor:head`} position={[0, .04, 0]} />
+            <object3D name={`${id}:anchor:eyes`} position={[0, .015, .097]} />
+            <object3D name={`${id}:anchor:left-eye`} position={[.037, .015, .097]} />
+            <object3D name={`${id}:anchor:right-eye`} position={[-.037, .015, .097]} />
+            <object3D name={`${id}:anchor:mouth`} position={[0, -.034, .097]} />
             <primitive object={face.group} />
             <mesh position={[0, 0.06, 0]} scale={[0.86, 1.08, 1]} material={m.skin} castShadow>
               <sphereGeometry args={[0.1, 16, 12]} />
             </mesh>
-            <HeadDetails role={id === 'meera' || id === 'driver' ? id : 'aarav'} material={m.hair} />
+            <HeadDetails role={id === 'driver' ? 'driver' : id === 'meera' || role === 'girl' ? 'meera' : 'aarav'} material={m.hair} />
+            {role === 'mother' && <mesh position={[0, -0.05, -0.05]} scale={[1.1, 2.1, .65]} material={m.hair}><sphereGeometry args={[0.094, 14, 10]} /></mesh>}
             <mesh position={[0, -0.045, 0]} material={m.skin}>
               <cylinderGeometry args={[0.045, 0.05, 0.09, 10]} />
             </mesh>
+            </group>
           </group>
           {([-1, 1] as const).map((side) => (
-            <group key={side} ref={side < 0 ? j.lArm : j.rArm} position={[side * 0.2, 0.5, 0]} rotation-z={side * 0.06}>
+            <group key={side} ref={side < 0 ? j.lArm : j.rArm} name={`${id}:joint:${side < 0 ? 'left' : 'right'}Shoulder`} position={[side * 0.2, 0.5, 0]} rotation-z={side * 0.06}>
               {limb(0.05, 0.3, m.jacket)}
-              <group ref={side < 0 ? j.lElbow : j.rElbow} position={[0, -0.3, 0]}>
+              <group ref={side < 0 ? j.lElbow : j.rElbow} name={`${id}:joint:${side < 0 ? 'left' : 'right'}Elbow`} position={[0, -0.3, 0]}>
                 {limb(0.043, 0.27, m.jacket)}
                 <group ref={hands[side < 0 ? 0 : 1]} position={[0, -0.31, 0.01]}>
+                  <object3D name={`${id}:anchor:${side < 0 ? 'right' : 'left'}-hand`} />
                   <mesh scale={[0.75, 1.2, 0.5]} material={m.skin} castShadow>
                     <sphereGeometry args={[0.045, 10, 8]} />
                   </mesh>
@@ -200,3 +254,7 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
 }
 
 export const DRIVER_LOOK: Look = { jacket: '#4a4636', trousers: '#2a2925', skin: '#5a3c2a', hair: '#151515' }
+export const HOUSE_PLAYER_LOOK: Look = { jacket: '#333a42', trousers: '#242938', skin: '#946f54', hair: '#191916' }
+export const HOUSE_MOTHER_LOOK: Look = { jacket: '#49494b', trousers: '#303130', skin: '#92806b', hair: '#111317' }
+export const HOUSE_GIRL_LOOK: Look = { jacket: '#827e69', trousers: '#4e524f', skin: '#9b7354', hair: '#25201c' }
+export const HOUSE_BOY_LOOK: Look = { jacket: '#747f7b', trousers: '#424d56', skin: '#ac8868', hair: '#2b2520' }

@@ -22,8 +22,8 @@ export function paceLines(lines: Line[]) {
   let cursor = 1
   const timed = lines.map((l) => {
     const at = l.silent ? l.at ?? cursor : Math.max(l.at ?? cursor, cursor)
-    const voiceDuration = !l.silent && l.vo && Object.hasOwn(VOICES, l.vo) ? VOICES[l.vo].duration + 0.35 : 0
-    const hold = l.silent ? 0 : Math.max(l.hold ?? 2, words(l.text) * 0.36 + 1.1, voiceDuration)
+    const voiceDuration = !l.silent && (l.vo || l.mime) && Object.hasOwn(VOICES, l.vo ?? l.mime!) ? VOICES[l.vo ?? l.mime!].duration + 0.35 : 0
+    const hold = l.silent ? 0 : l.exact ? Math.max(l.hold ?? 2, voiceDuration) : Math.max(l.hold ?? 2, words(l.text) * 0.36 + 1.1, voiceDuration)
     cursor = at + hold + 0.5
     return { ...l, at, hold }
   })
@@ -39,7 +39,7 @@ function runCue(c: Cue) {
       if (c.keep) return s.setEntity(c.target, Object.fromEntries(Object.entries({ visible: c.visible, headYaw: c.headYaw, anim: c.anim, tilt: c.tilt, face: c.face, feetForward: c.feetForward, smile: c.smile }).filter(([, v]) => v !== undefined)))
       return s.setEntity(c.target, { visible: c.visible, position: c.position, tilt: c.tilt ?? 0, speed: c.speed ?? 0, from: c.from, shadowOnly: c.shadowOnly ?? false, rotationY: c.rotationY, anim: c.anim, headYaw: c.headYaw, since: clock.t, face: c.face ?? false, feetForward: c.feetForward ?? false, smile: c.smile ?? false })
     case 'train': return // The return environment reads the movement cue from scene JSON.
-    case 'sfx': return AudioManager.sfx(c.sound, c.volume, c.position, c.rate)
+    case 'sfx': return AudioManager.sfx(c.sound, c.volume, c.position, c.rate, { duration: c.duration })
     case 'ambience': return AudioManager.ambience(c.sound, c.volume, c.fade)
     case 'title': return s.set({ showTitle: c.visible })
     case 'fade': return // handled as a tween in buildTimeline
@@ -116,7 +116,7 @@ export function buildTimeline(cfg: SceneConfig, lines: Line[]) {
 
   const voices = timed.flatMap((l) => {
     const clip = l.vo && Object.hasOwn(VOICES, l.vo) ? VOICES[l.vo] : undefined
-    return clip ? [{ ...clip, id: `${cfg.sceneId}/${l.at}/${clip.id}`, at: l.at }] : []
+    return clip ? [{ ...clip, id: `${cfg.sceneId}/${l.at}/${clip.id}`, at: l.at, speaker: l.speaker }] : []
   })
   return { tl, duration: Math.max(cfg.duration, end + 0.8), voices }
 }

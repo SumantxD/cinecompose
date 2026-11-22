@@ -78,7 +78,7 @@ export type Cue =
   | { at: number; action: 'light'; target: string; mode: LightMode }
   | { at: number; action: 'entity'; target: string; visible: boolean; position?: Vec3; tilt?: number; speed?: number; from?: Vec3; shadowOnly?: boolean; rotationY?: number; anim?: string; headYaw?: number; keep?: boolean; face?: boolean; feetForward?: boolean; smile?: boolean }
   | { at: number; action: 'train'; target: string; from: Vec3; to: Vec3; duration: number }
-  | { at: number; action: 'sfx'; sound: string; volume?: number; position?: Vec3; rate?: number }
+  | { at: number; action: 'sfx'; sound: string; volume?: number; position?: Vec3; rate?: number; duration?: number }
   | { at: number; action: 'ambience'; sound: string; volume: number; fade?: number }
   | { at: number; action: 'title'; visible: boolean }
   | { at: number; action: 'fade'; to: number; duration: number }
@@ -198,12 +198,12 @@ export interface SceneConfig {
   lighting: { ambientIntensity: number; fogDensity: number; exposure?: number; fogColor?: string; moon?: number; /** image-based fill (NightSky) intensity */ gi?: number }
   /** Optional rendering-quality authoring. Omitted scenes retain the legacy image. */
   rendering?: RenderSettingsPatch
-  audio: { ambience: { sound: string; volume: number }[]; music: string | null }
+  audio: { ambience: { sound: string; volume: number }[]; music: string | null; backgroundVolume?: number; /** Remaining bed level during speech; default 0.7. */ ducking?: number; orchestration?: import('../audio/orchestration').AdaptiveScorePlan }
   cues: Cue[]
   /** Optional environmental effects authored in the Studio. Empty by default. */
   effects?: EnvironmentEffect[]
   /** Set dressing selected by the story branch. */
-  props?: { horse?: 'room' | 'carried' | 'meera' | 'absent' | 'inventory'; footprints?: boolean; cassette?: boolean; paperBurn?: { at: number; duration: number }; groundMist?: GroundMistConfig; rain?: RainConfig; forest?: ForestSettings; referenceStudy?: import('../reference/compose').ReferenceStudy; choreography?: import('./choreography').ChoreographyPlan; cce?: import('../cce/types').CceTrack; world?: import('../world/types').SceneSpecification }
+  props?: { acting?: Record<string, import('../characters/performance').FacePerformanceSettings>; house?: { interior?: boolean; photo?: boolean; photoBack?: boolean | { at: number } }; horse?: 'room' | 'carried' | 'meera' | 'absent' | 'inventory'; footprints?: boolean; cassette?: boolean; paperBurn?: { at: number; duration: number }; groundMist?: GroundMistConfig; rain?: RainConfig; forest?: ForestSettings; referenceStudy?: import('../reference/compose').ReferenceStudy; choreography?: import('./choreography').ChoreographyPlan; characterChoreography?: import('./characterChoreography').CharacterSequence; cce?: import('../cce/types').CceTrack; world?: import('../world/types').SceneSpecification }
   /** Technique macros (cinematic/techniques.ts) — expanded into cues at build time. */
   techniques?: import('./techniques').TechniqueUse[]
 }

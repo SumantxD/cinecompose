@@ -1,7 +1,7 @@
 import * as THREE from 'three'
 import { createCharacterRig } from './rig.ts'
 import { solveTwoBone } from './pose.ts'
-import { DEFAULT_MOTION } from './types.ts'
+import { DEFAULT_MOTION, FOOT_ANKLE_HEIGHT } from './types.ts'
 import type { CharacterClip, FacialChannel, Vec3 } from './types.ts'
 import sourceMetadata from './animation-source.ts'
 
@@ -329,11 +329,11 @@ export function bakeAuthoredMotion(definition: AnimationDefinition, settings: Au
         let displacement = stride * travel * (1 + (side === 'left' ? 1 : -1) * (g.asymmetry ?? 0))
         if (g.backwards) displacement *= -1
         const x = sign * .085 + (g.side ?? 0) * displacement, z = g.side ? 0 : displacement
-        const target = new THREE.Vector3(x, .08 + lift, z)
+        const target = new THREE.Vector3(x, FOOT_ANKLE_HEIGHT + lift, z)
         farthest = Math.max(farthest, Math.hypot(x - sign * .085, z))
         targets.push(target)
       }
-      rig.bones.hips.position.y = Math.min(rig.bones.hips.position.y, Math.sqrt(Math.max(.01, length * length - farthest * farthest)) + .08)
+      rig.bones.hips.position.y = Math.min(rig.bones.hips.position.y, Math.sqrt(Math.max(.01, length * length - farthest * farthest)) + FOOT_ANKLE_HEIGHT)
       rig.group.updateMatrixWorld(true)
       for (const [index, side] of (['left', 'right'] as const).entries()) {
         rig.bones[`${side}Ankle`].rotation.x = sine(phase + index * .5) * .025

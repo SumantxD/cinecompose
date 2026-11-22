@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { cceFrame } from '../cce/runtime'
+import { characterRuntime } from '../cinematic/CharacterCameraRig'
 
 /** Seekable flash/black/editorial layer; mounts once and reads the same clock state as export. */
 export function ChoreographyOverlay() {
@@ -10,7 +11,7 @@ export function ChoreographyOverlay() {
     let raf = 0
     const update = () => {
       if (black.current) black.current.style.opacity = String(cceFrame.blackout)
-      if (flash.current) flash.current.style.opacity = String(cceFrame.flash)
+      if (flash.current) flash.current.style.opacity = String(Math.max(cceFrame.flash, characterRuntime.flash))
       if (text.current) {
         text.current.textContent = cceFrame.text ?? ''
         text.current.style.opacity = cceFrame.text ? '1' : '0'

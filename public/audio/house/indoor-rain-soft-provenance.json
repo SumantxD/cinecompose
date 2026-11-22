@@ -1,0 +1,284 @@
+{
+  "status": "generated-awaiting-listening-review",
+  "approved": false,
+  "application": "Audio Studio MCP 1.2.0",
+  "applicationRevision": "9ee4eca519fa93a93f7e9f60cee18c64aa095fe0",
+  "model": "sm-sfx + same-s",
+  "modelSourceRevision": "77e0398c26f7d22d801ec1bb036307e8b231f741",
+  "weightRevision": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+  "license": "Stability AI Community License",
+  "chosenSeed": 201,
+  "selection": {
+    "candidates": [
+      {
+        "seed": 201,
+        "highFrequencyRmsMedianDb": -13.676532936980458,
+        "highFrequencyImpulseDb": 6.825484525368697,
+        "highFrequencyEnergyShare": 0.4274466429712574,
+        "rms": 0.013673397170173376
+      },
+      {
+        "seed": 202,
+        "highFrequencyRmsMedianDb": -15.547947219812572,
+        "highFrequencyImpulseDb": 8.53937184706692,
+        "highFrequencyEnergyShare": 0.11672284707727872,
+        "rms": 0.02488871536861459
+      }
+    ],
+    "selectedSeed": 201,
+    "selectionBasis": "Lower 3.5–12 kHz frame-impulse contrast between these two generated candidates; not a hearing verdict or proof that metallic sounds are absent.",
+    "approval": false
+  },
+  "source": {
+    "source": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_soft_wooden_interior_rain_201.wav",
+    "args": {
+      "audio_type": "sfx",
+      "duration_seconds": 24,
+      "seed": 201,
+      "title": "House in the Rain - soft wooden interior rain 201",
+      "prompt": "Continuous natural rain heard from inside a dry wooden house: a dense, soft, diffuse patter through thick timber walls, muted wet leaves and gentle water runoff outside. A warm broad wash of real rainfall with no individual droplet standing out, no metallic pings and no tinkling.",
+      "sound_source": "Dense rain landing on wet leaves and wet ground outside thick wooden walls. The sound reaches the listener through timber and a covered porch, with soft distant water runoff.",
+      "sound_action": "Steady, densely overlapping soft patter. Organic small variations in rain intensity without a rhythm, isolated impacts, discrete drip echoes, ticking, ringing, pulsing or sudden level changes.",
+      "sound_material": "Water, thick damp timber and soaked leaves only. No metal, no tin, no glass impacts, no ceramic, no containers, no resonant surfaces and no hard droplets.",
+      "sound_space": "Sheltered and close inside a wooden hallway with closed shutters. Rain is diffuse on both sides, soft and natural, never a metallic room, tiled bathroom or reverberant metal shed.",
+      "negative_prompt": "tin, metallic, metal, tinkling, pinging, ringing, chimes, glass impacts, glass ringing, isolated drips, ticking, clicking, percussion, melodic rain, musical notes, buckets, pots, pans, dishes, bathroom reverb, voices, music, footsteps, thunder, wind, birds, electrical hum, static, sweeping synthesizer"
+    },
+    "jobId": "68ca783a3385",
+    "server": {
+      "version": "1.2.0",
+      "backend": "sa3-mlx",
+      "model": "sm-sfx + same-s",
+      "loaded": true,
+      "max_seconds": 120,
+      "sample_rate": 44100,
+      "output_dir": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output",
+      "default_seconds": {
+        "music": 60,
+        "instrument": 12,
+        "sfx": 5,
+        "raw": 30
+      },
+      "jobs": {
+        "queued": 0,
+        "running": 0
+      }
+    },
+    "job": {
+      "id": "68ca783a3385",
+      "tool": "generate_audio",
+      "arguments": {
+        "audio_type": "sfx",
+        "duration_seconds": 24,
+        "seed": 201,
+        "title": "House in the Rain - soft wooden interior rain 201",
+        "prompt": "Continuous natural rain heard from inside a dry wooden house: a dense, soft, diffuse patter through thick timber walls, muted wet leaves and gentle water runoff outside. A warm broad wash of real rainfall with no individual droplet standing out, no metallic pings and no tinkling.",
+        "sound_source": "Dense rain landing on wet leaves and wet ground outside thick wooden walls. The sound reaches the listener through timber and a covered porch, with soft distant water runoff.",
+        "sound_action": "Steady, densely overlapping soft patter. Organic small variations in rain intensity without a rhythm, isolated impacts, discrete drip echoes, ticking, ringing, pulsing or sudden level changes.",
+        "sound_material": "Water, thick damp timber and soaked leaves only. No metal, no tin, no glass impacts, no ceramic, no containers, no resonant surfaces and no hard droplets.",
+        "sound_space": "Sheltered and close inside a wooden hallway with closed shutters. Rain is diffuse on both sides, soft and natural, never a metallic room, tiled bathroom or reverberant metal shed.",
+        "negative_prompt": "tin, metallic, metal, tinkling, pinging, ringing, chimes, glass impacts, glass ringing, isolated drips, ticking, clicking, percussion, melodic rain, musical notes, buckets, pots, pans, dishes, bathroom reverb, voices, music, footsteps, thunder, wind, birds, electrical hum, static, sweeping synthesizer"
+      },
+      "status": "done",
+      "position": null,
+      "created": 1795344854.5754151,
+      "started": 1795344854.575619,
+      "finished": 1795344857.322931,
+      "elapsed": 2.7,
+      "waited": 0,
+      "result": {
+        "prompt_used": "TrackType: SFX, Continuous natural rain heard from inside a dry wooden house: a dense, soft, diffuse patter through thick timber walls, muted wet leaves and gentle water runoff outside. A warm broad wash of real rainfall with no individual droplet standing out, no metallic pings and no tinkling, Dense rain landing on wet leaves and wet ground outside thick wooden walls. The sound reaches the listener through timber and a covered porch, with soft distant water runoff, Steady, densely overlapping soft patter. Organic small variations in rain intensity without a rhythm, isolated impacts, discrete drip echoes, ticking, ringing, pulsing or sudden level changes, Water, thick damp timber and soaked leaves only. No metal, no tin, no glass impacts, no ceramic, no containers, no resonant surfaces and no hard droplets, Sheltered and close inside a wooden hallway with closed shutters. Rain is diffuse on both sides, soft and natural, never a metallic room, tiled bathroom or reverberant metal shed.",
+        "seconds": 24,
+        "model": "sm-sfx + same-s",
+        "wall_seconds": 2.72,
+        "realtime_factor": 8.83,
+        "included_model_load": true,
+        "candidates": [
+          {
+            "path": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_soft_wooden_interior_rain_201.wav",
+            "seed": 201,
+            "peak_dbfs": -8.42,
+            "raw_peak_dbfs": -8.42,
+            "ceiling_gain_db": 0,
+            "metadata": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_soft_wooden_interior_rain_201.wav.json"
+          }
+        ]
+      },
+      "error": null
+    },
+    "sha256": "fdab375d005d74374e9af22bbcec863f91889f52c1d1ccdd67e5c54a0f13b5f9",
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "pcm_s24le",
+          "codec_long_name": "PCM signed 24-bit little-endian",
+          "codec_type": "audio",
+          "codec_tag_string": "[1][0][0][0]",
+          "codec_tag": "0x0001",
+          "sample_fmt": "s32",
+          "sample_rate": "44100",
+          "channels": 2,
+          "bits_per_sample": 24,
+          "initial_padding": 0,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/44100",
+          "duration_ts": 1058400,
+          "duration": "24.000000",
+          "bit_rate": "2116800",
+          "bits_per_raw_sample": "24",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          }
+        }
+      ],
+      "format": {
+        "filename": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_soft_wooden_interior_rain_201.wav",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "wav",
+        "format_long_name": "WAV / WAVE (Waveform Audio)",
+        "duration": "24.000000",
+        "size": "6350444",
+        "bit_rate": "2116814",
+        "probe_score": 99
+      }
+    },
+    "approval": false
+  },
+  "playback": [
+    {
+      "seed": 201,
+      "playback": {
+        "time": 0.92881,
+        "paused": false,
+        "muted": false,
+        "volume": 1,
+        "file": "House_in_the_Rain_-_soft_wooden_interior_rain_201.wav"
+      }
+    },
+    {
+      "seed": 202,
+      "playback": {
+        "time": 0.934568,
+        "paused": false,
+        "muted": false,
+        "volume": 1,
+        "file": "House_in_the_Rain_-_soft_wooden_interior_rain_202.wav"
+      }
+    }
+  ],
+  "master": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_soft_interior_rain_loop_v2.wav",
+  "masterPlayback": {
+    "time": 0.939807,
+    "paused": false,
+    "muted": false,
+    "volume": 1,
+    "file": "House_in_the_Rain_-_soft_interior_rain_loop_v2.wav"
+  },
+  "masterStopped": true,
+  "basePreset": "game_loop",
+  "settings": {
+    "normalize": "loudness",
+    "targetLUFS": "-23",
+    "loop": true,
+    "crossfade": "1200",
+    "sampleRate": "48000",
+    "format": "wav",
+    "peak": "-1",
+    "mono": false
+  },
+  "job": {
+    "id": "adc0045f487b",
+    "tool": "process_audio",
+    "arguments": {
+      "input_audio": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_soft_wooden_interior_rain_201.wav",
+      "trim_silence": false,
+      "mono": false,
+      "normalize": "loudness",
+      "loop": true,
+      "fade_in_ms": 0,
+      "fade_out_ms": 0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "peak_ceiling_db": -1,
+      "target_lufs": -23,
+      "loop_crossfade_ms": 1200,
+      "title": "House in the Rain - soft interior rain loop v2"
+    },
+    "status": "done",
+    "position": null,
+    "created": 1795345761.6762428,
+    "started": 1795345761.676446,
+    "finished": 1795345763.551316,
+    "elapsed": 1.9,
+    "waited": 0,
+    "result": {
+      "path": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_soft_interior_rain_loop_v2.wav",
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "seconds": 22.8,
+      "steps": [
+        "resample 44100→48000",
+        "loudnorm -23.0 LUFS",
+        "loop xfade 1200.0 ms"
+      ],
+      "peak": 0.888,
+      "peak_dbfs": -1.04,
+      "rms": 0.0371,
+      "input_lufs": -33.88,
+      "input_true_peak_db": -7.94,
+      "output_lufs": -23.1,
+      "loudnorm_mode": "dynamic",
+      "metadata": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_soft_interior_rain_loop_v2.wav.json"
+    },
+    "error": null
+  },
+  "sha256": "42e3a02af8fbe5f86e59ac7c16b01fa804f40c087a861cb9ad45ddf9a146c07d",
+  "bytes": 6566444,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bits_per_sample": 24,
+        "duration": "22.800000"
+      }
+    ]
+  },
+  "levels": [
+    "mean_volume: -28.6 dB",
+    "max_volume: -1.0 dB"
+  ],
+  "output": "public/audio/house/indoor_rain_soft.wav",
+  "syntheticTinSchedulerDisabled": true,
+  "errors": [],
+  "notes": [
+    "Fresh SFX-model generation, not a filter on previous indoor or outdoor rain.",
+    "Native game-loop export: stereo 48 kHz / 24-bit PCM with a 1.2-second overlap and a -23 LUFS target. No frequency filter applied by this processing pass.",
+    "Generated candidate pending listening review. Spectral diagnostics and model metadata alone cannot certify absence of metallic perception or seamless looping."
+  ]
+}

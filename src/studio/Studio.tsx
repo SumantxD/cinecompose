@@ -10,6 +10,7 @@ import { moveCameraAim, moveCameraPoint, movePathHandle, pathFromShot, setNodeMo
 import { expandTechniques } from '../cinematic/techniques'
 import { BY_ID, compileCues } from '../cce/engine'
 import { audioReady } from '../app/Overlay'
+import { AudioManager } from '../audio/AudioManager.ts'
 import { useStudio, type StudioState } from './studioStore'
 import { DirectorFrameControls } from './DirectorFrameControls'
 import { ChoreographyPanel } from './ChoreographyPanel'
@@ -17,6 +18,8 @@ import { EffectCreator, JsonEditor, NudgeCamera } from './AuthoringTools'
 import { EnvironmentFx } from './EnvironmentFx'
 import { WorldBuilder } from './WorldBuilder'
 import { RenderPanel } from './RenderPanel'
+import { SoundPanel } from './SoundPanel'
+import { FaceInspector } from './FaceInspector.tsx'
 import { reconcileReferenceFrames } from '../reference/compose.ts'
 import { validateScene } from '../cinematic/validate.ts'
 import { ChoreographyOverlay } from '../components/ChoreographyOverlay'
@@ -39,7 +42,7 @@ const r2 = (n: number) => Math.round(n * 100) / 100
 const vec = (v: { x: number; y: number; z: number }): Vec3 => [r2(v.x), r2(v.y), r2(v.z)]
 
 type PanelTab = StudioState['panelTab']
-const PANEL_TABS: [PanelTab, string][] = [['scene', 'Scene'], ['choreography', 'Choro.'], ['render', 'Rendering'], ['world', 'World Builder'], ['fx', 'Environment FX']]
+const PANEL_TABS: [PanelTab, string][] = [['scene', 'Scene'], ['face', 'Face'], ['audio', 'Sound & BGM'], ['choreography', 'Choro.'], ['render', 'Rendering'], ['world', 'World Builder'], ['fx', 'Environment FX']]
 
 function cueLabel(c: Cue) {
   switch (c.action) {
@@ -130,6 +133,7 @@ export function Studio() {
     player.setPaused(!useStudio.getState().playing)
   }
   const play = (on: boolean) => {
+    AudioManager.stopAudition()
     if (useStudio.getState().exporting) return
     if (on && clock.t >= cfg.duration - 0.05) seek(0)
     st.set({ playing: on, t: clock.t })
@@ -321,7 +325,7 @@ export function Studio() {
         <button onClick={() => { play(false); setAdding(true); selectPanel('scene') }} className={adding ? 'on' : ''} title="Add a light, entity, sound, title or fade at the playhead">✦ Cue at playhead</button>
         <select className="st-nav-speed" value={st.navSpeed} onChange={(e) => st.set({ navSpeed: +e.target.value })} title="Director navigation and pan speed">{[0.5, 1, 2, 4].map((n) => <option key={n} value={n}>Nav {n}×</option>)}</select>
         <button onClick={() => st.set({ guides: !st.guides })} className={st.guides ? 'on' : ''} title="Numbered camera points, clickable pipes, effect handles and live camera">◈</button>
-        <button aria-label={muted ? 'Unmute' : 'Mute'} onClick={() => { const m = !useStore.getState().muted; useStore.getState().set({ muted: m }); Howler.mute(!st.playing || m) }} title="Audio follows this setting during Play. Pause and scrubbing are always silent.">{muted ? '🔇' : '🔊'}</button>
+        <button aria-label={muted ? 'Unmute' : 'Mute'} onClick={() => { const m = !useStore.getState().muted; useStore.getState().set({ muted: m }); Howler.mute(!st.playing || m) }} title="Audio follows this setting during Play. Pause and scrubbing are always silent.">{muted ? '🔇 Sound off' : '🔊 Sound on'}</button>
         <span className="st-grow" />
         <button onClick={record} disabled={recording || st.exporting} title="Real-time canvas capture with audio; use Choreography for deterministic frame-stepped export">{recording ? '● Recording…' : '⏺ Record clip'}</button>
         <button onClick={save} disabled={st.exporting} className={dirty ? 'st-save dirty' : 'st-save'} title="Write to the scene file (⌘S)">{dirty ? '💾 Save changes' : '✓ Saved'}</button>
@@ -368,6 +372,8 @@ export function Studio() {
           </nav>
           {adding && <EffectCreator onClose={() => setAdding(false)} />}
           <div id="panel-choreography" role="tabpanel" aria-labelledby="tab-choreography" hidden={panelTab !== 'choreography'}><ChoreographyPanel onStatus={setStatus} /></div>
+          <div id="panel-face" role="tabpanel" aria-labelledby="tab-face" hidden={panelTab !== 'face'}><FaceInspector /></div>
+          <div id="panel-audio" role="tabpanel" aria-labelledby="tab-audio" hidden={panelTab !== 'audio'}><SoundPanel onPlay={play} onSeek={seek} /></div>
           <div id="panel-render" role="tabpanel" aria-labelledby="tab-render" hidden={panelTab !== 'render'}>
             <RenderPanel />
           </div>

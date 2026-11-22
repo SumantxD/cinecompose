@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "house-listen-this-time",
+  "episodeId": "house-in-rain",
+  "width": 720,
+  "height": 1280,
+  "warning": { "knot": "warning", "sceneId": "house_warning", "start": 10.3, "choiceHold": 2.4, "badIndex": 0, "correctIndex": 1 },
+  "wrong": { "sceneId": "house_trap", "end": 7.2, "rewindSpeed": 2 },
+  "correct": { "sceneId": "house_refuse", "end": 13.5 },
+  "correctDecisionHold": 1.2,
+  "endHold": 1.6,
+  "labels": {
+    "wrong": "YOU IGNORED HER WARNING",
+    "rewind": "REWIND TO THE CHOICE",
+    "correct": "THIS TIME, YOU LISTENED",
+    "end": "What would you do?"
+  }
+}

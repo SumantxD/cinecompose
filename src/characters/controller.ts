@@ -2,7 +2,7 @@ import * as THREE from 'three'
 import type { CharacterRig } from './rig.ts'
 import { DEFAULT_MOTION } from './types.ts'
 import type { AnimationContext, CharacterClip, CharacterMotion, FacialChannel, IKTarget } from './types.ts'
-import { samplePositionKeys, sampleRotationKeys, sampleScalarKeys, solveTwoBone } from './pose.ts'
+import { samplePositionKeys, sampleRotationKeys, sampleScalarKeys, solveTwoBone, placeFeetOnGround } from './pose.ts'
 import { CharacterAnimation, sharedAnimationLibrary, ANIMATION_STATES } from './library.ts'
 import type { ClipPlayOptions } from './library.ts'
 import type { AuthoringSettings } from './motion-pack.ts'
@@ -12,6 +12,14 @@ import { DialogueController } from './lipsync.ts'
 
 const euler = new THREE.Euler(), clipRotation = new THREE.Quaternion(), clipPosition = new THREE.Vector3(), eyeDirection = new THREE.Vector3()
 const FACE_CHANNELS: FacialChannel[] = ['mouthOpen', 'smile', 'frown', 'eyes', 'browAngle', 'browRaise', 'eyeShift']
+
+export type FaceChannels = Record<FacialChannel, number>
+
+export function sampleFaceKeys(clip: CharacterClip | undefined, time: number, defaults: FaceChannels): FaceChannels {
+  if (!clip?.face) return defaults
+  for (const channel of FACE_CHANNELS) defaults[channel] = sampleScalarKeys(clip.face[channel], time) ?? defaults[channel]
+  return defaults
+}
 
 interface FacialOverride {
   clip?: CharacterClip
@@ -110,13 +118,6 @@ export class CharacterController {
     }
   }
 
-  private faceValues(clip: CharacterClip | undefined, time: number, m: CharacterMotion): Record<FacialChannel, number> {
-    const defaults = this.baseFace(m, time)
-    if (!clip?.face) return defaults
-    for (const channel of FACE_CHANNELS) defaults[channel] = sampleScalarKeys(clip.face[channel], time) ?? defaults[channel]
-    return defaults
-  }
-
   private currentFace(): Record<FacialChannel, number> {
     const influences = this.rig.face.mouth.morphTargetInfluences ?? [0, 0, 0]
     return {
@@ -129,9 +130,9 @@ export class CharacterController {
 
   private applyFace(clipTime: number, m: CharacterMotion, time: number, externalClip?: CharacterClip, evaluation?: ReturnType<CharacterAnimation['sample']>, context?: AnimationContext): void {
     const rig = this.rig
-    const current = this.faceValues(externalClip, clipTime, m)
+    const current = sampleFaceKeys(externalClip, clipTime, this.baseFace(m, time))
     if (evaluation?.previousClip) {
-      const previous = this.faceValues(evaluation.previousClip, evaluation.previousTime, evaluation.previousClip.motion)
+      const previous = sampleFaceKeys(evaluation.previousClip, evaluation.previousTime, this.baseFace(evaluation.previousClip.motion, evaluation.previousTime))
       for (const channel of FACE_CHANNELS) current[channel] = THREE.MathUtils.lerp(previous[channel], current[channel], evaluation.blend)
     }
     const overlay = this.faceOverride
@@ -140,7 +141,7 @@ export class CharacterController {
       if (overlay.clip) {
         const elapsed = Math.max(0, time - overlay.anchor) * overlay.rate
         const targetTime = overlay.clip.loop === false ? Math.min(elapsed, overlay.clip.duration) : elapsed % overlay.clip.duration
-        const target = this.faceValues(overlay.clip, targetTime, m)
+        const target = sampleFaceKeys(overlay.clip, targetTime, this.baseFace(m, time))
         for (const channel of FACE_CHANNELS) current[channel] = THREE.MathUtils.lerp(overlay.from[channel], target[channel], weight)
         const targetHead = new THREE.Quaternion()
         sampleRotationKeys(overlay.clip.tracks.head?.rotation, targetTime, targetHead)
@@ -193,6 +194,9 @@ export class CharacterController {
     time = this.clipPausedAt ?? time
     const evaluation = context.clip ? undefined : this.animationPlayer?.sample(time)
     const clip = context.clip ?? evaluation?.clip, m = clip?.motion ?? this.motion
+    const previousClip = context.previousClip ?? evaluation?.previousClip
+    const previousTime = context.previousClipTime ?? evaluation?.previousTime
+    const blend = context.blend ?? evaluation?.blend ?? 1
     const seed = m.seed ?? 0.371
     for (const [name, bone] of Object.entries(bones)) {
       bone.position.copy(rig.rest[name].position)
@@ -224,17 +228,32 @@ export class CharacterController {
     if (m.posture === 'disturbed') bones.head.quaternion.multiply(new THREE.Quaternion().setFromEuler(euler.set(0.04, 0, 0.13)))
 
     const clipTime = clip ? THREE.MathUtils.clamp(context.clip ? (context.clipTime ?? time) : (evaluation?.clipTime ?? time), 0, clip.duration) : 0
-    if (clip) for (const [name, track] of Object.entries(clip.tracks)) {
-      const bone = bones[name]
-      if (!bone) continue
-      sampleRotationKeys(track.rotation, clipTime, bone.quaternion)
-      samplePositionKeys(track.position, clipTime, bone.position)
-      if (evaluation?.previousClip) {
-        clipRotation.copy(bone.quaternion); clipPosition.copy(bone.position)
-        sampleRotationKeys(evaluation.previousClip.tracks[name]?.rotation, evaluation.previousTime, bone.quaternion)
-        samplePositionKeys(evaluation.previousClip.tracks[name]?.position, evaluation.previousTime, bone.position)
-        bone.quaternion.slerp(clipRotation, evaluation.blend)
-        bone.position.lerp(clipPosition, evaluation.blend)
+    // Blend across the union of both clips' tracks: a bone driven by only one clip must
+    // ease to/from the rest pose, not snap when the clips' track sets differ.
+    if (clip) {
+      const names = new Set(Object.keys(clip.tracks))
+      if (previousClip && blend < 1) for (const name of Object.keys(previousClip.tracks)) names.add(name)
+      for (const name of names) {
+        const bone = bones[name]
+        if (!bone) continue
+        const track = clip.tracks[name]
+        if (track) {
+          sampleRotationKeys(track.rotation, clipTime, bone.quaternion)
+          samplePositionKeys(track.position, clipTime, bone.position)
+        }
+        if (previousClip && blend < 1) {
+          clipRotation.copy(bone.quaternion); clipPosition.copy(bone.position)
+          const previous = previousClip.tracks[name]
+          if (previous) {
+            sampleRotationKeys(previous.rotation, previousTime ?? 0, bone.quaternion)
+            samplePositionKeys(previous.position, previousTime ?? 0, bone.position)
+          } else {
+            bone.quaternion.copy(rig.rest[name].quaternion)
+            bone.position.copy(rig.rest[name].position)
+          }
+          bone.quaternion.slerp(clipRotation, blend)
+          bone.position.lerp(clipPosition, blend)
+        }
       }
     }
     rig.group.updateMatrixWorld(true)
@@ -272,6 +291,7 @@ export class CharacterController {
       for (const [name, from] of Object.entries(this.from)) bones[name].quaternion.slerpQuaternions(from, bones[name].quaternion, amount)
       if (amount === 1 || time < this.started) this.from = null
     }
+    if (context.footPlacement) placeFeetOnGround(rig, context.footPlacement.groundY, context.footPlacement.swingHeight)
     this.applyFace(clipTime, m, time, clip, evaluation, context)
     rig.group.updateMatrixWorld(true)
   }
