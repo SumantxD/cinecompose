@@ -10,6 +10,7 @@ import { homedir } from 'node:os'
 import { validateScene } from './src/cinematic/validate.ts'
 import { voiceProductionEndpoint } from './src/voice/devServer.ts'
 import { assembleRewind } from './src/reels/assembleRewind.ts'
+import { MAX_REEL_FRAMES, MAX_REEL_SECONDS } from './src/studio/reelLimits'
 
 // Compiles .ink scripts to Ink JSON at build time; script errors fail the build / show in the dev overlay.
 function ink(): Plugin {
@@ -147,7 +148,7 @@ function reels(): Plugin {
           if (url.pathname === '/frame') {
             if (encodingJob) return text(res, 409, 'Another export is encoding.')
             const index = +(url.searchParams.get('index') ?? '-1')
-            if (!Number.isInteger(index) || index < 0 || index > 1799) return text(res, 400, 'Invalid frame index.')
+            if (!Number.isInteger(index) || index < 0 || index >= MAX_REEL_FRAMES) return text(res, 400, 'Invalid frame index.')
             const body = await postBody(req)
             if (body.length < 16 || body[0] !== 0xff || body[1] !== 0xd8 || body[2] !== 0xff) return text(res, 400, 'Expected a JPEG frame.')
             mkdirSync(folder, { recursive: true })
@@ -156,16 +157,16 @@ function reels(): Plugin {
           }
           if (url.pathname === '/encode') {
             if (encodingJob) return text(res, 409, 'Another export is encoding.')
-            const input = JSON.parse((await postBody(req, 20 * 1024 * 1024)).toString()) as Record<string, unknown>
+            const input = JSON.parse((await postBody(req, 48 * 1024 * 1024)).toString()) as Record<string, unknown>
             const formats = [[720, 1280], [1080, 1920], [1280, 720], [1920, 1080]]
-            if (!formats.some(([w, h]) => input.width === w && input.height === h) || input.fps !== 30 || !Number.isInteger(input.frames) || Number(input.frames) < 1 || Number(input.frames) > 1800) return text(res, 400, 'Choose a supported size and 1–1800 frames at 30 fps.')
+            if (!formats.some(([w, h]) => input.width === w && input.height === h) || input.fps !== 30 || !Number.isInteger(input.frames) || Number(input.frames) < 1 || Number(input.frames) > MAX_REEL_FRAMES) return text(res, 400, `Choose a supported size and 1–${MAX_REEL_FRAMES} frames at 30 fps.`)
             if (typeof input.sceneId !== 'string' || !/^[a-z][\w-]{2,63}$/.test(input.sceneId)) return text(res, 400, 'Invalid scene id.')
             const count = Number(input.frames)
             for (let i = 0; i < count; i++) if (!existsSync(resolve(folder, `frame_${String(i).padStart(6, '0')}.jpg`))) return text(res, 400, `Missing frame ${i}. Nothing was encoded.`)
             const output = resolve('exports', `${job}.mp4`)
             if (existsSync(output)) return text(res, 409, 'Export already exists; it will not be overwritten.')
             const audio = input.audio === undefined ? null : typeof input.audio === 'string' ? Buffer.from(input.audio, 'base64') : null
-            if (input.audio !== undefined && (!audio || audio.length < 44 || audio.length > 44100 * 2 * 2 * 60 || audio.toString('ascii', 0, 4) !== 'RIFF' || audio.toString('ascii', 8, 12) !== 'WAVE')) return text(res, 400, 'Expected a bounded stereo WAV audio mix.')
+            if (input.audio !== undefined && (!audio || audio.length < 44 || audio.length > 48000 * 2 * 2 * MAX_REEL_SECONDS + 4096 || audio.toString('ascii', 0, 4) !== 'RIFF' || audio.toString('ascii', 8, 12) !== 'WAVE')) return text(res, 400, 'Expected a bounded stereo WAV audio mix.')
             if (input.audioPeak !== undefined && (typeof input.audioPeak !== 'number' || input.audioPeak < 0 || input.audioPeak > .8)) return text(res, 400, 'Invalid audio peak.')
             encodingJob = job
             try {

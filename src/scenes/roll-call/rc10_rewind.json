@@ -1,0 +1,229 @@
+{
+  "sceneId": "rc10_rewind",
+  "environment": "roll-call",
+  "duration": 2.0,
+  "shots": [
+    {
+      "type": "static",
+      "from": [
+        0.6231,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_0",
+      "duration": 0.4
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.1488,
+        1.063,
+        0.744
+      ],
+      "to": [
+        -0.16,
+        1.07,
+        0.8
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rewind_1",
+      "duration": 0.4
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.2718,
+        1.4651,
+        0.1965
+      ],
+      "to": [
+        0.29000000000000004,
+        1.47,
+        0.27
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_2",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        0.1488,
+        0.8883,
+        1.0416
+      ],
+      "to": [
+        0.16,
+        0.9099999999999999,
+        1.12
+      ],
+      "lookAt": [
+        0,
+        0.6,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rewind_3",
+      "duration": 0.4
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.5093,
+        1.4941,
+        2.2282
+      ],
+      "to": [
+        -0.47,
+        1.52,
+        2.42
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rewind_4",
+      "duration": 0.4
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 0,
+      "action": "sfx",
+      "sound": "house_light_cut",
+      "volume": 0.22
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 10,
+      "branch": "rewind",
+      "cuts": [
+        {
+          "room": "gate",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "listen",
+          "lens": "wide",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.6683937823834197
+          ],
+          "event": "outside"
+        },
+        {
+          "room": "gate",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "listen",
+          "lens": "insert",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.6683937823834197,
+            0.3471502590673575
+          ],
+          "event": "outside"
+        },
+        {
+          "room": "gate",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "listen",
+          "lens": "face",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.3471502590673575,
+            0.0
+          ],
+          "event": "outside"
+        },
+        {
+          "room": "gate",
+          "role": "dad",
+          "people": [
+            "dad",
+            "kabir"
+          ],
+          "action": "hug",
+          "lens": "insert",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.7488789237668162
+          ],
+          "event": "outside"
+        },
+        {
+          "room": "gate",
+          "role": "dad",
+          "people": [
+            "dad",
+            "kabir"
+          ],
+          "action": "hug",
+          "lens": "pair",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            0.7488789237668162,
+            0.5515695067264574
+          ],
+          "event": "outside"
+        }
+      ]
+    }
+  }
+}

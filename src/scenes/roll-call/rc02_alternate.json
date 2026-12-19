@@ -1,0 +1,561 @@
+{
+  "sceneId": "rc02_alternate",
+  "environment": "roll-call",
+  "duration": 32.75,
+  "shots": [
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc02_01_1_hallbell",
+      "duration": 2.125
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.6800000000000002,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.673,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc02_01_2_hallbell",
+      "duration": 2.125
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.7,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.6818,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc02_01_3_hallbell",
+      "duration": 2.1667
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.6800000000000002,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.673,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc02_01_4_hallbell",
+      "duration": 2.125
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.6800000000000002,
+        1.47
+      ],
+      "to": [
+        0.1488,
+        1.673,
+        1.3671
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc02_02_1_hallbell",
+      "duration": 2.25
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.6800000000000002,
+        0.8
+      ],
+      "to": [
+        -0.1488,
+        1.673,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc02_02_2_hallbell",
+      "duration": 1.9583
+    },
+    {
+      "type": "static",
+      "from": [
+        -0.18,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.1982,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc02_02_3_hallbell",
+      "duration": 2.5417
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.6800000000000002,
+        0.8
+      ],
+      "to": [
+        -0.1488,
+        1.673,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc02_03_1_hallbell",
+      "duration": 2.625
+    },
+    {
+      "type": "static",
+      "from": [
+        -0.18,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.1982,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc02_03_2_hallbell",
+      "duration": 2.7083
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc02_03_3_hallbell",
+      "duration": 2.5
+    },
+    {
+      "type": "static",
+      "from": [
+        0.29000000000000004,
+        1.47,
+        0.27
+      ],
+      "to": [
+        0.2718,
+        1.4651,
+        0.1965
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc02_04_1_hallbell",
+      "duration": 2.375
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.6800000000000002,
+        0.8
+      ],
+      "to": [
+        -0.1488,
+        1.673,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc02_04_2_hallbell",
+      "duration": 2.4583
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc02_04_3_hallbell",
+      "duration": 2.375
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.6800000000000002,
+        0.8
+      ],
+      "to": [
+        -0.1488,
+        1.673,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc02_04_4_hallbell",
+      "duration": 2.4167
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 9.417,
+      "action": "sfx",
+      "sound": "rc_bells",
+      "volume": 0.31
+    },
+    {
+      "at": 16.167,
+      "action": "sfx",
+      "sound": "rc_bells",
+      "volume": 0.31
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 2,
+      "branch": "alternate",
+      "cuts": [
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "wide",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.24878048780487805
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.24878048780487805,
+            0.4975609756097561
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.4975609756097561,
+            0.751219512195122
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.751219512195122,
+            1.0
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "grab",
+          "lens": "hand",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "grab",
+          "lens": "insert",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6234567901234568
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "grab",
+          "lens": "face",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.6234567901234568,
+            1.0
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "recoil",
+          "lens": "insert",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3351063829787234
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "recoil",
+          "lens": "face",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.3351063829787234,
+            0.6808510638297872
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "recoil",
+          "lens": "wide",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.6808510638297872,
+            1.0
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "face",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.24675324675324675
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "insert",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.24675324675324675,
+            0.5021645021645021
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "wide",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.5021645021645021,
+            0.7489177489177489
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "insert",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.7489177489177489,
+            1.0
+          ]
+        }
+      ]
+    }
+  }
+}

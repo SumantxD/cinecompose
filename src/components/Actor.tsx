@@ -11,6 +11,7 @@ import { HeadDetails } from './HeadDetails'
 import { HousePhotograph } from './HousePhotograph'
 import { StageModeContext, ActingContext } from '../app/StageContext'
 import { createFacialFeatures, applyExpression } from '../characters/face.ts'
+import { EvilFace } from '../characters/evilFace'
 import { registerCharacterActor } from '../cinematic/CharacterCameraRig.ts'
 import { FacePerformance } from '../characters/performance.ts'
 import { useStore } from '../state/store'
@@ -32,10 +33,25 @@ export interface Look {
 
 export type ActorRole = 'adult' | 'mother' | 'girl' | 'boy'
 
+// Malo's villain rig: glossy black, so the glowing decal face and a specular highlight are all that read.
+const VILLAIN = new THREE.MeshStandardMaterial({ color: '#09090b', roughness: .32, metalness: .1 })
+
 const AARAV: Look = { jacket: '#2b2a26', trousers: '#1b1c20', skin: '#4e3a2e', hair: '#080808' }
 
+/** One-arm gestures (x: + is back, − is forward/up). The +x arm acts; props attach to its hand (`hold` cue). */
+const GESTURES: Record<string, (t: number) => { shoulder: number; elbow: number; sway?: number; other?: number; otherElbow?: number }> = {
+  ring: t => ({ shoulder: -1.25 + Math.sin(t * 9) * .4, elbow: -.15 }),           // a handbell swung in forward arcs
+  wipe: t => ({ shoulder: -2.15 + Math.sin(t * 2.6) * .12, elbow: -.35, sway: Math.sin(t * 2.6) * .45 }),  // duster across a board in front
+  write: t => ({ shoulder: -1.75 + Math.sin(t * 7) * .05, elbow: -.4, sway: Math.sin(t * 3.5) * .12 }),     // chalk on a board in front
+  phone: () => ({ shoulder: -.25, elbow: -1.9, sway: -.5 }),                                 // looking at a phone held at chest height
+  mic: () => ({ shoulder: -.3, elbow: -2.1, sway: -.3 }),                                    // speaking into a hand-held mic
+  offer: () => ({ shoulder: -1.2, elbow: -.2 }),                                   // holding something out to someone
+  cover: () => ({ shoulder: -1.35, elbow: -.5, other: -.9, otherElbow: -.6 }),      // a hand over someone's mouth, the other on their shoulder
+  carry: () => ({ shoulder: -.45, elbow: -1.0 }),                                  // a book or register held against the body
+}
+
 /** Steps follow the posed foot contact; stable event keys choose surface variations. */
-export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, height = 1.74, steps = 'footstep', carrying = false, groundAt, role = 'adult', heldPhoto = false, photoBack = false }: { id: string; position?: Vec3; rotationY?: number; look?: Look; height?: number; steps?: string; carrying?: boolean; groundAt?: (x: number, z: number) => number; role?: ActorRole; heldPhoto?: boolean; photoBack?: boolean | { at: number } }) {
+export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, height = 1.74, steps = 'footstep', carrying = false, groundAt, role = 'adult', heldPhoto = false, photoBack = false, tears }: { tears?: boolean; id: string; position?: Vec3; rotationY?: number; look?: Look; height?: number; steps?: string; carrying?: boolean; groundAt?: (x: number, z: number) => number | undefined; role?: ActorRole; heldPhoto?: boolean; photoBack?: boolean | { at: number } }) {
   const { state, root, update } = useGlide(id, position, rotationY)
   const { director } = useContext(StageModeContext)
   const acting = useContext(ActingContext)[id]
@@ -59,13 +75,14 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
     lArm: useRef<THREE.Group>(null!), rArm: useRef<THREE.Group>(null!), lElbow: useRef<THREE.Group>(null!), rElbow: useRef<THREE.Group>(null!),
   }
   const posedHead = useRef<THREE.Group>(null!)
+  const evil = state?.evil || undefined, villainBody = !!evil?.body
   const m = useMemo(() => ({
-    jacket: periodMaterial('denim', look.jacket),
-    trousers: periodMaterial('denim', look.trousers),
-    skin: new THREE.MeshStandardMaterial({ color: look.skin, roughness: 0.6 }),
-    hair: new THREE.MeshStandardMaterial({ color: look.hair, roughness: 0.35 }),
+    jacket: villainBody ? VILLAIN : periodMaterial('denim', look.jacket),
+    trousers: villainBody ? VILLAIN : periodMaterial('denim', look.trousers),
+    skin: evil ? VILLAIN : new THREE.MeshStandardMaterial({ color: look.skin, roughness: 0.6 }),
+    hair: evil ? VILLAIN : new THREE.MeshStandardMaterial({ color: look.hair, roughness: 0.35 }),
     shoe: new THREE.MeshStandardMaterial({ color: '#0e0e0e', roughness: 0.4 }),
-  }), [look])
+  }), [look, !!evil, villainBody])  // eslint-disable-line react-hooks/exhaustive-deps
   const headScale: Vec3 = role === 'girl' || role === 'boy' ? [1.27, 1.16, 1.12] : id === 'meera' ? [1.18, 1.08, 1.08] : [1, 1, 1]
   const torso = useMemo(() => {
     const prof: [number, number][] = [[0.15, 0], [0.165, 0.12], [0.175, 0.3], [0.19, 0.42], [0.2, 0.5], [0.13, 0.56], [0.05, 0.6]]
@@ -86,11 +103,12 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
     if (!performance) {
       posedHead.current.rotation.set(0, 0, 0)
       posedHead.current.scale.set(1, 1, 1)
-      applyExpression(face, role === 'boy' || state?.smile || id === 'meera' ? 'trust' : role === 'girl' ? 'grief' : 'guarded')
-      if (role === 'girl') face.details.tears.forEach(tear => { tear.visible = true })
-      if (role === 'girl' && state?.anim === 'mouth') face.mouth.morphTargetInfluences = [Math.max(0, Math.sin(clock.t * 7) * .14), 0, .3]
+      applyExpression(face, state?.expression ?? (role === 'boy' || state?.smile || id === 'meera' ? 'trust' : role === 'girl' ? 'grief' : 'guarded'))
+      if (role === 'girl' && (tears ?? true)) face.details.tears.forEach(tear => { tear.visible = true })
+      if (role === 'girl' && (state?.anim === 'mouth' || state?.anim === 'sit_mouth')) face.mouth.morphTargetInfluences = [Math.max(0, Math.sin(clock.t * 7) * .14), 0, .3]
     }
-    if (role === 'mother') {
+    face.group.visible = !evil
+    if (role === 'mother' && !evil) {
       m.skin.color.set(acting?.skinColor ?? (state?.face ? '#bab9b1' : look.skin))
       ;(face.eyes[0].material as THREE.MeshStandardMaterial).color.set(acting?.eyeColor ?? (state?.face ? '#07080c' : '#d0c9ba'))
     }
@@ -121,11 +139,18 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
       ease(j.lArm, -0.58, 0.15); ease(j.rArm, -0.58, 0.15)
       ease(j.lElbow, -0.5, 0.15); ease(j.rElbow, -0.5, 0.15)
       j.chest.current.rotation.x = 0.03 + breathe
+    } else if (anim in GESTURES) {
+      j.hips.current.position.y += (0.94 - j.hips.current.position.y) * 0.2
+      for (const r of [j.lThigh, j.rThigh, j.lKnee, j.rKnee]) ease(r, 0.02, 0.15)
+      const g = GESTURES[anim](clock.t)
+      ease(j.rArm, g.shoulder, 0.2); ease(j.rElbow, g.elbow, 0.2); j.rArm.current.rotation.z += ((g.sway ?? 0) + .06 - j.rArm.current.rotation.z) * 0.2
+      ease(j.lArm, g.other ?? 0.04, 0.15); ease(j.lElbow, g.otherElbow ?? -0.12, 0.15)
+      j.chest.current.rotation.x = 0.03 + breathe
     } else if (anim === 'wave') {
       j.hips.current.position.y += (0.94 - j.hips.current.position.y) * 0.2
       for (const r of [j.lThigh, j.rThigh, j.lKnee, j.rKnee]) ease(r, 0.02, 0.15)
       ease(j.lArm, 0.04, 0.15); ease(j.lElbow, -0.12, 0.15)
-    } else if (anim === 'sit') {
+    } else if (anim === 'sit' || anim === 'sit_mouth') {  // sit_mouth: seated while the girl's mouth moves
       j.hips.current.position.y = 0.52
       ease(j.lThigh, -1.45); ease(j.rThigh, -1.45); ease(j.lKnee, 1.45); ease(j.rKnee, 1.45)
       ease(j.lArm, -0.55); ease(j.rArm, -0.55); ease(j.lElbow, -0.9); ease(j.rElbow, -0.9)
@@ -137,13 +162,14 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
       j.chest.current.rotation.x = 0.05 + breathe
       j.chest.current.rotation.y *= 0.9
     }
-    if (ground && anim !== 'sit') {
+    if (ground && anim !== 'sit' && anim !== 'sit_mouth') {
       root.current.updateWorldMatrix(false, true)
       const left = footBounds.setFromObject(feet[0].current).min.y
       const right = footBounds.setFromObject(feet[1].current).min.y
-      root.current.position.y += ground(root.current.position.x, root.current.position.z) + 0.0005 - Math.min(left, right)
+      const floor = ground(root.current.position.x, root.current.position.z)  // undefined: off this ground, the cue's y stands
+      if (floor !== undefined) root.current.position.y += floor + 0.0005 - Math.min(left, right)
     }
-    if (stepChanged) {
+    if (stepChanged && steps) {
       const side = step % 2 === 1 ? 0 : 1
       root.current.updateWorldMatrix(false, true)
       feet[side].current.getWorldPosition(footPosition)
@@ -223,11 +249,12 @@ export function Actor({ id, position = [0, 0, 0], rotationY = 0, look = AARAV, h
             <object3D name={`${id}:anchor:right-eye`} position={[-.037, .015, .097]} />
             <object3D name={`${id}:anchor:mouth`} position={[0, -.034, .097]} />
             <primitive object={face.group} />
+            {evil && <EvilFace spec={evil} />}
             <mesh position={[0, 0.06, 0]} scale={[0.86, 1.08, 1]} material={m.skin} castShadow>
               <sphereGeometry args={[0.1, 16, 12]} />
             </mesh>
             <HeadDetails role={id === 'driver' ? 'driver' : id === 'meera' || role === 'girl' ? 'meera' : 'aarav'} material={m.hair} />
-            {role === 'mother' && <mesh position={[0, -0.05, -0.05]} scale={[1.1, 2.1, .65]} material={m.hair}><sphereGeometry args={[0.094, 14, 10]} /></mesh>}
+            {role === 'mother' && <mesh position={[0, -0.01, -0.035]} scale={[1.1, 1.75, .9]} material={m.hair}><sphereGeometry args={[0.1, 18, 12]} /></mesh>}
             <mesh position={[0, -0.045, 0]} material={m.skin}>
               <cylinderGeometry args={[0.045, 0.05, 0.09, 10]} />
             </mesh>

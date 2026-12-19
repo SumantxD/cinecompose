@@ -1,0 +1,345 @@
+{
+ "reel": "reel-01",
+ "duration": 98.5,
+ "script_duration": 96.0,
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.35,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Imagine the last bell of the year rings,",
+   "beat": [
+    0.0,
+    4.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-imagine-the-last-bell-of-the-year-rings--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 4.0,
+   "end": 7.24,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "and you stay back to finally give your crush a note.",
+   "beat": [
+    4.0,
+    7.5
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-and-you-stay-back-to-finally-give-your-c-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 7.77,
+   "end": 10.72,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "She's still inside, cleaning the board. Her duty, last day.",
+   "beat": [
+    7.5,
+    11.0
+   ],
+   "late_by": 0.27,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-she-s-still-inside-cleaning-the-board-he-ea4d7a-s198.wsola-3873d97b.wav"
+  },
+  {
+   "start": 11.25,
+   "end": 15.38,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You wait outside. Down the corridor, the peon is locking classrooms, one by one.",
+   "beat": [
+    11.0,
+    15.0
+   ],
+   "late_by": 0.25,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-you-wait-outside-down-the-corridor-the-p-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 15.91,
+   "end": 18.22,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You check your phone. Two percent battery.",
+   "beat": [
+    15.0,
+    19.0
+   ],
+   "late_by": 0.91,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-you-check-your-phone-two-percent-battery-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 19.0,
+   "end": 21.94,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "And of course, your friends have already left without you.",
+   "beat": [
+    19.0,
+    23.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-and-of-course-your-friends-have-already--ea4d7a-s199.wsola-3873d97b.wav"
+  },
+  {
+   "start": 23.0,
+   "end": 26.86,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "On the notice board, a new notice. School closes at three, sharp.",
+   "beat": [
+    23.0,
+    27.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-on-the-notice-board-a-new-notice-school--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 27.39,
+   "end": 34.15,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Under it, an old page from someone's register. Attendance after the ninth bell. Rule one. Never answer when your roll number is called.",
+   "beat": [
+    27.0,
+    36.0
+   ],
+   "late_by": 0.39,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-under-it-an-old-page-from-someone-s-regi-ea4d7a-s198.wsola-3873d97b.wav"
+  },
+  {
+   "start": 36.0,
+   "end": 37.44,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The rest is torn off.",
+   "beat": [
+    36.0,
+    39.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-the-rest-is-torn-off--ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 39.0,
+   "end": 41.01,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You laugh. The seniors and their pranks.",
+   "beat": [
+    39.0,
+    43.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-you-laugh-the-seniors-and-their-pranks--ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 43.0,
+   "end": 45.58,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The peon hangs up his hand bell, and goes.",
+   "beat": [
+    43.0,
+    45.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-the-peon-hangs-up-his-hand-bell-and-goes-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 46.34,
+   "end": 51.12,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Then, at exactly three, a bell rings. A ninth bell. There is no ninth bell.",
+   "beat": [
+    46.0,
+    50.0
+   ],
+   "late_by": 0.34,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-then-at-exactly-three-a-bell-rings-a-nin-ea4d7a-s199.wsola-56257785.wav"
+  },
+  {
+   "start": 51.88,
+   "end": 53.88,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "And outside the windows, it's suddenly night.",
+   "beat": [
+    50.0,
+    54.0
+   ],
+   "late_by": 1.88,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-and-outside-the-windows-it-s-suddenly-ni-ea4d7a-s198.wsola-56257785.wav"
+  },
+  {
+   "start": 54.41,
+   "end": 57.63,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Down below, the gate is chained. The peon is gone.",
+   "beat": [
+    54.0,
+    58.0
+   ],
+   "late_by": 0.41,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-down-below-the-gate-is-chained-the-peon--ea4d7a-s198.wsola-56257785.wav"
+  },
+  {
+   "start": 58.16,
+   "end": 61.02,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your crush has stopped cleaning. She isn't moving at all.",
+   "beat": [
+    58.0,
+    62.0
+   ],
+   "late_by": 0.16,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-your-crush-has-stopped-cleaning-she-isn--ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 62.0,
+   "end": 64.86,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Then the timetable on her door changes. Period nine. Stay.",
+   "beat": [
+    62.0,
+    66.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-then-the-timetable-on-her-door-changes-p-ea4d7a-s199.wsola-56257785.wav"
+  },
+  {
+   "start": 66.0,
+   "end": 69.06,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Footsteps. A teacher you've never seen before, with a dusty register.",
+   "beat": [
+    66.0,
+    70.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-footsteps-a-teacher-you-ve-never-seen-be-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 70.0,
+   "end": 73.34,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "She walks right past you, like you aren't even there, into 9B.",
+   "beat": [
+    70.0,
+    74.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-she-walks-right-past-you-like-you-aren-t-ea4d7a-s198.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 74.0,
+   "end": 77.89,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your crush walks to her desk and sits. And suddenly, every desk is full.",
+   "beat": [
+    74.0,
+    78.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-your-crush-walks-to-her-desk-and-sits-an-ea4d7a-s198.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 78.42,
+   "end": 79.85,
+   "role": "TEACHER",
+   "filter": "glass",
+   "text": "Roll number one.",
+   "beat": [
+    78.0,
+    82.0
+   ],
+   "late_by": 0.42,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/TEACHER-vivian-roll-number-one--2e2fe7.capped.post.glass.wav"
+  },
+  {
+   "start": 80.35,
+   "end": 81.38,
+   "role": "CHORUS",
+   "filter": "none",
+   "text": "Present.",
+   "beat": [
+    78.0,
+    82.0
+   ],
+   "late_by": 2.35,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/CHORUS-mix-present--7dcd6f.wav"
+  },
+  {
+   "start": 81.88,
+   "end": 83.0,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "She starts taking attendance.",
+   "beat": [
+    78.0,
+    82.0
+   ],
+   "late_by": 3.88,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-she-starts-taking-attendance--ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 83.53,
+   "end": 86.95,
+   "role": "TEACHER",
+   "filter": "glass",
+   "text": "\u2026twenty-two\u2026 twenty-th\u2026",
+   "beat": [
+    82.0,
+    86.0
+   ],
+   "late_by": 1.53,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/TEACHER-vivian--twenty-two-twenty-th--2e2fe7.capped.post.glass.wav"
+  },
+  {
+   "start": 87.45,
+   "end": 89.95,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your crush is twenty-three. And she's about to answer.",
+   "beat": [
+    82.0,
+    86.0
+   ],
+   "late_by": 5.45,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-your-crush-is-twenty-three-and-she-s-abo-ea4d7a-s199.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 90.48,
+   "end": 95.75,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You can open the door and pull her out, or ring the peon's hand bell and end the period.",
+   "beat": [
+    86.0,
+    92.0
+   ],
+   "late_by": 4.48,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-you-can-open-the-door-and-pull-her-out-o-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 96.51,
+   "end": 97.9,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "So, what would you do?",
+   "beat": [
+    92.0,
+    96.0
+   ],
+   "late_by": 4.51,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-01/lines/NARRATOR-ryan-so-what-would-you-do--ea4d7a-s198.wsola-eaa047c6.wav"
+  }
+ ]
+}

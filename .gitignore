@@ -5,3 +5,6 @@ exports/
 captures/
 reference-imports/
 depth-imports/
+__pycache__/
+*.pyc
+stories/extra-period/extra-period-reel-*.mp4

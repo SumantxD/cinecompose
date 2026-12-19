@@ -1,0 +1,209 @@
+{
+ "_about": "Measured from play.malo 'Subway' Parts 1-11 + 13 (435 narrator sentences). 'measured' is the reference; 'build' is what scripts/build.py uses to approach it. Re-measure with scripts/malo_voice.py + aggregate_profile.py. 'ours_approved' is the narrator the user picked by ear; where it departs from 'measured' (slower, a little higher), that's deliberate.",
+ "measured": {
+  "corpus": {
+   "reels": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P13"
+   ],
+   "narrator_sentences": 435,
+   "other_voice_sentences": 72
+  },
+  "pitch": {
+   "f0_median_hz": 92.2,
+   "f0_p10_hz": 85.0,
+   "f0_p90_hz": 103.1,
+   "within_sentence_range_st": 9.11,
+   "declination_st": -3.28
+  },
+  "contours": {
+   "statement_final_st": -3.92,
+   "statement_falling_share": 0.92,
+   "question_final_st": -5.24,
+   "question_rising_share": 0.12,
+   "n_questions": 26
+  },
+  "pace": {
+   "sentence_wps_median": 3.7,
+   "sentence_wps_p25": 3.19,
+   "sentence_wps_p75": 4.17,
+   "by_length": {
+    "1-3 words": {
+     "n": 73,
+     "wps_median": 3.57
+    },
+    "4-6": {
+     "n": 138,
+     "wps_median": 3.715
+    },
+    "7-10": {
+     "n": 129,
+     "wps_median": 3.7
+    },
+    "11+": {
+     "n": 90,
+     "wps_median": 3.77
+    }
+   },
+   "arc_thirds_wps": [
+    3.61,
+    3.63,
+    3.82
+   ],
+   "arc_thirds_f0": [
+    92.7,
+    92.9,
+    94.5
+   ]
+  },
+  "pauses": {
+   "after_comma_s": 0.34,
+   "after_period_s": 0.56,
+   "before_pivot_word_s": 0.76,
+   "before_other_sentence_s": 0.525
+  },
+  "emphasis": {
+   "position_median_0to1": 0.23,
+   "in_last_third_share": 0.15,
+   "in_first_third_share": 0.7,
+   "number_words_share": 0.05
+  },
+  "voice_quality": {
+   "hnr_db": 8.55,
+   "jitter": 0.031,
+   "shimmer": 0.116,
+   "tilt_mid_vs_low_db": -13.13,
+   "sibilance_hi_vs_low_db": -16.02,
+   "bed_in_gaps_db": 67.3,
+   "speech_db": 77.95
+  },
+  "openers": {
+   "you": 79,
+   "the": 33,
+   "if": 27,
+   "so": 23,
+   "then": 21,
+   "and": 18,
+   "but": 16,
+   "a": 13,
+   "let's": 10,
+   "it's": 9,
+   "your": 9,
+   "she": 8
+  },
+  "signature_lines": {
+   "imagine you": {
+    "n": 2,
+    "wps_median": 3.45,
+    "f0_median": 93.0,
+    "final_contour_st": -2.35,
+    "gap_before_s": 0.84
+   },
+   "so, did you": {
+    "n": 11,
+    "wps_median": 3.46,
+    "f0_median": 96.6,
+    "final_contour_st": -3.14,
+    "gap_before_s": 0.9
+   },
+   "let's rewind": {
+    "n": 11,
+    "wps_median": 2.63,
+    "f0_median": 91.5,
+    "final_contour_st": -3.87,
+    "gap_before_s": 0.72
+   },
+   "so, what": {
+    "n": 7,
+    "wps_median": 3.73,
+    "f0_median": 103.1,
+    "final_contour_st": -5.81,
+    "gap_before_s": 0.78
+   },
+   "if you": {
+    "n": 26,
+    "wps_median": 4.035,
+    "f0_median": 94.0,
+    "final_contour_st": -3.81,
+    "gap_before_s": 0.8
+   }
+  }
+ },
+ "build": {
+  "narrator_fx": {
+   "target_wps": 3.5,
+   "ceiling_wps": 3.9,
+   "pitch_st": -3.0,
+   "max_pause": 0.4,
+   "keep": 0.34,
+   "max_stretch": 1.6,
+   "art_ceiling": 4.4
+  },
+  "line_overrides": [
+   {
+    "match": "^let's rewind",
+    "target_wps": 2.6
+   }
+  ],
+  "pause_cap_s": 0.45,
+  "gap_between_sentences_s": 0.53,
+  "gap_before_pivot_s": 0.76,
+  "gap_before_resolution_s": 0.9,
+  "gap_within_beat_s": 0.5,
+  "room_tone_db": -58,
+  "master_af": "acompressor=threshold=-22dB:ratio=4:attack=5:release=120:makeup=4,loudnorm=I=-14:LRA=3:TP=-1.5",
+  "arc_factors": [
+   0.97,
+   1.0,
+   1.03
+  ],
+  "narrator_chain": "wsola"
+ },
+ "ours_approved": {
+  "date": "2026-11-24",
+  "verdict": "user A/B by ear: B over take 2 and A",
+  "chain": "wsola (resample pitch -3 st + one atempo), pace target 3.5 w/s, ceiling 3.9",
+  "measured": {
+   "pitch": {
+    "f0_median_hz": 104.6,
+    "f0_p10_hz": 88.06,
+    "f0_p90_hz": 131.02,
+    "within_sentence_range_st": 9.08,
+    "declination_st": -1.54
+   },
+   "contours": {
+    "statement_final_st": -3.2,
+    "statement_falling_share": 0.73,
+    "question_final_st": -1.54,
+    "question_rising_share": 0.5,
+    "n_questions": 2
+   },
+   "pace": {
+    "sentence_wps_median": 4.35,
+    "sentence_wps_p25": 3.69,
+    "sentence_wps_p75": 5.0,
+    "arc_thirds_wps": [
+     4.65,
+     4.53,
+     4.13
+    ]
+   },
+   "pauses": {
+    "after_comma_s": 0.24,
+    "after_period_s": 0.52,
+    "before_pivot_word_s": 0.87,
+    "before_other_sentence_s": 0.5
+   }
+  }
+ }
+}

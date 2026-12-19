@@ -1,0 +1,320 @@
+{
+ "reel": "reel-10",
+ "duration": 98.78,
+ "script_duration": 94.0,
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 5.9,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You woke up in the sun. It was just a dream. Then a hand bell rang, inside the empty school.",
+   "beat": [
+    0.0,
+    5.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-you-woke-up-in-the-sun-it-was-just-a-dre-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 6.8,
+   "end": 9.75,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "So, did you look back, or did you keep walking?",
+   "beat": [
+    0.0,
+    4.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-so-did-you-look-back-or-did-you-keep-wal-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 10.8,
+   "end": 14.93,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "If you kept walking, you catch up and walk out of the gate together.",
+   "beat": [
+    4.0,
+    8.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-if-you-kept-walking-you-catch-up-and-wal-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 15.46,
+   "end": 18.13,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The street outside is long and quiet. Too quiet.",
+   "beat": [
+    8.0,
+    12.0
+   ],
+   "late_by": 0.66,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-the-street-outside-is-long-and-quiet-too-ea4d7a-s199.wsola-3873d97b.wav"
+  },
+  {
+   "start": 18.8,
+   "end": 21.75,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Every house has the same door. Every door says 9B.",
+   "beat": [
+    12.0,
+    16.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-every-house-has-the-same-door-every-door-ea4d7a-s198.wsola-3873d97b.wav"
+  },
+  {
+   "start": 22.8,
+   "end": 26.04,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your crush lets go of your hand, and walks through one.",
+   "beat": [
+    16.0,
+    19.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-your-crush-lets-go-of-your-hand-and-walk-ea4d7a-s198.wsola-3873d97b.wav"
+  },
+  {
+   "start": 26.8,
+   "end": 27.59,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Let's rewind.",
+   "beat": [
+    20.0,
+    22.0
+   ],
+   "late_by": 0.0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-let-s-rewind--ea4d7a-s198.wsola-0c307442.wav"
+  },
+  {
+   "start": 28.8,
+   "end": 32.34,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "If you looked back, you turn and look up at Block C.",
+   "beat": [
+    22.0,
+    26.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-if-you-looked-back-you-turn-and-look-up--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 32.87,
+   "end": 35.81,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "In the window of 9B, someone is cleaning the board.",
+   "beat": [
+    26.0,
+    30.0
+   ],
+   "late_by": 0.07,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-in-the-window-of-9b-someone-is-cleaning--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 36.8,
+   "end": 37.69,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "It's your crush.",
+   "beat": [
+    30.0,
+    34.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-it-s-your-crush--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 40.8,
+   "end": 45.1,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You turn back. Beside you, nobody. The peon is gone. The gate is chained.",
+   "beat": [
+    34.0,
+    38.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-you-turn-back-beside-you-nobody-the-peon-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 45.63,
+   "end": 47.63,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your hand is still warm from hers.",
+   "beat": [
+    38.0,
+    42.0
+   ],
+   "late_by": 0.83,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-your-hand-is-still-warm-from-hers--ea4d7a-s198.wsola-56257785.wav"
+  },
+  {
+   "start": 48.8,
+   "end": 51.95,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The sky goes dark in seconds. Your phone says two fifty-nine.",
+   "beat": [
+    42.0,
+    46.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-the-sky-goes-dark-in-seconds-your-phone--ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 52.8,
+   "end": 56.8,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You run back inside, up the stairs. One flight. Then the same flight again.",
+   "beat": [
+    46.0,
+    50.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-you-run-back-inside-up-the-stairs-one-fl-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 57.33,
+   "end": 61.76,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Through the glass of 9B, she's at her desk. And every other desk is full.",
+   "beat": [
+    50.0,
+    55.0
+   ],
+   "late_by": 0.53,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-through-the-glass-of-9b-she-s-at-her-des-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 62.29,
+   "end": 64.59,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "On the board, under stays, fresh chalk. Twenty-three.",
+   "beat": [
+    55.0,
+    60.0
+   ],
+   "late_by": 0.49,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-on-the-board-under-stays-fresh-chalk-twe-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 66.8,
+   "end": 69.96,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "And next to it, chalk is writing a four. By itself.",
+   "beat": [
+    60.0,
+    64.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-and-next-to-it-chalk-is-writing-a-four-b-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 70.8,
+   "end": 72.47,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The timetable says period nine. Stay.",
+   "beat": [
+    64.0,
+    68.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-the-timetable-says-period-nine-stay--ea4d7a-s199.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 74.8,
+   "end": 77.59,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "At the end of the corridor, she's walking toward you.",
+   "beat": [
+    68.0,
+    72.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-at-the-end-of-the-corridor-she-s-walking-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 78.8,
+   "end": 79.92,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your phone. One percent.",
+   "beat": [
+    72.0,
+    76.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-your-phone-one-percent--ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 82.8,
+   "end": 86.66,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The hand bell is still on its hook. The door is right there.",
+   "beat": [
+    76.0,
+    80.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-the-hand-bell-is-still-on-its-hook-the-d-ea4d7a-s198.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 87.42,
+   "end": 90.65,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Then the clock hits three. And the ninth bell rings again.",
+   "beat": [
+    80.0,
+    84.0
+   ],
+   "late_by": 0.62,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-then-the-clock-hits-three-and-the-ninth--ea4d7a-s199.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 91.18,
+   "end": 95.35,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You can go back into 9B, or call her phone with your last one percent.",
+   "beat": [
+    84.0,
+    90.0
+   ],
+   "late_by": 0.38,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-you-can-go-back-into-9b-or-call-her-phon-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 96.8,
+   "end": 98.18,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "So, what do you do?",
+   "beat": [
+    90.0,
+    94.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-10/lines/NARRATOR-ryan-so-what-do-you-do--ea4d7a.wsola-eaa047c6.wav"
+  }
+ ],
+ "premise_shift": 6.8
+}

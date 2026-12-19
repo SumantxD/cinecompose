@@ -50,7 +50,8 @@ export interface StudioState {
   set: (p: Partial<StudioState>) => void
 }
 
-const KEY = 'kr-studio'
+const rollCall = new URLSearchParams(location.search).get('episode') === 'roll-call'
+const KEY = rollCall ? 'roll-call-studio' : 'kr-studio'
 const remembered = (() => {
   try {
     return JSON.parse(sessionStorage.getItem(KEY) ?? '{}') as { sceneId?: string; t?: number; aspect?: '9:16' | '16:9'; panelTab?: 'scene' | 'face' | 'audio' | 'render' | 'world' | 'fx' | 'choreography' }
@@ -74,7 +75,8 @@ function restored(sceneId: string) {
 }
 
 const direct = new URLSearchParams(location.search).get('scene')
-const first = SCENES.has(direct ?? '') ? direct! : remembered.sceneId && SCENES.has(remembered.sceneId) ? remembered.sceneId : [...SCENES.keys()][0]
+const defaultScene = rollCall ? 'rc01_main' : [...SCENES.keys()][0]
+const first = SCENES.has(direct ?? '') ? direct! : remembered.sceneId && SCENES.has(remembered.sceneId) ? remembered.sceneId : defaultScene
 const initial = restored(first)
 
 export const useStudio = create<StudioState>((set, get) => ({

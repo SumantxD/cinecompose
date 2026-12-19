@@ -1,0 +1,27 @@
+.rc-gate { position:absolute; inset:0; z-index:4; pointer-events:auto; overflow:auto; background:#192522; color:#f6efdd; font-family:Georgia,serif }
+.rc-poster { position:absolute; inset:0; background:linear-gradient(90deg,#15221ff5 2%,#15221fdc 29%,#1926224d 66%,#121d1a18),linear-gradient(0deg,#17221f 0%,transparent 33%),url('/roll-call/classroom.webp') center/cover }
+.rc-cover { position:relative; min-height:100%; box-sizing:border-box; padding:clamp(30px,6vw,100px); display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start; gap:1rem }
+.rc-series,.rc-heading>span,.rc-cover small,.rc-play label,.rc-strip,.rc-path {font:600 12px/1.35 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.rc-series {position:absolute;top:7%;color:#e2d8b8}.rc-series span,.rc-strip i{color:#c29e60;margin:0 .4em}
+.rc-heading>span{color:#d5b474}.rc-heading h1{font:500 clamp(4.8rem,10vw,10rem)/.95 var(--serif);letter-spacing:-.045em;margin:.05em 0}
+.rc-logline {font-size:clamp(18px,2.1vw,27px);line-height:1.35;max-width:32ch;color:#eadfc4}
+.rc-play {display:flex;gap:12px;align-items:flex-end;margin-top:.8rem;flex-wrap:wrap}
+.rc-play label {color:#d7cdb5;font-size:10px;display:grid;gap:5px}
+.rc-play select,.rc-play button{height:56px;padding:0 18px;border:1px solid #acb1a280;font:600 15px Arial,sans-serif;letter-spacing:.015em}
+.rc-play select {background:#23342f;color:#f2e8d2;border-radius:4px;cursor:pointer}
+.rc-play button {background:#e7d19e;color:#18241f;border-radius:4px}.rc-play button span{margin-right:5px;font-size:.75em}
+.rc-cover small {color:#bbbda9;font-size:10px}
+.rc-strip,.rc-path,.rc-pause,.rc-words{position:absolute;z-index:3}
+.rc-strip{top:max(25px,env(safe-area-inset-top));left:16px;color:#f7f1df;text-shadow:0 1px 5px #142423;max-width:58%;font-size:11px}
+.rc-context:not([hidden]){display:block;margin-top:3px;background:#152220ed;border-radius:3px;padding:4px 7px;letter-spacing:normal;text-transform:none;font:600 13px/1.25 Arial,sans-serif}
+.rc-pause{right:65px;top:12px;min-width:56px;height:56px;font:700 18px Arial,sans-serif;text-shadow:0 1px 5px black}
+.rc-path{top:11%;left:50%;transform:translateX(-50%);padding:.36em 1em;border-radius:20px;background:#f1ead8;color:#253832;text-align:center;font-size:11px}
+.rc-words{top:67%;width:100%;padding:0 5%;text-align:center;text-transform:uppercase;font:800 clamp(24px,6.4vw,47px)/1.12 Arial,sans-serif;color:#fff7e7;text-shadow:0 2px 5px #101813,0 0 12px #18211a}
+.rc-overlay .choices{background:linear-gradient(transparent,#14201be8 48%);gap:.4rem}
+.rc-overlay .choice{border:1px solid #c7b58e8c;border-radius:5px;background:#182621eb;font:650 16px Arial,sans-serif;color:#f5ecd7}
+.rc-overlay .mute{opacity:.88;z-index:4}.rc-overlay .dev-scene{display:none}
+.rc-overlay:has(.choices) .caption{font:600 18px/1.35 Arial,sans-serif}
+.rc-tracking{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 9px,#bbd0c635 10px 12px);animation:rc-scan .2s linear infinite}
+@keyframes rc-scan{to{transform:translateY(10px)}}
+@media(max-width:650px){.rc-cover{padding:7vw 7vw max(7vh,25px)}.rc-series{top:5%}.rc-play{width:100%}.rc-play label,.rc-play button{flex:1}.rc-play select{min-width:0;width:100%}.rc-poster{background:linear-gradient(0deg,#17251f 2%,#17251ff7 30%,#17251f54 70%,#17251f3d),url('/roll-call/classroom.webp') 49% top/auto 71% no-repeat}}
+@media(prefers-reduced-motion:reduce){.rc-tracking{animation:none}}

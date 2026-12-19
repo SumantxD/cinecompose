@@ -1,3 +1,5 @@
+import type { ExpressionName } from '../characters/face'
+import type { EvilFaceCue } from '../characters/evilFace'
 export type Vec3 = [number, number, number]
 
 /** Camera presets. Behaviour lives in cinematic/presets.ts — scenes only pick one. */
@@ -73,10 +75,22 @@ export interface Shot {
 
 export type LightMode = 'off' | 'on' | 'flicker' | 'dying'
 
+/** Malo reel UI drawn by the Reels exporter: branch pill, VHS rewind, choice tags with leader lines to real objects. */
+export interface ReelOverlay {
+  pills?: { from: number; to: number; text: string; badge?: string; color?: string }[]
+  rewinds?: { at: number; duration: number }[]
+  /** Final part: fade to black and a title card ("THE END") from `at`. */
+  end?: { at: number; text: string }
+  /** A consequence card over a darkened frame, only where a losing branch's outcome isn't obvious from the picture. */
+  notes?: { from: number; to: number; text: string }[]
+  /** A tag pops in at `from` at screen (x, y) fractions, a leader line to a glowing dot on `anchor` (world); docks to the top row at `dock`. */
+  tags?: { from: number; to?: number; dock?: number; label: string; badge: string; color: string; anchor: Vec3; x: number; y: number }[]
+}
+
 /** A timed event on the scene clock (seconds from scene start). */
 export type Cue =
   | { at: number; action: 'light'; target: string; mode: LightMode }
-  | { at: number; action: 'entity'; target: string; visible: boolean; position?: Vec3; tilt?: number; speed?: number; from?: Vec3; shadowOnly?: boolean; rotationY?: number; anim?: string; headYaw?: number; keep?: boolean; face?: boolean; feetForward?: boolean; smile?: boolean }
+  | { at: number; action: 'entity'; target: string; visible: boolean; position?: Vec3; tilt?: number; speed?: number; from?: Vec3; shadowOnly?: boolean; rotationY?: number; anim?: string; headYaw?: number; keep?: boolean; face?: boolean; feetForward?: boolean; smile?: boolean; expression?: ExpressionName; evil?: EvilFaceCue | false; hold?: string }
   | { at: number; action: 'train'; target: string; from: Vec3; to: Vec3; duration: number }
   | { at: number; action: 'sfx'; sound: string; volume?: number; position?: Vec3; rate?: number; duration?: number }
   | { at: number; action: 'ambience'; sound: string; volume: number; fade?: number }
@@ -203,7 +217,7 @@ export interface SceneConfig {
   /** Optional environmental effects authored in the Studio. Empty by default. */
   effects?: EnvironmentEffect[]
   /** Set dressing selected by the story branch. */
-  props?: { acting?: Record<string, import('../characters/performance').FacePerformanceSettings>; house?: { interior?: boolean; photo?: boolean; photoBack?: boolean | { at: number } }; horse?: 'room' | 'carried' | 'meera' | 'absent' | 'inventory'; footprints?: boolean; cassette?: boolean; paperBurn?: { at: number; duration: number }; groundMist?: GroundMistConfig; rain?: RainConfig; forest?: ForestSettings; referenceStudy?: import('../reference/compose').ReferenceStudy; choreography?: import('./choreography').ChoreographyPlan; characterChoreography?: import('./characterChoreography').CharacterSequence; cce?: import('../cce/types').CceTrack; world?: import('../world/types').SceneSpecification }
+  props?: { reel?: ReelOverlay; rollCall?: import('../roll-call/types').RollCallTrack; acting?: Record<string, import('../characters/performance').FacePerformanceSettings>; house?: { interior?: boolean; photo?: boolean; photoBack?: boolean | { at: number } }; horse?: 'room' | 'carried' | 'meera' | 'absent' | 'inventory'; footprints?: boolean; cassette?: boolean; paperBurn?: { at: number; duration: number }; groundMist?: GroundMistConfig; rain?: RainConfig; forest?: ForestSettings; referenceStudy?: import('../reference/compose').ReferenceStudy; choreography?: import('./choreography').ChoreographyPlan; characterChoreography?: import('./characterChoreography').CharacterSequence; cce?: import('../cce/types').CceTrack; world?: import('../world/types').SceneSpecification }
   /** Technique macros (cinematic/techniques.ts) — expanded into cues at build time. */
   techniques?: import('./techniques').TechniqueUse[]
 }

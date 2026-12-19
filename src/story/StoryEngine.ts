@@ -16,6 +16,7 @@ export interface Line {
   /** `# captured` — an entity has the player; the story continues on Ink's branch. */
   captured?: boolean
   /** `# exact`: honor authored holds instead of widening them to estimated reading time. */
+  locked?: boolean
   exact?: boolean
   /** A `_` line: a beat with no caption (a purely visual shot). */
   silent?: boolean
@@ -64,6 +65,7 @@ function parse(raw: string, tags: string[]) {
     vo: tag.vo || undefined,
     mime: tag.mime || undefined,
     captured: 'captured' in tag || undefined,
+    locked: 'locked' in tag || undefined,
     exact: 'exact' in tag || undefined,
   }
   return { line, scene: tag.scene as string | undefined, dead: 'dead' in tag }

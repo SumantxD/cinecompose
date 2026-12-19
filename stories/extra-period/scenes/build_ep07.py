@@ -1,0 +1,113 @@
+"""Part 7: break the line (losing: she answers) → rewind → cover her mouth, "absent", the principal's office, the logbook."""
+from school import *  # noqa: F403
+
+sc = school_scene("ep07", 100.12, fog=.0025)
+class_setup(sc, seated_class=False, crush=False)
+SMUDGED = {"face": "smudged", "glow": 0}
+for k, v in (("ep_1994", False), ("ep_scratch", True), ("ep_ground", True), ("ep_columns", False), ("ep_ink41", False)):
+    sc.entity(0, k, v)
+assembly_setup(sc, 0, lights=False)
+for i in range(1, 7): sc.light(0, f"sodium_{i}", "on")
+crowd(sc, 0, kinds=("filler",), expression="guarded")
+sc.entity(0, "ep_notes").entity(0, "ep_stairdoor", rotationY=-1.35)
+GAP_YOU, GAP_CRUSH = (-3.0, AY, 19.0), (-2.0, AY, 19.0)
+CRUSH_FACE7 = (-2.0, AY + 1.36, 19.0)
+sc.entity(0, "ep_you", position=GAP_YOU, rotationY=-HALF, anim="idle", expression="worried")
+sc.entity(0, "ep_crush", position=GAP_CRUSH, rotationY=-HALF, anim="mouth", expression="fear")
+sc.entity(0, "ep_teacher", position=TEACHER_MIC, rotationY=HALF, anim="idle", evil=SMUDGED)
+sc.fade(0, 0, .3)
+
+# premise — the newcomer cold open over the strongest image so far
+sc.premise_shot((-7.4, AY + 1.4, 21.6), (-7.7, AY + 1.45, 21.5), (-10.6, AY + 2.35, 21.0), fov=36)
+
+# 0 — Part 6's last frame
+sc.shot(0.0, (6.0, AY + 8.5, 14.6), (5.8, AY + 8.3, 14.9), (-3.0, AY, 21.5), fov=48)
+sc.tag(.3, "COVER HER MOUTH", "1", BLUE, CRUSH_FACE7, .3, .55, dock=3.3)
+sc.tag(1.6, "BREAK THE LINE", "2", RED, (0.0, AY + 1.2, 62.0), .7, .3, dock=3.3)
+
+# 4.3 — losing: BREAK THE LINE
+sc.pill(4.29, 24.0, "BREAK THE LINE", "2", RED)
+sc.shot(4.29, (-2.5, AY + 1.55, 25.5), (-2.5, AY + 1.55, 25.2), (-2.5, AY + 1.2, 19.0), fov=38)
+sc.entity(4.5, "ep_you", frm=GAP_YOU, position=(-2.55, AY, 26.6), speed=3.0, anim="walk", expression="determined")
+sc.entity(4.5, "ep_crush", frm=GAP_CRUSH, position=(-2.45, AY, 26.0), speed=2.9, anim="walk", expression="fear")
+sc.shot(6.4, (-9.0, AY + 2.0, 27.5), (-8.8, AY + 1.95, 27.2), (-2.5, AY + 1.2, 23.0), fov=40)
+# every head turns; every hand holds out a note
+crowd(sc, 8.6, kinds=("line", "path", "filler"), headYaw=1.0, expression="guarded")
+sc.sfx(8.6, "wood_creak", .4)
+sc.shot(8.36, (-9.5, AY + 2.4, 29.0), (-9.3, AY + 2.35, 28.7), (-3.0, AY + 1.3, 19.5), fov=42)
+crowd(sc, 12.2, kinds=("line", "path", "filler"), headYaw=1.0, anim="hold", expression="guarded")
+sc.entity(12.2, "ep_crowd", anim="notes_out")
+sc.shot(12.0, (-2.5, AY + 1.3, 23.4), (-2.5, AY + 1.3, 23.7), (-2.6, AY + 1.12, 20.0), fov=40)
+sc.entity(15.8, "ep_crush", position=(-2.45, AY, 26.0), rotationY=PI, anim="hold", expression="dread")
+sc.entity(15.8, "ep_note_crush", position=(-2.45, AY + 1.0, 25.62), rotationY=PI)
+sc.shot(16.0, (-2.45, AY + 1.3, 24.9), (-2.45, AY + 1.3, 25.05), (-2.45, AY + 1.12, 26.0), fov=34)
+sc.shot(20.0, (-2.45, AY + 1.36, 25.3), (-2.45, AY + 1.36, 25.38), (-2.45, AY + 1.35, 26.0), fov=30, close=True)
+sc.entity(19.8, "ep_crush", position=(-2.45, AY, 26.0), rotationY=PI, anim="mouth", evil={"face": "hollow"})
+sc.shot(21.26, (-9.65, AY + 2.5, 21.35), (-9.7, AY + 2.5, 21.3), (-10.5, AY + 2.42, 21.0), fov=34, close=True, light=14)
+sc.fade(23.3, 1, .3).sfx(23.4, "capture_hit", .35)
+
+# 24 — rewind
+sc.shot(24.0, (6.0, AY + 8.5, 14.6), (5.8, AY + 8.3, 14.9), (-3.0, AY, 21.5), fov=48)
+sc.rewind(24.0, 2.0).sfx(24.05, "cassette_click", .6).sfx(24.2, "cassette_hiss", .4, duration=1.6)
+sc.fade(24.05, 0, .15)
+crowd(sc, 24.0, kinds=("line", "path", "filler"), headYaw=0, anim="idle", expression="guarded")
+sc.entity(24.0, "ep_crowd", anim="idle").entity(24.0, "ep_note_crush", False)
+sc.entity(24.0, "ep_you", position=GAP_YOU, rotationY=HALF, anim="hold", expression="determined")
+sc.entity(24.0, "ep_crush", position=GAP_CRUSH, rotationY=-HALF, anim="mouth", expression="fear", evil=False)
+
+# 26 — canon: COVER HER MOUTH
+sc.pill(26.0, 92.0, "COVER HER MOUTH", "1", BLUE)
+sc.entity(26.4, "ep_you", position=(-2.66, AY, 19.21), rotationY=HALF, anim="cover", expression="determined")  # facing her, palm over her mouth
+sc.shot(26.0, (-2.7, AY + 1.45, 18.45), (-2.65, AY + 1.44, 18.5), (-2.05, AY + 1.33, 19.0), fov=32, close=True)
+sc.shot(30.66, (-2.62, AY + 1.38, 19.05), (-2.58, AY + 1.38, 19.05), CRUSH_FACE7, fov=28, close=True)
+sc.entity(30.66, "ep_crush", position=GAP_CRUSH, rotationY=-HALF, anim="hold", expression="fear")
+sc.entity(33.2, "ep_hand", False).entity(33.2, "ep_crush", position=GAP_CRUSH, rotationY=-HALF, anim="hold", expression="determined")
+sc.entity(33.2, "ep_you", position=GAP_YOU, rotationY=-HALF, anim="idle", expression="worried")
+sc.shot(35.66, (-9.0, AY + 2.1, 26.5), (-8.8, AY + 2.05, 26.2), (-4.0, AY + 1.3, 19.5), fov=40)
+sc.sfx(35.7, "hum", .2, duration=2.3)
+# absent
+sc.entity(37.6, "ep_teacher", position=(-11.95, AY + 1, 23.4), rotationY=HALF, anim="hold", evil=SMUDGED)
+sc.shot(38.0, (-10.75, AY + 2.45, 22.95), (-10.8, AY + 2.42, 23.0), STAGE_REGISTER, fov=34)
+sc.sfx(40.1, "rc_squeak", .4)
+sc.entity(42.3, "ep_teacher", position=TEACHER_MIC, rotationY=HALF, anim="idle", evil=SMUDGED)
+sc.shot(42.55, (-7.4, AY + 1.4, 21.6), (-7.6, AY + 1.45, 21.5), (-10.6, AY + 2.35, 21.0), fov=36)
+sc.sfx(42.6, "radio_static", .3, duration=1.2)
+sc.shot(46.42, (-9.65, AY + 2.5, 21.35), (-9.7, AY + 2.5, 21.3), (-10.5, AY + 2.42, 21.0), fov=34, close=True, light=14)
+# the lines open to your right
+sc.shot(48.67, (-1.5, AY + 8.0, 14.6), (-1.7, AY + 7.8, 14.9), (-8.5, AY, 21.0), fov=46)
+crowd_hide(sc, 49.2, ("path",))
+sc.sfx(49.2, "footstep", .25).sfx(49.4, "footstep", .2)
+sc.shot(52.92, (-9.6, AY + 1.65, 20.3), (-9.5, AY + 1.65, 20.25), (-4.0, AY + 1.3, 19.1), fov=40)
+sc.entity(53.0, "ep_you", frm=GAP_YOU, position=(-8.7, AY, 19.1), speed=1.6, anim="walk", expression="worried")
+sc.entity(53.0, "ep_crush", frm=GAP_CRUSH, position=(-8.0, AY, 18.9), speed=1.6, anim="walk", expression="fear")
+# the principal's office
+IN_YOU, IN_CRUSH = (-16.2, AY, 20.6), (-16.25, AY, 21.95)
+sc.entity(56.7, "ep_you", position=IN_YOU, rotationY=-HALF, anim="idle", expression="worried")
+sc.entity(56.7, "ep_crush", position=IN_CRUSH, rotationY=-HALF, anim="hold", expression="fear")
+sc.shot(56.88, (-15.55, AY + 1.75, 19.0), (-15.6, AY + 1.8, 19.15), (-17.5, AY + 2.55, 21.3), fov=44)
+sc.sfx(57.0, "fan_ceiling", .4)
+sc.shot(60.85, (-16.95, AY + 1.45, 21.4), (-17.0, AY + 1.42, 21.4), (-17.6, AY + .775, 21.4), fov=40)
+sc.shot(63.95, (-17.25, AY + 1.25, 21.6), (-17.3, AY + 1.22, 21.6), (-17.68, AY + .775, 21.6), fov=40)
+sc.shot(68.21, (-17.17, AY + 1.2, 21.6), (-17.22, AY + 1.17, 21.6), (-17.58, AY + .775, 21.6), fov=38)
+sc.entity(72.3, "ep_ink41")
+sc.shot(72.0, (-17.15, AY + 1.15, 21.6), (-17.2, AY + 1.12, 21.6), (-17.54, AY + .775, 21.6), fov=36)
+sc.entity(75.8, "ep_id41", hold="ep_you").keep(75.8, "ep_you", anim="offer")
+sc.shot(76.0, (-17.28, AY + 1.33, 20.815), (-17.24, AY + 1.32, 20.815), (-16.74, AY + 1.23, 20.815), fov=34, close=True)
+sc.keep(76.0, "ep_you", expression="shock")
+sc.entity(79.8, "ep_id41", False)
+sc.shot(80.0, (-18.5, AY + 1.97, 21.4), (-18.6, AY + 1.97, 21.4), OFFICE_PHOTO, fov=36)
+sc.entity(84.0, "ep_crush", position=IN_CRUSH, rotationY=-HALF, anim="mouth", expression="determined")
+sc.shot(84.14, (-16.85, AY + 1.38, 21.95), (-16.8, AY + 1.38, 21.95), (-16.25, AY + 1.35, 21.95), fov=32, close=True)
+sc.entity(86.2, "ep_crush", position=IN_CRUSH, rotationY=-HALF, anim="offer", expression="determined")
+sc.shot(86.31, (-16.9, AY + 1.25, 22.3), (-16.95, AY + 1.22, 22.25), OFFICE_MIC, fov=34)
+sc.shot(89.34, (-18.6, AY + 1.5, 21.9), (-18.5, AY + 1.5, 21.85), (-15.14, AY + 1.15, 21.0), fov=40)
+for k in range(4): sc.sfx(89.5 + k * .55, "footstep", .3)
+sc.entity(89.3, "ep_crush", position=IN_CRUSH, rotationY=-HALF, anim="hold", expression="fear")
+# choice
+sc.shot(92.1, (-15.5, AY + 2.85, 18.4), (-15.55, AY + 2.82, 18.5), (-17.6, AY + .6, 21.6), fov=54)
+sc.tag(92.7, "TEAR THE PAGE", "1", BLUE, LOGBOOK, .32, .55, dock=97.6)
+sc.tag(94.6, "TAKE THE MIC", "2", RED, OFFICE_MIC, .7, .42, dock=97.6)
+sc.shot(98.13, (-16.82, AY + 1.47, 20.6), (-16.76, AY + 1.47, 20.6), (-16.2, AY + 1.45, 20.6), fov=30, close=True)
+sc.entity(98.1, "ep_you", position=IN_YOU, rotationY=-HALF, anim="idle", expression="shock")
+fit_text_shots([x for _, x in sc.starts])
+sc.write("ep07_school.json")

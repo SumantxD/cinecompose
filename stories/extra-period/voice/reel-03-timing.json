@@ -1,0 +1,346 @@
+{
+ "reel": "reel-03",
+ "duration": 102.34,
+ "script_duration": 97.0,
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 5.61,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "A teacher from 1994 is taking attendance in your classroom. Your crush can't move. And her number is next.",
+   "beat": [
+    0.0,
+    5.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-a-teacher-from-1994-is-taking-attendance-ea4d7a-s199.wsola-3873d97b.wav"
+  },
+  {
+   "start": 6.51,
+   "end": 10.05,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "So, did you erase the board, or did you drag her out?",
+   "beat": [
+    0.0,
+    4.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-so-did-you-erase-the-board-or-did-you-dr-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 10.81,
+   "end": 15.82,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "If you dragged her out, you run down the aisle to her. She's as heavy as stone.",
+   "beat": [
+    4.0,
+    8.0
+   ],
+   "late_by": 0.3,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-if-you-dragged-her-out-you-run-down-the--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 16.35,
+   "end": 19.31,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You haul her through the back door, into the dark.",
+   "beat": [
+    8.0,
+    12.0
+   ],
+   "late_by": 1.84,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-you-haul-her-through-the-back-door-into--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 20.07,
+   "end": 23.02,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "And you walk in through the front door of 9B.",
+   "beat": [
+    12.0,
+    16.0
+   ],
+   "late_by": 1.56,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-and-you-walk-in-through-the-front-door-o-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 23.55,
+   "end": 27.68,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Her number is finished on the board. And somehow, she's back at her desk.",
+   "beat": [
+    16.0,
+    20.0
+   ],
+   "late_by": 1.04,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-her-number-is-finished-on-the-board-and--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 28.21,
+   "end": 28.69,
+   "role": "CRUSH",
+   "filter": "none",
+   "text": "Present.",
+   "beat": [
+    20.0,
+    23.0
+   ],
+   "late_by": 1.7,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/CRUSH-serena-present--f3a71a.capped.post.wav"
+  },
+  {
+   "start": 30.51,
+   "end": 31.29,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Let's rewind.",
+   "beat": [
+    24.0,
+    26.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-let-s-rewind--ea4d7a-s198.wsola-0c307442.wav"
+  },
+  {
+   "start": 32.51,
+   "end": 36.64,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "If you erased the board, you grab the duster and step up behind her.",
+   "beat": [
+    26.0,
+    30.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-if-you-erased-the-board-you-grab-the-dus-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 37.17,
+   "end": 41.59,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Her back is to you. You wipe her number before she can finish the three.",
+   "beat": [
+    30.0,
+    34.0
+   ],
+   "late_by": 0.66,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-her-back-is-to-you-you-wipe-her-number-b-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 42.12,
+   "end": 43.83,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The chalk stops. Her hand stops.",
+   "beat": [
+    34.0,
+    38.0
+   ],
+   "late_by": 1.61,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-the-chalk-stops-her-hand-stops--ea4d7a-s199.wsola-56257785.wav"
+  },
+  {
+   "start": 44.51,
+   "end": 49.51,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your crush takes a breath. A real one. She climbs over her desk and runs to you.",
+   "beat": [
+    38.0,
+    42.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-your-crush-takes-a-breath-a-real-one-she-ea4d7a-s198.wsola-56257785.wav"
+  },
+  {
+   "start": 50.27,
+   "end": 53.14,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "But under the dust, there's older writing on the board.",
+   "beat": [
+    42.0,
+    46.0
+   ],
+   "late_by": 1.76,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-but-under-the-dust-there-s-older-writing-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 53.67,
+   "end": 56.54,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "It says, period nine ends when the register is closed.",
+   "beat": [
+    46.0,
+    51.0
+   ],
+   "late_by": 1.16,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-it-says-period-nine-ends-when-the-regist-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 57.51,
+   "end": 60.95,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The register is lying open on the desk. Right at her elbow.",
+   "beat": [
+    51.0,
+    55.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-the-register-is-lying-open-on-the-desk-r-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 61.71,
+   "end": 64.0,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Then, for the first time, she turns around.",
+   "beat": [
+    55.0,
+    59.0
+   ],
+   "late_by": 0.2,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-then-for-the-first-time-she-turns-around-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 65.51,
+   "end": 68.66,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Her face is smudged. Exactly like the board you just wiped.",
+   "beat": [
+    59.0,
+    63.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-her-face-is-smudged-exactly-like-the-boa-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 69.51,
+   "end": 72.01,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You did that. You did that to her.",
+   "beat": [
+    63.0,
+    67.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-you-did-that-you-did-that-to-her--ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 73.51,
+   "end": 76.29,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Every student in 9B stands up. At the same time.",
+   "beat": [
+    67.0,
+    71.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-every-student-in-9b-stands-up-at-the-sam-ea4d7a-s198.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 77.51,
+   "end": 80.84,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "She lifts the chalk and circles a number on the board. Forty-one.",
+   "beat": [
+    71.0,
+    75.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-she-lifts-the-chalk-and-circles-a-number-ea4d7a-s198.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 81.51,
+   "end": 82.34,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your roll number.",
+   "beat": [
+    75.0,
+    79.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-your-roll-number--ea4d7a-s198.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 85.51,
+   "end": 86.94,
+   "role": "CRUSH",
+   "filter": "none",
+   "text": "The back door. Come on.",
+   "beat": [
+    79.0,
+    83.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/CRUSH-serena-the-back-door-come-on--4aa05d.capped.post.wav"
+  },
+  {
+   "start": 87.44,
+   "end": 91.69,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "She's standing between you and the front door. Your crush pulls you toward the back.",
+   "beat": [
+    79.0,
+    83.0
+   ],
+   "late_by": 1.93,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-she-s-standing-between-you-and-the-front-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 92.22,
+   "end": 95.74,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You look at the open register. Then at the back door.",
+   "beat": [
+    83.0,
+    87.0
+   ],
+   "late_by": 2.71,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-you-look-at-the-open-register-then-at-th-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 96.27,
+   "end": 99.6,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You can close her register, or run out the back door together.",
+   "beat": [
+    87.0,
+    93.0
+   ],
+   "late_by": 2.76,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-you-can-close-her-register-or-run-out-th-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 100.36,
+   "end": 101.74,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "So, what do you do?",
+   "beat": [
+    93.0,
+    97.0
+   ],
+   "late_by": 0.85,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-03/lines/NARRATOR-ryan-so-what-do-you-do--ea4d7a.wsola-eaa047c6.wav"
+  }
+ ],
+ "premise_shift": 6.51
+}

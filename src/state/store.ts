@@ -1,7 +1,11 @@
+import type { ExpressionName } from '../characters/face'
+import type { EvilFaceCue } from '../characters/evilFace'
 import { create } from 'zustand'
 import type { LightMode, Vec3 } from '../cinematic/types'
 
 export interface Caption {
+  start?: number
+  duration?: number
   speaker: string
   text: string
 }
@@ -23,12 +27,17 @@ interface EntityState {
   /** Invisible body that still casts a shadow. */
   shadowOnly?: boolean
   rotationY?: number
+  /** Props: the actor whose hand carries it (follows `${hold}:anchor:left-hand`). */
+  hold?: string
   /** Actors: 'walk' | 'idle' | 'sit' (default: walk while moving, else idle). */
   anim?: string
   /** Her face is only revealed in the ending that remembers. */
   face?: boolean
   /** A restrained mouth shape can show through her concealing hair. */
   smile?: boolean
+  expression?: ExpressionName
+  /** Malo villain face (glowing decals on a glossy black head); false clears it. */
+  evil?: EvilFaceCue | false
   /** Ending C: forward feet are more unsettling than reversed ones. */
   feetForward?: boolean
   /** Actors: head turn in radians (+ = his left). */
@@ -43,6 +52,8 @@ export type Quality = 'high' | 'low'
 interface State {
   phase: Phase
   quality: Quality
+  /** Set by the Reels exporter: the film canvas renders at this pixel ratio (the export size), not the preview's. */
+  exportDpr?: number
   muted: boolean
   sceneId: string | null
   caption: Caption | null

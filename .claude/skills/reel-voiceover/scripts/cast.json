@@ -1,0 +1,78 @@
+{
+ "NARRATOR": {
+  "speaker": "ryan",
+  "control": "Narrate in English as a calm, deep-voiced male storyteller telling a viral horror short to one listener. Speak at a steady conversational pace of about four words per second, with only a short breath between sentences. Warm and close to the microphone; lightly wry on the everyday details, then plain and serious. Not a movie-trailer voice, not theatrical, no whispering. Address the listener as you. Say every word exactly as written. Keep the same pace on short lines as on long ones. Lean on the first important word of each sentence, then let the sentence settle downward. End every sentence, including questions, with a calm falling intonation; never a rising, lilting question."
+ },
+ "TEACHER": {
+  "speaker": "vivian",
+  "control": "Speak English as a middle-aged schoolteacher taking attendance: completely flat, calm, unhurried and emotionless, as if she has said these words thousands of times. No villain voice, no whisper, no effects. Say every word exactly as written.",
+  "post": "atempo=1.05"
+ },
+ "CRUSH": {
+  "speaker": "serena",
+  "control": "Speak natural English as a teenage schoolgirl. Keep it real and unforced, not cartoonish. Say every word exactly as written.",
+  "manners": {
+   "whisper": "She whispers urgently, close to his ear, still clearly intelligible.",
+   "laugh": "She is laughing, relaxed and teasing, in bright daylight.",
+   "soft": "She says it softly and emptily, as if hypnotised.",
+   "strain": "She is straining against her own mouth, fighting not to say the word.",
+   "flat": "She says it flatly, with no emotion, eyes empty."
+  },
+  "post": "atempo=1.12"
+ },
+ "YOU": {
+  "speaker": "aiden",
+  "control": "Speak natural English as a teenage schoolboy, steady and quiet, holding his nerve. Say every word exactly as written.",
+  "post": "atempo=1.1"
+ },
+ "RADIO": {
+  "speaker": "eric",
+  "control": "Speak English as a 1990s local radio news reader, neutral and matter-of-fact. Say every word exactly as written.",
+  "post": "atempo=1.1"
+ },
+ "CHORUS": {
+  "speaker": [
+   "ryan",
+   "aiden",
+   "serena",
+   "vivian",
+   "eric"
+  ],
+  "control": "Say the word together in a flat, toneless school-assembly unison, with no emotion. Say every word exactly as written.",
+  "post": "atempo=1.05"
+ },
+ "_labels": {
+  "TEACHER": [
+   "radio, in the teacher",
+   "teacher",
+   "pa",
+   "muffled",
+   "a third"
+  ],
+  "BOTH": [
+   "you two",
+   "you and your crush"
+  ],
+  "CRUSH": [
+   "your crush"
+  ],
+  "YOU": [
+   "your voice",
+   "you"
+  ],
+  "RADIO": [
+   "radio"
+  ],
+  "CHORUS": [
+   "chorus",
+   "a flat chorus"
+  ]
+ },
+ "BOTH": {
+  "roles": [
+   "YOU",
+   "CRUSH"
+  ]
+ },
+ "_note": "Per-story cast. Roles map to Qwen3-TTS CustomVoice speakers (ryan, aiden, serena, vivian, uncle_fu, dylan, ono_anna, sohee, eric). _labels: sound-column label prefixes -> role, checked in order, matched on a word boundary."
+}

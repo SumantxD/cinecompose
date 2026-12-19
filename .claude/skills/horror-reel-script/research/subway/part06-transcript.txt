@@ -1,0 +1,40 @@
+[  0.56-  3.80] So, did you sneak out or did you stay hidden?
+[  4.66-  8.76] If you chose to sneak out, you press your eye to the keyhole to check the corridor.
+[  9.44-  9.66] Nobody.
+[ 10.32- 12.54] You slowly open the door and step out.
+[ 12.96- 13.64] You turn left.
+[ 14.04- 18.00] And at that exact moment, you walk straight into the people coming back to the meeting
+[ 18.00- 18.34] room.
+[ 19.20- 19.96] Let's rewind.
+[ 20.78- 23.96] If you chose to stay hidden, you quickly look around the room.
+[ 24.40- 27.66] In a corner, you spot a big empty cardboard box.
+[ 28.22- 31.02] You climb inside and close the flaps over your head.
+[ 31.50- 33.56] A few seconds later, the door opens.
+[ 34.20- 36.94] Several people walk in and sit down around the table.
+[ 37.54- 38.30] One of them speaks.
+[ 38.90- 40.02] Any news on the intruder?
+[ 40.60- 41.12] Not yet.
+[ 41.52- 43.30] We have to find him before 5am.
+[ 44.00- 46.26] No one can reach the control room before then.
+[ 46.60- 49.14] It's the first time one of them has lasted this long.
+[ 49.76- 52.50] Suddenly, one of them slams his fist on the table.
+[ 52.94- 55.18] The noise makes you flinch inside your box.
+[ 55.18- 57.02] And then, silence.
+[ 57.74- 57.82] Wait.
+[ 58.42- 59.08] Did you hear that?
+[ 59.46- 60.30] You hold your breath.
+[ 60.70- 61.58] You close your eyes.
+[ 62.54- 65.00] Suddenly, an alarm blares through the station's speakers.
+[ 65.54- 66.42] Intruder spotted.
+[ 67.04- 67.72] Platform 9.
+[ 68.22- 69.96] All teams report immediately.
+[ 70.54- 71.54] They rush for the door.
+[ 72.04- 72.70] Everyone leaves.
+[ 73.32- 75.90] You wait a few more seconds before you dare to move.
+[ 76.58- 78.66] Then you slowly climb out of your box.
+[ 79.22- 81.34] On the table, they've left a stack of papers.
+[ 81.74- 82.62] You look at the door.
+[ 83.12- 84.18] Then at the pile of papers.
+[ 84.18- 86.48] Everyone is heading to Platform 9.
+[ 87.22- 88.90] So, what do you do?
+[ 89.42- 90.28] Do you use their abs...

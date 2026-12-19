@@ -21,7 +21,7 @@ export interface FacialRig extends RigFace {
   dispose: () => void
 }
 
-export type ExpressionName = 'guarded' | 'fear' | 'tired' | 'trust' | 'grief'
+export type ExpressionName = 'guarded' | 'fear' | 'tired' | 'trust' | 'grief' | 'determined' | 'worried' | 'shock' | 'dread'
 export interface Expression {
   eyes: number
   browRaise: number
@@ -36,6 +36,11 @@ export const EXPRESSIONS: Record<ExpressionName, Expression> = {
   fear: { eyes: 1.15, browRaise: 0.014, browAngle: -0.24, mouthOpen: 0.14, smile: 0, frown: 0.45 },
   tired: { eyes: 0.38, browRaise: -0.007, browAngle: -0.16, mouthOpen: 0.025, smile: 0, frown: 0.18 },
   trust: { eyes: 0.88, browRaise: 0.001, browAngle: 0.08, mouthOpen: 0, smile: 0.38, frown: 0 },
+  // Malo reaction grammar: the emotion lives in brow angle + eye shape, readable at phone size; change it on the cut.
+  determined: { eyes: 0.72, browRaise: -0.006, browAngle: 0.32, mouthOpen: 0, smile: 0, frown: 0.12 },
+  worried: { eyes: 1.0, browRaise: 0.012, browAngle: -0.34, mouthOpen: 0.03, smile: 0, frown: 0.55 },
+  shock: { eyes: 1.45, browRaise: 0.022, browAngle: -0.12, mouthOpen: 0.7, smile: 0, frown: 0 },
+  dread: { eyes: 0.14, browRaise: -0.004, browAngle: -0.22, mouthOpen: 0, smile: 0, frown: 0.3 },
   grief: { eyes: 0.56, browRaise: -0.003, browAngle: -0.2, mouthOpen: 0.04, smile: 0, frown: 0.62 },
 }
 
@@ -177,10 +182,18 @@ export function applyExpression(face: FacialRig, name: ExpressionName) {
   face.eyes.forEach(eye => { eye.scale.y = .7 * pose.eyes })
   face.brows.forEach((brow, index) => {
     brow.position.copy(face.browRest[index])
-    brow.position.y += pose.browRaise
+    brow.position.y += pose.browRaise * .45 - .006  // stays below the hair line, even raised
     brow.rotation.z = (index === 0 ? -1 : 1) * pose.browAngle * 1.6
+    brow.scale.set(1, 1.8, 1)
   })
-  face.mouth.morphTargetInfluences = [pose.mouthOpen, pose.smile, pose.frown]
+  // The morphs alone move ~3 mm behind the lip ring; scale ring and mouth so open/smile/frown read on a phone.
+  const { rim } = face.details, open = pose.mouthOpen
+  face.mouth.morphTargetInfluences = [open, pose.smile, pose.frown]
+  const width = 1 + pose.smile * .2 - open * .3, height = .003
+  face.mouth.scale.set(.027 * width, height, .0025)
+  rim.visible = true
+  rim.position.y = .018 + (pose.smile - pose.frown) * .003
+  rim.scale.set(.026 * width, Math.max(.005, height * (1 + open * 2) * 1.05), .0015)  // the open morph stretches y by 1 + 2·open
 }
 
 const eyeWhite = new THREE.Color('#d0c9ba'), bloodshot = new THREE.Color('#c48982')

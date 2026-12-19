@@ -33,3 +33,27 @@ Every external asset, with its license. If an asset isn't listed here, it isn't 
 The Hindi narrator's source hashes, phonemes, settings, output hash and limits are in `audio/vo/provenance.json`. Model weights and the female comparison are not bundled. AI generation was explicitly authorised after rejection of the English prototype.
 
 Fonts are locally hosted in `fonts/`: **Cormorant Garamond** — Cormorant Project Authors / Catharsis Fonts; **Tiro Devanagari Hindi** — The Indigo Project Authors / Tiro Typeworks. Both use **SIL OFL 1.1**. Exact source font-file URLs, SHA-256 hashes and file sizes are in `fonts/provenance.json`; the complete license texts are included alongside them. Sources: https://github.com/CatharsisFonts/Cormorant and https://github.com/TiroTypeworks/Indigo. License texts: https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt and https://github.com/google/fonts/blob/main/ofl/tirodevanagarihindi/OFL.txt.
+
+### Roll Call · district school and bus
+Kenney's [Furniture Kit](https://opengameart.org/content/furniture-kit), CC0 1.0. Sixteen original furniture models were selected, recentered and packed into `/models/roll-call/furniture.glb`. The supplied license is beside the GLB. The pupils, prefect, rooms and narrative props are original procedural models. English narration uses Kokoro-82M, preset bm_george, generated locally from the Apache-2.0 model and voice bank identified in `/audio/vo/provenance.json`.
+| `models/school/schooldesk_01.glb` | Poly Haven — SchoolDesk_01, Ethan Place; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/SchoolDesk_01 | 2026-11-24 |
+| `models/school/schoolchair_01.glb` | Poly Haven — SchoolChair_01, Ethan Place; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/SchoolChair_01 | 2026-11-24 |
+| `models/school/ceiling_fan.glb` | Poly Haven — ceiling_fan, Ulan Cabanilla; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/ceiling_fan | 2026-11-24 |
+| `models/school/mounted_fluorescent_lights.glb` | Poly Haven — mounted_fluorescent_lights, Ulan Cabanilla; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/mounted_fluorescent_lights | 2026-11-24 |
+| `models/school/wall_clock.glb` | Poly Haven — wall_clock, PierreB3D; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/wall_clock | 2026-11-24 |
+| `models/school/large_iron_gate.glb` | Poly Haven — large_iron_gate, Josh Dean; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/large_iron_gate | 2026-11-24 |
+| `models/school/hanging_picture_frame_01.glb` | Poly Haven — hanging_picture_frame_01, James Ray Cock; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/hanging_picture_frame_01 | 2026-11-24 |
+| `models/school/drawer_cabinet.glb` | Poly Haven — drawer_cabinet, Ulan Cabanilla; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/drawer_cabinet | 2026-11-24 |
+| `textures/terrazzo_tiles/` | Poly Haven — Terrazzo Tiles, 1K source maps; WebP conversions | CC0 1.0 | https://polyhaven.com/a/terrazzo_tiles · https://creativecommons.org/publicdomain/zero/1.0/ | 2026-11-24 |
+| `textures/painted_plaster_wall/` | Poly Haven — Painted Plaster Wall, 1K source maps; WebP conversions | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall · https://creativecommons.org/publicdomain/zero/1.0/ | 2026-11-24 |
+| `textures/painted_concrete_02/` | Poly Haven — Painted Concrete 02, 1K source maps; WebP conversions | CC0 1.0 | https://polyhaven.com/a/painted_concrete_02 · https://creativecommons.org/publicdomain/zero/1.0/ | 2026-11-24 |
+| `textures/dirt/` | Poly Haven — Dirt, 1K source maps; WebP conversions | CC0 1.0 | https://polyhaven.com/a/dirt · https://creativecommons.org/publicdomain/zero/1.0/ | 2026-11-24 |
+| `models/school/boombox.glb` | Poly Haven — Boombox; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/boombox | 2026-11-25 |
+| `models/school/street_lamp_01.glb` | Poly Haven — Street Lamp 01; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/street_lamp_01 | 2026-11-25 |
+| `models/school/industrial_caged_sconce.glb` | Poly Haven — Industrial Caged Sconce; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/industrial_caged_sconce | 2026-11-25 |
+| `models/school/shrub_02.glb` | Poly Haven — Shrub 02; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/shrub_02 | 2026-11-25 |
+| `models/school/metal_trash_can.glb` | Poly Haven — Metal Trash Can; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/metal_trash_can | 2026-11-25 |
+| `models/school/wooden_bookshelf_worn.glb` | Poly Haven — Wooden Bookshelf Worn; optimized GLB, ≤1K WebP maps. | CC0 1.0 | https://polyhaven.com/a/wooden_bookshelf_worn | 2026-11-25 |
+| `textures/painted_worn_brick/` | Poly Haven — Painted Worn Brick, 1K source maps; WebP conversions | CC0 1.0 | https://polyhaven.com/a/painted_worn_brick · https://creativecommons.org/publicdomain/zero/1.0/ | 2026-11-25 |
+| `textures/peeling_painted_wall/` | Poly Haven — Peeling Painted Wall, 1K source maps; WebP conversions | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall · https://creativecommons.org/publicdomain/zero/1.0/ | 2026-11-25 |
+| `textures/asphalt_02/` | Poly Haven — Asphalt 02, 1K source maps; WebP conversions | CC0 1.0 | https://polyhaven.com/a/asphalt_02 · https://creativecommons.org/publicdomain/zero/1.0/ | 2026-11-25 |

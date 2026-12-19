@@ -16,7 +16,7 @@ const voiceDirector = import.meta.env.DEV && new URLSearchParams(window.location
 
 export function App() {
   useEffect(() => {
-    if (EPISODE.id === 'house-in-rain') document.title = `${EPISODE.title} — ${EPISODE.subtitle}`
+    if (EPISODE.startWithSound) document.title = `${EPISODE.title} — ${EPISODE.subtitle}`
   }, [])
   if (characterStudio) return <Suspense fallback={<div className="char-loading">Loading character lab…</div>}><CharacterLab /></Suspense>
   if (audioStudio) return <Suspense fallback={<div className="char-loading">Loading Audio Studio…</div>}><AudioStudioEmbedded /></Suspense>

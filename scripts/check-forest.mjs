@@ -23,7 +23,10 @@ for (const [id, source] of Object.entries(SCENE_MODELS)) {
     assert.equal(createHash('sha256').update(bytes).digest('hex'), record.sha256)
     assert(credits.includes(source.file.slice(1)) && credits.includes('Family House') && credits.includes('CC BY 4.0'))
   } else {
-    const record = provenance.models[id]
+    const record = id === 'roll_call_furniture'
+      ? JSON.parse(fs.readFileSync('public/models/roll-call/provenance.json', 'utf8'))
+      : source.file.startsWith('/models/school/') ? JSON.parse(fs.readFileSync('public/models/school/provenance.json', 'utf8')).models[id]
+      : provenance.models[id]
     assert.equal(source.license, 'CC0-1.0')
     assert.equal(record.license, 'CC0 1.0')
     assert.equal(record.source, source.source)

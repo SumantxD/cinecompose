@@ -1,0 +1,1277 @@
+{
+  "sceneId": "rc06_main",
+  "environment": "roll-call",
+  "duration": 79.2917,
+  "shots": [
+    {
+      "type": "track_lateral",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc06_06_1_trolley",
+      "duration": 2.25
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        0.9099999999999999,
+        1.12
+      ],
+      "to": [
+        -0.1488,
+        0.8883,
+        1.0416
+      ],
+      "lookAt": [
+        0,
+        0.6,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_06_2_trolley",
+      "duration": 2.0417
+    },
+    {
+      "type": "static",
+      "from": [
+        0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        0.4399,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc06_06_3_trolley",
+      "duration": 2.5
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        0.9099999999999999,
+        1.12
+      ],
+      "to": [
+        -0.1488,
+        0.8883,
+        1.0416
+      ],
+      "lookAt": [
+        0,
+        0.6,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc06_06_4_trolley",
+      "duration": 2.25
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.07,
+        1.2000000000000002,
+        1.47
+      ],
+      "to": [
+        0.0812,
+        1.193,
+        1.3671
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_07_1_handle",
+      "duration": 2.0833
+    },
+    {
+      "type": "static",
+      "from": [
+        0.39,
+        1.2000000000000002,
+        0.8
+      ],
+      "to": [
+        0.3788,
+        1.193,
+        0.744
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_07_2_handle",
+      "duration": 2.0833
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.7,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.6818,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_07_3_handle",
+      "duration": 2.0833
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.5,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.493,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.4,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_08_1_alarm",
+      "duration": 2.4167
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.7,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.6818,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_08_2_alarm",
+      "duration": 2.625
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc06_08_3_alarm",
+      "duration": 2.2917
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.5,
+        0.8
+      ],
+      "to": [
+        -0.1488,
+        1.493,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.4,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc06_08_4_alarm",
+      "duration": 2.4167
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.020000000000000018,
+        1.46,
+        0.98
+      ],
+      "to": [
+        0.0382,
+        1.4551,
+        0.9065
+      ],
+      "lookAt": [
+        0.28,
+        1.39,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_09_1_window",
+      "duration": 2.6667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_09_2_window",
+      "duration": 2.6667
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc06_09_3_window",
+      "duration": 2.6667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_10_1_window",
+      "duration": 2.4167
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.33999999999999997,
+        1.1800000000000002,
+        0.93
+      ],
+      "to": [
+        0.3582,
+        1.1751,
+        0.8565
+      ],
+      "lookAt": [
+        0.6,
+        1.11,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_10_2_window",
+      "duration": 2.4167
+    },
+    {
+      "type": "static",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6231,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc06_10_3_window",
+      "duration": 2.4583
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.23,
+        1.47
+      ],
+      "to": [
+        -0.1488,
+        1.223,
+        1.3671
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_11_1_window",
+      "duration": 2.3333
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_11_2_window",
+      "duration": 2.5417
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.7,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.6818,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_11_3_window",
+      "duration": 2.0833
+    },
+    {
+      "type": "static",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6231,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc06_12_1_bench",
+      "duration": 2.1667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        0.77,
+        1.12
+      ],
+      "to": [
+        -0.1488,
+        0.7483,
+        1.0416
+      ],
+      "lookAt": [
+        0,
+        0.46,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_12_2_bench",
+      "duration": 2.1667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.29000000000000004,
+        1.47,
+        0.27
+      ],
+      "to": [
+        0.2718,
+        1.4651,
+        0.1965
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_12_3_bench",
+      "duration": 2.2083
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        0.77,
+        1.12
+      ],
+      "to": [
+        -0.1488,
+        0.7483,
+        1.0416
+      ],
+      "lookAt": [
+        0,
+        0.46,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc06_12_4_bench",
+      "duration": 2.1667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.7,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.6818,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_13_1_window",
+      "duration": 2.5417
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_13_2_window",
+      "duration": 2.125
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc06_13_3_window",
+      "duration": 3.0833
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc06_13_4_window",
+      "duration": 2.375
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        0.5149,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc06_14_1_handle",
+      "duration": 2.6667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.020000000000000018,
+        1.46,
+        0.98
+      ],
+      "to": [
+        0.0382,
+        1.4551,
+        0.9065
+      ],
+      "lookAt": [
+        0.28,
+        1.39,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_14_2_handle",
+      "duration": 2.6667
+    },
+    {
+      "type": "static",
+      "from": [
+        0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        0.4399,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc06_14_3_handle",
+      "duration": 2.6667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.020000000000000018,
+        1.46,
+        0.98
+      ],
+      "to": [
+        0.0382,
+        1.4551,
+        0.9065
+      ],
+      "lookAt": [
+        0.28,
+        1.39,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc06_15_1_window",
+      "duration": 2.5833
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc06_15_2_window",
+      "duration": 2.5833
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 33.917,
+      "action": "sfx",
+      "sound": "rc_knock",
+      "volume": 0.31
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 6,
+      "branch": "main",
+      "cuts": [
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "walk",
+          "lens": "wide",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.2488479262672811
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "walk",
+          "lens": "insert",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            0.2488479262672811,
+            0.47465437788018433
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "walk",
+          "lens": "pair",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            0.47465437788018433,
+            0.7511520737327189
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "walk",
+          "lens": "insert",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            0.7511520737327189,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "pull",
+          "lens": "hand",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "pull",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "pull",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.6666666666666666,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "read",
+          "lens": "insert",
+          "prop": "alarm",
+          "lettering": [
+            "EMERGENCY RELEASE",
+            "Alarm will sound"
+          ],
+          "progress": [
+            0.0,
+            0.24786324786324787
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "read",
+          "lens": "face",
+          "prop": "alarm",
+          "lettering": [
+            "EMERGENCY RELEASE",
+            "Alarm will sound"
+          ],
+          "progress": [
+            0.24786324786324787,
+            0.5170940170940171
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "read",
+          "lens": "wide",
+          "prop": "alarm",
+          "lettering": [
+            "EMERGENCY RELEASE",
+            "Alarm will sound"
+          ],
+          "progress": [
+            0.5170940170940171,
+            0.7521367521367521
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "read",
+          "lens": "insert",
+          "prop": "alarm",
+          "lettering": [
+            "EMERGENCY RELEASE",
+            "Alarm will sound"
+          ],
+          "progress": [
+            0.7521367521367521,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "listen",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "listen",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "listen",
+          "lens": "wide",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.6666666666666666,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "reach",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3314285714285714
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "reach",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.3314285714285714,
+            0.6628571428571428
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "reach",
+          "lens": "wide",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.6628571428571428,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "tap",
+          "lens": "hand",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.33532934131736525
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "tap",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.33532934131736525,
+            0.7005988023952096
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "tap",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.7005988023952096,
+            1.0
+          ]
+        },
+        {
+          "room": "yard",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "walk",
+          "lens": "wide",
+          "prop": "bench",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.24880382775119617
+          ]
+        },
+        {
+          "room": "yard",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "walk",
+          "lens": "insert",
+          "prop": "bench",
+          "lettering": [],
+          "progress": [
+            0.24880382775119617,
+            0.49760765550239233
+          ]
+        },
+        {
+          "room": "yard",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "walk",
+          "lens": "face",
+          "prop": "bench",
+          "lettering": [],
+          "progress": [
+            0.49760765550239233,
+            0.7511961722488039
+          ]
+        },
+        {
+          "room": "yard",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "walk",
+          "lens": "insert",
+          "prop": "bench",
+          "lettering": [],
+          "progress": [
+            0.7511961722488039,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.25102880658436216
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.25102880658436216,
+            0.4609053497942387
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "wide",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.4609053497942387,
+            0.7654320987654321
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.7654320987654321,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "reach",
+          "lens": "pair",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "kabir",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "reach",
+          "lens": "pair",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.6666666666666666,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "listen",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "listen",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.5,
+            1.0
+          ]
+        }
+      ]
+    }
+  }
+}

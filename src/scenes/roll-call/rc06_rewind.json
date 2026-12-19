@@ -1,0 +1,222 @@
+{
+  "sceneId": "rc06_rewind",
+  "environment": "roll-call",
+  "duration": 2.0,
+  "shots": [
+    {
+      "type": "track_lateral",
+      "from": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_0",
+      "duration": 0.4
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.1488,
+        0.843,
+        0.604
+      ],
+      "to": [
+        -0.16,
+        0.85,
+        0.66
+      ],
+      "lookAt": [
+        0,
+        0.75,
+        -0.14
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rewind_1",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        0.2718,
+        1.4651,
+        0.1965
+      ],
+      "to": [
+        0.29000000000000004,
+        1.47,
+        0.27
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_2",
+      "duration": 0.4
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_3",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        0.5218,
+        1.4551,
+        0.9065
+      ],
+      "to": [
+        0.54,
+        1.46,
+        0.98
+      ],
+      "lookAt": [
+        0.28,
+        1.39,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_4",
+      "duration": 0.4
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 0,
+      "action": "sfx",
+      "sound": "house_light_cut",
+      "volume": 0.22
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 6,
+      "branch": "rewind",
+      "cuts": [
+        {
+          "room": "gate",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "wide",
+          "prop": "chain",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.615
+          ]
+        },
+        {
+          "room": "gate",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "insert",
+          "prop": "chain",
+          "lettering": [],
+          "progress": [
+            0.615,
+            0.33
+          ]
+        },
+        {
+          "room": "gate",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "face",
+          "prop": "chain",
+          "lettering": [],
+          "progress": [
+            0.33,
+            0.0
+          ]
+        },
+        {
+          "room": "gate",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "pull",
+          "lens": "wide",
+          "prop": "ankle",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.665
+          ]
+        },
+        {
+          "room": "gate",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "pull",
+          "lens": "face",
+          "prop": "ankle",
+          "lettering": [],
+          "progress": [
+            0.665,
+            0.33
+          ]
+        }
+      ]
+    }
+  }
+}

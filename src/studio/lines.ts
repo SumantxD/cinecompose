@@ -7,6 +7,13 @@ const cache = new Map<string, Line[]>()
 
 export function linesForScene(sceneId: string): Line[] {
   if (cache.has(sceneId)) return cache.get(sceneId)!
+  if (EPISODE.id === 'roll-call' && /^rc\d{2}_(main|rewind|alternate)$/.test(sceneId)) {
+    const e = new StoryEngine(EPISODE.story)
+    e.start(sceneId)
+    const lines = e.next().lines
+    cache.set(sceneId, lines)
+    return lines
+  }
   let found: Line[] = []
   const walk = (picks: number[]): boolean => {
     const e = new StoryEngine(EPISODE.story)

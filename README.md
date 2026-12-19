@@ -23,16 +23,26 @@ Then open one of these:
 |---|---|
 | `http://localhost:5173/?start=part1` | The finished episode, played back |
 | `http://localhost:5173/?studio` | **Director Studio** — the film editor |
+| `http://localhost:5173/?episode=roll-call` | **Roll Call**, ten interactive school horror reels with nine decisions and two endings |
+| `http://localhost:5173/?episode=roll-call&studio` | Edit the Roll Call scenes in Director Studio |
+| `http://localhost:5173/?episode=extra-period` | **Extra Period**, the 12-part school horror series (scripts and scene builders in `stories/extra-period/`) |
+| `http://localhost:5173/?episode=extra-period&studio` | Edit the Extra Period scenes in Director Studio |
 | `http://localhost:5173/?characters` | **Character Lab** — the rig & motion editor |
 | `http://localhost:5173/?start=prototype` | A 27-second cut, for a fast look at the look-dev |
 | `http://localhost:5173/?episode=house-in-rain` | Separate English episode: **THE HOUSE THAT CHOOSES — Episode 1**, with death/retry and two saved Episode 2 hooks |
 | `http://localhost:5173/?voice-director` | Development-only, whole-story **House Voice Director**: emotional beats, fixed speakers, editable multi-take audition and A/B; no automatic film assignment |
+
+**Working on it with others:** everything needed to play and edit every episode is in this repo: scripts (`src/story/*.ink`), scenes (`src/scenes/`), models, textures and the recorded voice clips (`public/`). Rendered videos are intentionally not in git. Regenerating *new* voice lines needs the local TTS model (Aviary · Qwen3-TTS, MLX, Apple Silicon). Without it, the existing clips play fine; only new or changed lines can't be voiced.
+
+**Extra Period sources:** `stories/extra-period/` contains the series plan, all 12 scripts, authored scene builders/JSON, mastered and alternate voice tracks, and timing files. The reusable production tools are in `.claude/skills/horror-reel-script/` and `.claude/skills/reel-voiceover/`. Run a scene builder from `stories/extra-period/scenes/` (for example, `python3 build_ep02.py`), then use `python3 .claude/skills/horror-reel-script/scripts/to_cinecompose.py --help` from the repo root to update the playable part. Final MP4 renders are excluded; the app, school models, textures and source audio needed to render them again are included.
 
 ```bash
 npm run check      # walk every branch + validate scenes/sounds/timings — run before every commit
 npm run typecheck
 npm run build      # static dist/, deployable anywhere
 ```
+
+[Read the complete Roll Call story](docs/roll-call-story.md) or [open the timed shooting script](docs/roll-call.md). The ten vertical MP4s and the continuous cut are in `exports/roll-call/`. To render them again, start the dev server and run `node scripts/render-roll-call.mjs http://localhost:5173/` with FFmpeg and agent-browser installed.
 
 ---
 

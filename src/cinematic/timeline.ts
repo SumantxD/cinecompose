@@ -21,9 +21,9 @@ const words = (s: string) => s.split(/\s+/).length
 export function paceLines(lines: Line[]) {
   let cursor = 1
   const timed = lines.map((l) => {
-    const at = l.silent ? l.at ?? cursor : Math.max(l.at ?? cursor, cursor)
+    const at = l.locked && l.at !== undefined ? l.at : l.silent ? l.at ?? cursor : Math.max(l.at ?? cursor, cursor)
     const voiceDuration = !l.silent && (l.vo || l.mime) && Object.hasOwn(VOICES, l.vo ?? l.mime!) ? VOICES[l.vo ?? l.mime!].duration + 0.35 : 0
-    const hold = l.silent ? 0 : l.exact ? Math.max(l.hold ?? 2, voiceDuration) : Math.max(l.hold ?? 2, words(l.text) * 0.36 + 1.1, voiceDuration)
+    const hold = l.silent ? 0 : l.locked && l.hold !== undefined ? l.hold : l.exact ? Math.max(l.hold ?? 2, voiceDuration) : Math.max(l.hold ?? 2, words(l.text) * 0.36 + 1.1, voiceDuration)
     cursor = at + hold + 0.5
     return { ...l, at, hold }
   })
@@ -36,8 +36,8 @@ function runCue(c: Cue) {
     case 'light': return s.setLight(c.target, c.mode)
     case 'entity':
       // keep: change only what this cue names (head turn, anim) without restarting a walk in progress.
-      if (c.keep) return s.setEntity(c.target, Object.fromEntries(Object.entries({ visible: c.visible, headYaw: c.headYaw, anim: c.anim, tilt: c.tilt, face: c.face, feetForward: c.feetForward, smile: c.smile }).filter(([, v]) => v !== undefined)))
-      return s.setEntity(c.target, { visible: c.visible, position: c.position, tilt: c.tilt ?? 0, speed: c.speed ?? 0, from: c.from, shadowOnly: c.shadowOnly ?? false, rotationY: c.rotationY, anim: c.anim, headYaw: c.headYaw, since: clock.t, face: c.face ?? false, feetForward: c.feetForward ?? false, smile: c.smile ?? false })
+      if (c.keep) return s.setEntity(c.target, Object.fromEntries(Object.entries({ visible: c.visible, headYaw: c.headYaw, anim: c.anim, tilt: c.tilt, face: c.face, feetForward: c.feetForward, smile: c.smile, expression: c.expression, evil: c.evil, hold: c.hold }).filter(([, v]) => v !== undefined)))
+      return s.setEntity(c.target, { visible: c.visible, position: c.position, tilt: c.tilt ?? 0, speed: c.speed ?? 0, from: c.from, shadowOnly: c.shadowOnly ?? false, rotationY: c.rotationY, anim: c.anim, headYaw: c.headYaw, since: clock.t, face: c.face ?? false, feetForward: c.feetForward ?? false, smile: c.smile ?? false, expression: c.expression, evil: c.evil, hold: c.hold })
     case 'train': return // The return environment reads the movement cue from scene JSON.
     case 'sfx': return AudioManager.sfx(c.sound, c.volume, c.position, c.rate, { duration: c.duration })
     case 'ambience': return AudioManager.ambience(c.sound, c.volume, c.fade)
@@ -109,7 +109,7 @@ export function buildTimeline(cfg: SceneConfig, lines: Line[]) {
   }
 
   for (const l of timed.filter((l) => !l.silent)) {
-    const caption = { speaker: l.speaker, text: l.text }
+    const caption = { speaker: l.speaker, text: l.text, start: l.at, duration: VOICES[l.vo ?? '']?.duration ?? l.hold }
     tl.call(() => useStore.getState().set({ caption }), [], l.at)
     tl.call(() => useStore.getState().caption === caption && useStore.getState().set({ caption: null }), [], l.at + l.hold)
   }
@@ -118,5 +118,5 @@ export function buildTimeline(cfg: SceneConfig, lines: Line[]) {
     const clip = l.vo && Object.hasOwn(VOICES, l.vo) ? VOICES[l.vo] : undefined
     return clip ? [{ ...clip, id: `${cfg.sceneId}/${l.at}/${clip.id}`, at: l.at, speaker: l.speaker }] : []
   })
-  return { tl, duration: Math.max(cfg.duration, end + 0.8), voices }
+  return { tl, duration: Math.max(cfg.duration, end + (cfg.props?.rollCall ? 0 : 0.8)), voices }
 }

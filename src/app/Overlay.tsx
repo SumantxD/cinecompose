@@ -3,6 +3,7 @@ import { useStore } from '../state/store'
 import { AudioManager } from '../audio/AudioManager'
 import * as player from './player'
 import { EPISODE } from '../story/catalog'
+import { RollCallGate, RollCallCaption, RollCallStrip } from '../roll-call/PlayerUI'
 import { ChoreographyOverlay } from '../components/ChoreographyOverlay'
 
 const params = new URLSearchParams(location.search)
@@ -23,8 +24,8 @@ export function saveNextEpisodeHook() {
 function Gate() {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(false)
-  const subtitle = EPISODE.id === 'house-in-rain' ? 'THE HOUSE THAT CHOOSES · The House in the Rain' : 'हेडफ़ोन लगाइए। बत्ती बुझाइए।'
-  const begin = async (fromBeginning: boolean) => {
+  const subtitle = EPISODE.id === 'roll-call' ? 'ROLL CALL · CLASS VIII B' : EPISODE.id === 'house-in-rain' ? 'THE HOUSE THAT CHOOSES · The House in the Rain' : 'हेडफ़ोन लगाइए। बत्ती बुझाइए।'
+  const begin = async (fromBeginning: boolean, selected = START) => {
     setLoading(true)
     setError(false)
     try {
@@ -33,13 +34,14 @@ function Gate() {
         AudioManager.mute(false)
         useStore.getState().set({ muted: false })
       }
-      player.start(fromBeginning ? undefined : START)
+      player.start(fromBeginning ? undefined : selected)
     } catch (error) {
       console.error('Chapter could not start', error)
       setLoading(false)
       setError(true)
     }
   }
+  if (EPISODE.id === 'roll-call') return <RollCallGate start={START} loading={loading} error={error} play={knot=>begin(false,knot)} />
   return (
     <button className="gate" onClick={() => begin(error)} disabled={loading} aria-label={`Enter ${EPISODE.title}`}>
       <span className="gate-hint">{EPISODE.gateLabel}</span>
@@ -113,14 +115,15 @@ export function Overlay() {
     useStore.getState().set({ muted: !muted })
   }
   return (
-    <div className="overlay">
+    <div className={EPISODE.id === 'roll-call' ? 'overlay rc-overlay' : 'overlay'}>
       <div className="blackout" style={{ opacity: blackout }} />
       <ChoreographyOverlay />
       <div className={`title ${showTitle ? 'on' : ''}`} aria-hidden={!showTitle}>
         <h1>{EPISODE.title}</h1>
         <p>{EPISODE.subtitle}</p>
       </div>
-      {caption && (
+      {EPISODE.id === 'roll-call' && (phase === 'playing' || phase === 'choice') && <RollCallStrip playing={phase === 'playing'} />}
+      {caption && EPISODE.id === 'roll-call' && phase === 'playing' ? <RollCallCaption caption={caption}/> : caption && (
         <p key={caption.text} className={`caption sp-${caption.speaker.toLowerCase()}`} aria-live="polite">
           {caption.speaker !== 'NARRATOR' && <span className="speaker">{LABEL[caption.speaker] ?? caption.speaker}</span>}
           {caption.text}
