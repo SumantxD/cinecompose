@@ -6,7 +6,8 @@ const [urlArg, outArg, answersArg = '0,1,0,1,0,1'] = process.argv.slice(2)
 if (!urlArg || !outArg) throw new Error('Usage: node scripts/play-episode.mjs <url> <fresh-output> <answersCsv> [--retry-death]')
 if (fs.existsSync(`${outArg}/report.json`)) throw new Error(`Refusing to overwrite evidence: ${outArg}`)
 fs.mkdirSync(outArg, { recursive: true })
-const url = `${urlArg}${urlArg.includes('?') ? '&' : '?'}start=part1`
+const start = new URL(urlArg).searchParams.get('episode') === 'house-in-rain' ? 'arrival' : 'part1'
+const url = `${urlArg}${urlArg.includes('?') ? '&' : '?'}start=${start}`
 const answers = answersArg.split(',').map(Number)
 assert(answers.every(n => Number.isInteger(n) && n >= 0), 'Choices must be non-negative integer indices')
 const retryDeath = process.argv.includes('--retry-death')

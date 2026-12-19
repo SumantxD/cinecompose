@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "verifiedAt": "2026-11-24",
+ "models": {
+  "school_desk": {
+   "file": "models/school/schooldesk_01.glb",
+   "source": "https://polyhaven.com/a/SchoolDesk_01",
+   "author": "Ethan Place",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/SchoolDesk_01/SchoolDesk_01_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 131968,
+   "sha256": "7a84397ca51d0153db1450b8fc49c715e661e836cf341b8b980a86af7df3a5f6"
+  },
+  "school_chair": {
+   "file": "models/school/schoolchair_01.glb",
+   "source": "https://polyhaven.com/a/SchoolChair_01",
+   "author": "Ethan Place",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/SchoolChair_01/SchoolChair_01_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 211540,
+   "sha256": "72350623356ceb3b3555db55260e12aa5a9474565312a4b9107f8472416f6719"
+  },
+  "ceiling_fan": {
+   "file": "models/school/ceiling_fan.glb",
+   "source": "https://polyhaven.com/a/ceiling_fan",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceiling_fan/ceiling_fan_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 243352,
+   "sha256": "93034a33d6c9dceaaa5784496ff1cb9afd8ad1752697c09ffa8cf3a71fcf563b"
+  },
+  "tube_fixture": {
+   "file": "models/school/mounted_fluorescent_lights.glb",
+   "source": "https://polyhaven.com/a/mounted_fluorescent_lights",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mounted_fluorescent_lights/mounted_fluorescent_lights_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 233472,
+   "sha256": "1dca90c274af77a3108184180a436e7783eea9f1b1937c56eb12f0b33c35381d"
+  },
+  "wall_clock": {
+   "file": "models/school/wall_clock.glb",
+   "source": "https://polyhaven.com/a/wall_clock",
+   "author": "PierreB3D",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wall_clock/wall_clock_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 176820,
+   "sha256": "88922564ea217ca7ec1e8d8783ed8ac131ce93e15ff7970ce98e1fa3c38d9112"
+  },
+  "iron_gate": {
+   "file": "models/school/large_iron_gate.glb",
+   "source": "https://polyhaven.com/a/large_iron_gate",
+   "author": "Josh Dean",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/large_iron_gate/large_iron_gate_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 504140,
+   "sha256": "6643fdcad359b01528332d1004a7a51048a1e943e6a660040bea8acc2efc8fd7"
+  },
+  "picture_frame": {
+   "file": "models/school/hanging_picture_frame_01.glb",
+   "source": "https://polyhaven.com/a/hanging_picture_frame_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hanging_picture_frame_01/hanging_picture_frame_01_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 105464,
+   "sha256": "e4a84748338c82dad9fcb2bb0673f80c296f67bd8c07a27e6447bd4db07da38d"
+  },
+  "drawer_cabinet": {
+   "file": "models/school/drawer_cabinet.glb",
+   "source": "https://polyhaven.com/a/drawer_cabinet",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/drawer_cabinet/drawer_cabinet_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 247792,
+   "sha256": "7adf773dab36070664fe0a1106755fdf340f156eb5bfac8401e0c2ba2d669766"
+  },
+  "shrub_02": {
+   "file": "models/school/shrub_02.glb",
+   "source": "https://polyhaven.com/a/shrub_02",
+   "author": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_02/shrub_02_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 305376,
+   "sha256": "87ad8f3ae38056411249d482f1c155e2c303a1bbd54f418831b86b327f8b0320"
+  },
+  "radio": {
+   "file": "models/school/boombox.glb",
+   "source": "https://polyhaven.com/a/boombox",
+   "author": "Thomas Paul Mouilleron",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/boombox/boombox_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 490044,
+   "sha256": "2b14d970824274b40f0ed572e2205ced7cb065a3113b21066244793306c40061"
+  },
+  "street_lamp": {
+   "file": "models/school/street_lamp_01.glb",
+   "source": "https://polyhaven.com/a/street_lamp_01",
+   "author": "Josh Dean",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_01/street_lamp_01_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 282600,
+   "sha256": "bae23848357a677552cf51f2e2c4484907cfa77e62f00413e65b1296abfdbfe4"
+  },
+  "caged_sconce": {
+   "file": "models/school/industrial_caged_sconce.glb",
+   "source": "https://polyhaven.com/a/industrial_caged_sconce",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_caged_sconce/industrial_caged_sconce_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 546032,
+   "sha256": "36328fa231dda09e1902004b58ef7e01b28bafa63a44246dce9927b2cddac56f"
+  },
+  "trash_can": {
+   "file": "models/school/metal_trash_can.glb",
+   "source": "https://polyhaven.com/a/metal_trash_can",
+   "author": "GurJas Studios",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_trash_can/metal_trash_can_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 858408,
+   "sha256": "b27e785b91e76ea9b1f4bbb4074a046b7ac41157115266cf87fde26865a86f64"
+  },
+  "bookshelf": {
+   "file": "models/school/wooden_bookshelf_worn.glb",
+   "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "licenseText": "https://polyhaven.com/license",
+   "sourceDownload": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf",
+   "optimizer": "@gltf-transform/cli 4.5.1; EXT_meshopt_compression; textures \u22641K WebP",
+   "bytes": 565032,
+   "sha256": "708ff99d4f2b155295318457984b40ae6b2ef4f1fcaa37b523b2eecff4e79a75"
+  }
+ }
+}

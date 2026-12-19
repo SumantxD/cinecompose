@@ -6,15 +6,26 @@ import { RailwayCrossingEnv } from './railway-crossing/RailwayCrossingEnv'
 import { TeaStallEnv } from './tea-stall/TeaStallEnv'
 import { ChildhoodHouseEnv } from './childhood-house/ChildhoodHouseEnv'
 import { ReturnRoadEnv } from './return-road/ReturnRoadEnv'
+import { ReferenceForestEnv } from './reference-forest/ReferenceForestEnv'
+import { ReferenceStudyEnv } from './reference-study/ReferenceStudyEnv'
+import { RollCallEnv } from './roll-call/RollCallEnv'
+import { SchoolEnv } from './school/SchoolEnv'
+import { HouseRainEnv } from './house-in-rain/HouseRainEnv'
 
 export interface EnvironmentProps { lighting: SceneConfig['lighting']; scene: SceneConfig }
 
 /** Environment key (scene.json `environment`) → 3D set. `void` = black stage for animatic scenes. */
 export const ENVIRONMENTS: Record<string, ComponentType<EnvironmentProps>> = {
   'railway-crossing': RailwayCrossingEnv,
+  'roll-call': RollCallEnv,
+  school: SchoolEnv,
+  'house-rain': HouseRainEnv,
   'tea-stall': TeaStallEnv,
   'childhood-house': ChildhoodHouseEnv,
   'return-road': ReturnRoadEnv,
+  'reference-forest': ReferenceForestEnv,
+  'reference-study': ReferenceStudyEnv,
+  'control-room': ReferenceStudyEnv,
   'procedural-world': ({ scene }) => scene.props?.world ? <WorldEnvironment spec={scene.props.world} shots={scene.shots} lighting={scene.lighting} rain={scene.props.rain} /> : null,
   void: () => null,
 }

@@ -6,6 +6,7 @@ import * as THREE from 'three'
 import { fbm, rng } from '../utils/random'
 import type { Vec3 } from '../cinematic/types'
 import { registerSurfaceMaterial } from './SurfaceTextures'
+import { SURFACES, type SurfaceKind } from '../assets/manifest'
 
 function canvasTexture(draw: (ctx: CanvasRenderingContext2D, w: number, h: number) => void, w = 512, h = 512) {
   const canvas = document.createElement('canvas')
@@ -18,7 +19,7 @@ function canvasTexture(draw: (ctx: CanvasRenderingContext2D, w: number, h: numbe
 }
 
 const cache = new Map<string, THREE.MeshStandardMaterial>()
-export function periodMaterial(kind: 'wood' | 'plaster' | 'paper' | 'metal' | 'cloth' | 'denim', color: string) {
+export function periodMaterial(kind: SurfaceKind | 'paper' | 'metal' | 'cloth', color: string) {
   const key = `${kind}:${color}`
   if (!cache.has(key)) {
     const map = canvasTexture((ctx, w, h) => {
@@ -49,7 +50,7 @@ export function periodMaterial(kind: 'wood' | 'plaster' | 'paper' | 'metal' | 'c
     if (kind === 'plaster') map.repeat.set(3, 2)
     const material = new THREE.MeshStandardMaterial({ color, map, roughness: kind === 'metal' ? 0.55 : 0.9, metalness: kind === 'metal' ? 0.45 : 0 })
     cache.set(key, material)
-    if (kind === 'wood' || kind === 'plaster' || kind === 'denim') registerSurfaceMaterial(kind, material)
+    if (kind in SURFACES) registerSurfaceMaterial(kind as SurfaceKind, material)
   }
   return cache.get(key)!
 }

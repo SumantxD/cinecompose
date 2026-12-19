@@ -1,0 +1,222 @@
+{
+  "sceneId": "rc09_rewind",
+  "environment": "roll-call",
+  "duration": 2.0,
+  "shots": [
+    {
+      "type": "slow_push",
+      "from": [
+        0.0812,
+        1.193,
+        0.744
+      ],
+      "to": [
+        0.07,
+        1.2000000000000002,
+        0.8
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rewind_0",
+      "duration": 0.4
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_1",
+      "duration": 0.4
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.0812,
+        1.193,
+        0.744
+      ],
+      "to": [
+        0.07,
+        1.2000000000000002,
+        0.8
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rewind_2",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        0.5218,
+        1.4751,
+        0.9065
+      ],
+      "to": [
+        0.54,
+        1.48,
+        0.98
+      ],
+      "lookAt": [
+        0.28,
+        1.41,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_3",
+      "duration": 0.4
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_4",
+      "duration": 0.4
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 0,
+      "action": "sfx",
+      "sound": "house_light_cut",
+      "volume": 0.22
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 9,
+      "branch": "rewind",
+      "cuts": [
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "recoil",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.7509727626459144
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "recoil",
+          "lens": "wide",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.7509727626459144,
+            0.5330739299610895
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "recoil",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.5330739299610895,
+            0.2490272373540856
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "recoil",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.2490272373540856,
+            0.0
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "wide",
+          "prop": "seat",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.6294117647058823
+          ]
+        }
+      ]
+    }
+  }
+}

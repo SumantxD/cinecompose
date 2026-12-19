@@ -1,0 +1,2756 @@
+{
+ "sceneId": "ep03_school",
+ "environment": "school",
+ "duration": 102.34,
+ "lighting": {
+  "ambientIntensity": 0.85,
+  "fogDensity": 0.008,
+  "exposure": 1.0
+ },
+ "audio": {
+  "ambience": [
+   {
+    "sound": "hum",
+    "volume": 0.06
+   }
+  ],
+  "music": null
+ },
+ "rendering": {
+  "profile": "performance",
+  "renderScale": 1.25,
+  "antialias": "smaa",
+  "shadowMapSize": 1024,
+  "bloom": {
+   "enabled": true,
+   "intensity": 0.22,
+   "threshold": 1
+  },
+  "grain": {
+   "opacity": 0.1
+  },
+  "grade": {
+   "saturation": -0.05,
+   "contrast": 0.1
+  }
+ },
+ "shots": [
+  {
+   "id": "ep03-01",
+   "type": "slow_push",
+   "from": [
+    8.8,
+    2.3,
+    -1.0
+   ],
+   "to": [
+    8.6,
+    2.25,
+    -1.4
+   ],
+   "lookAt": [
+    5.5,
+    1.4,
+    -8.2
+   ],
+   "fov": 44,
+   "fovPortrait": 52,
+   "duration": 6.51
+  },
+  {
+   "id": "ep03-02",
+   "type": "slow_push",
+   "from": [
+    9.35,
+    2.95,
+    -0.45
+   ],
+   "to": [
+    9.3,
+    2.9,
+    -0.7
+   ],
+   "lookAt": [
+    4.4,
+    0.7,
+    -6.2
+   ],
+   "fov": 50,
+   "fovPortrait": 59,
+   "duration": 4.3
+  },
+  {
+   "id": "ep03-03",
+   "type": "slow_push",
+   "from": [
+    9.3,
+    2.5,
+    -0.9
+   ],
+   "to": [
+    9.2,
+    2.45,
+    -1.1
+   ],
+   "lookAt": [
+    5.5,
+    0.9,
+    -6.8
+   ],
+   "fov": 46,
+   "fovPortrait": 54,
+   "duration": 2.3
+  },
+  {
+   "id": "ep03-04",
+   "type": "slow_push",
+   "from": [
+    8.0,
+    1.45,
+    -6.0
+   ],
+   "to": [
+    8.1,
+    1.45,
+    -5.9
+   ],
+   "lookAt": [
+    9.0,
+    1.05,
+    -4.25
+   ],
+   "fov": 38,
+   "fovPortrait": 45,
+   "duration": 3.0
+  },
+  {
+   "id": "ep03-05",
+   "type": "slow_push",
+   "from": [
+    9.3,
+    0.85,
+    -6.6
+   ],
+   "to": [
+    9.3,
+    0.9,
+    -6.3
+   ],
+   "lookAt": [
+    9.3,
+    1.15,
+    -1.2
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 2.0
+  },
+  {
+   "id": "ep03-06",
+   "type": "slow_push",
+   "from": [
+    5.5,
+    1.2,
+    -1.8
+   ],
+   "to": [
+    5.3,
+    1.2,
+    -1.7
+   ],
+   "lookAt": [
+    2.0,
+    1.1,
+    -0.9
+   ],
+   "fov": 38,
+   "fovPortrait": 45,
+   "duration": 1.96
+  },
+  {
+   "id": "ep03-07",
+   "type": "slow_push",
+   "from": [
+    4.2,
+    1.5,
+    -8.0
+   ],
+   "to": [
+    4.1,
+    1.5,
+    -7.95
+   ],
+   "lookAt": [
+    2.0,
+    1.3,
+    -7.0
+   ],
+   "fov": 38,
+   "fovPortrait": 45,
+   "duration": 3.48
+  },
+  {
+   "id": "ep03-08",
+   "type": "slow_push",
+   "from": [
+    6.9,
+    1.885,
+    -7.116
+   ],
+   "to": [
+    6.9,
+    1.885,
+    -7.21
+   ],
+   "lookAt": [
+    6.9,
+    1.85,
+    -8.33
+   ],
+   "fov": 36,
+   "fovPortrait": 42,
+   "duration": 2.16
+  },
+  {
+   "id": "ep03-09",
+   "type": "slow_push",
+   "from": [
+    2.45,
+    1.6,
+    -7.35
+   ],
+   "to": [
+    2.6,
+    1.6,
+    -7.3
+   ],
+   "lookAt": [
+    8.5,
+    1.0,
+    -4.3
+   ],
+   "fov": 32,
+   "fovPortrait": 38,
+   "duration": 2.5
+  },
+  {
+   "id": "ep03-10",
+   "type": "slow_push",
+   "from": [
+    8.5,
+    1.12,
+    -5.0
+   ],
+   "to": [
+    8.5,
+    1.12,
+    -4.9
+   ],
+   "lookAt": [
+    8.5,
+    1.08,
+    -4.28
+   ],
+   "fov": 30,
+   "fovPortrait": 35,
+   "eyeLight": 10,
+   "duration": 2.2
+  },
+  {
+   "id": "ep03-11",
+   "type": "slow_push",
+   "from": [
+    0.0,
+    1.62,
+    3.4
+   ],
+   "to": [
+    0.0,
+    1.62,
+    2.4
+   ],
+   "lookAt": [
+    0.0,
+    1.2,
+    -10.0
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 2.1
+  },
+  {
+   "id": "ep03-12",
+   "type": "slow_push",
+   "from": [
+    2.5,
+    1.12,
+    -7.4
+   ],
+   "to": [
+    2.56,
+    1.06,
+    -7.5
+   ],
+   "lookAt": [
+    2.78,
+    0.79,
+    -7.82
+   ],
+   "fov": 32,
+   "fovPortrait": 38,
+   "duration": 2.0
+  },
+  {
+   "id": "ep03-13",
+   "type": "slow_push",
+   "from": [
+    2.4,
+    1.7,
+    -6.3
+   ],
+   "to": [
+    2.6,
+    1.7,
+    -6.4
+   ],
+   "lookAt": [
+    6.6,
+    1.4,
+    -7.8
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 2.66
+  },
+  {
+   "id": "ep03-14",
+   "type": "slow_push",
+   "from": [
+    6.25,
+    1.78,
+    -6.55
+   ],
+   "to": [
+    6.3,
+    1.76,
+    -6.7
+   ],
+   "lookAt": [
+    6.8,
+    1.6,
+    -8.2
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 2.34
+  },
+  {
+   "id": "ep03-15",
+   "type": "slow_push",
+   "from": [
+    6.95,
+    1.535,
+    -6.187
+   ],
+   "to": [
+    6.95,
+    1.535,
+    -6.352
+   ],
+   "lookAt": [
+    6.95,
+    1.5,
+    -8.33
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 2.61
+  },
+  {
+   "id": "ep03-16",
+   "type": "slow_push",
+   "from": [
+    6.9,
+    1.885,
+    -7.116
+   ],
+   "to": [
+    6.9,
+    1.885,
+    -7.21
+   ],
+   "lookAt": [
+    6.9,
+    1.85,
+    -8.33
+   ],
+   "fov": 36,
+   "fovPortrait": 42,
+   "duration": 2.39
+  },
+  {
+   "id": "ep03-17",
+   "type": "slow_push",
+   "from": [
+    8.5,
+    1.12,
+    -5.0
+   ],
+   "to": [
+    8.5,
+    1.12,
+    -4.92
+   ],
+   "lookAt": [
+    8.5,
+    1.08,
+    -4.28
+   ],
+   "fov": 30,
+   "fovPortrait": 35,
+   "eyeLight": 10,
+   "duration": 2.2
+  },
+  {
+   "id": "ep03-18",
+   "type": "slow_push",
+   "from": [
+    4.0,
+    2.1,
+    -8.0
+   ],
+   "to": [
+    4.15,
+    2.05,
+    -7.9
+   ],
+   "lookAt": [
+    8.0,
+    0.9,
+    -5.6
+   ],
+   "fov": 42,
+   "fovPortrait": 50,
+   "duration": 3.56
+  },
+  {
+   "id": "ep03-19",
+   "type": "slow_push",
+   "from": [
+    6.95,
+    1.535,
+    -6.187
+   ],
+   "to": [
+    6.95,
+    1.535,
+    -6.352
+   ],
+   "lookAt": [
+    6.95,
+    1.5,
+    -8.33
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 3.4
+  },
+  {
+   "id": "ep03-20",
+   "type": "slow_push",
+   "from": [
+    6.95,
+    1.535,
+    -6.187
+   ],
+   "to": [
+    6.95,
+    1.535,
+    -6.352
+   ],
+   "lookAt": [
+    6.95,
+    1.5,
+    -8.33
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 3.84
+  },
+  {
+   "id": "ep03-21",
+   "type": "slow_push",
+   "from": [
+    7.55,
+    1.35,
+    -6.45
+   ],
+   "to": [
+    7.5,
+    1.3,
+    -6.55
+   ],
+   "lookAt": [
+    7.02,
+    0.752,
+    -7.1
+   ],
+   "fov": 36,
+   "fovPortrait": 42,
+   "duration": 4.2
+  },
+  {
+   "id": "ep03-22",
+   "type": "slow_push",
+   "from": [
+    6.35,
+    1.6,
+    -6.3
+   ],
+   "to": [
+    6.4,
+    1.6,
+    -6.45
+   ],
+   "lookAt": [
+    6.75,
+    1.52,
+    -7.95
+   ],
+   "fov": 38,
+   "fovPortrait": 45,
+   "duration": 3.8
+  },
+  {
+   "id": "ep03-23",
+   "type": "slow_push",
+   "from": [
+    6.75,
+    1.55,
+    -7.2
+   ],
+   "to": [
+    6.75,
+    1.54,
+    -7.3
+   ],
+   "lookAt": [
+    6.75,
+    1.52,
+    -7.95
+   ],
+   "fov": 32,
+   "fovPortrait": 38,
+   "eyeLight": 10,
+   "duration": 4.0
+  },
+  {
+   "id": "ep03-24",
+   "type": "slow_push",
+   "from": [
+    6.3,
+    1.48,
+    -7.95
+   ],
+   "to": [
+    6.32,
+    1.48,
+    -7.88
+   ],
+   "lookAt": [
+    6.45,
+    1.45,
+    -7.25
+   ],
+   "fov": 30,
+   "fovPortrait": 35,
+   "eyeLight": 10,
+   "duration": 2.0
+  },
+  {
+   "id": "ep03-25",
+   "type": "slow_push",
+   "from": [
+    5.6,
+    1.5,
+    -6.5
+   ],
+   "to": [
+    5.63,
+    1.49,
+    -6.55
+   ],
+   "lookAt": [
+    6.55,
+    1.2,
+    -7.6
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 2.0
+  },
+  {
+   "id": "ep03-26",
+   "type": "slow_push",
+   "from": [
+    3.9,
+    2.45,
+    -8.15
+   ],
+   "to": [
+    4.0,
+    2.4,
+    -8.0
+   ],
+   "lookAt": [
+    6.0,
+    0.9,
+    -3.0
+   ],
+   "fov": 44,
+   "fovPortrait": 52,
+   "duration": 4.0
+  },
+  {
+   "id": "ep03-27",
+   "type": "slow_push",
+   "from": [
+    7.2,
+    1.7,
+    -6.75
+   ],
+   "to": [
+    7.1,
+    1.68,
+    -6.85
+   ],
+   "lookAt": [
+    6.4,
+    1.35,
+    -8.2
+   ],
+   "fov": 38,
+   "fovPortrait": 45,
+   "duration": 2.0
+  },
+  {
+   "id": "ep03-28",
+   "type": "slow_push",
+   "from": [
+    6.32,
+    1.135,
+    -7.116
+   ],
+   "to": [
+    6.32,
+    1.135,
+    -7.21
+   ],
+   "lookAt": [
+    6.32,
+    1.1,
+    -8.33
+   ],
+   "fov": 36,
+   "fovPortrait": 42,
+   "duration": 2.0
+  },
+  {
+   "id": "ep03-29",
+   "type": "slow_push",
+   "from": [
+    6.45,
+    1.115,
+    -7.784
+   ],
+   "to": [
+    6.45,
+    1.115,
+    -7.754
+   ],
+   "lookAt": [
+    6.45,
+    1.08,
+    -7.39
+   ],
+   "fov": 30,
+   "fovPortrait": 35,
+   "duration": 2.0
+  },
+  {
+   "id": "ep03-30",
+   "type": "slow_push",
+   "from": [
+    8.9,
+    1.75,
+    -7.9
+   ],
+   "to": [
+    8.8,
+    1.74,
+    -7.85
+   ],
+   "lookAt": [
+    5.0,
+    1.3,
+    -7.4
+   ],
+   "fov": 42,
+   "fovPortrait": 50,
+   "duration": 2.0
+  },
+  {
+   "id": "ep03-31",
+   "type": "slow_push",
+   "from": [
+    6.4,
+    1.42,
+    -7.65
+   ],
+   "to": [
+    6.45,
+    1.42,
+    -7.6
+   ],
+   "lookAt": [
+    7.15,
+    1.36,
+    -7.45
+   ],
+   "fov": 32,
+   "fovPortrait": 38,
+   "eyeLight": 10,
+   "duration": 1.93
+  },
+  {
+   "id": "ep03-32",
+   "type": "slow_push",
+   "from": [
+    8.95,
+    1.7,
+    -7.85
+   ],
+   "to": [
+    8.85,
+    1.7,
+    -7.8
+   ],
+   "lookAt": [
+    3.6,
+    1.3,
+    -7.3
+   ],
+   "fov": 42,
+   "fovPortrait": 50,
+   "duration": 2.37
+  },
+  {
+   "id": "ep03-33",
+   "type": "slow_push",
+   "from": [
+    5.0,
+    1.6,
+    -6.2
+   ],
+   "to": [
+    5.2,
+    1.6,
+    -6.3
+   ],
+   "lookAt": [
+    8.9,
+    1.1,
+    -7.3
+   ],
+   "fov": 40,
+   "fovPortrait": 47,
+   "duration": 2.41
+  },
+  {
+   "id": "ep03-34",
+   "type": "slow_push",
+   "from": [
+    8.15,
+    1.5,
+    -7.45
+   ],
+   "to": [
+    8.05,
+    1.48,
+    -7.4
+   ],
+   "lookAt": [
+    7.02,
+    0.752,
+    -7.1
+   ],
+   "fov": 34,
+   "fovPortrait": 40,
+   "duration": 1.89
+  },
+  {
+   "id": "ep03-35",
+   "type": "slow_push",
+   "from": [
+    8.6,
+    1.5,
+    -6.2
+   ],
+   "to": [
+    8.6,
+    1.5,
+    -5.9
+   ],
+   "lookAt": [
+    1.95,
+    1.1,
+    -1.0
+   ],
+   "fov": 34,
+   "fovPortrait": 40,
+   "duration": 2.16
+  },
+  {
+   "id": "ep03-36",
+   "type": "slow_push",
+   "from": [
+    9.35,
+    2.95,
+    -0.45
+   ],
+   "to": [
+    9.3,
+    2.9,
+    -0.7
+   ],
+   "lookAt": [
+    5.0,
+    0.7,
+    -6.0
+   ],
+   "fov": 50,
+   "fovPortrait": 59,
+   "duration": 4.09
+  },
+  {
+   "id": "ep03-37",
+   "type": "slow_push",
+   "from": [
+    8.5,
+    1.47,
+    -8.05
+   ],
+   "to": [
+    8.5,
+    1.47,
+    -7.98
+   ],
+   "lookAt": [
+    8.5,
+    1.45,
+    -7.4
+   ],
+   "fov": 30,
+   "fovPortrait": 35,
+   "eyeLight": 10,
+   "duration": 1.98
+  }
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "action": "light",
+   "target": "school_daylight",
+   "mode": "off"
+  },
+  {
+   "at": 0,
+   "action": "light",
+   "target": "gate_sodium",
+   "mode": "on"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_fans",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_handbell",
+   "visible": true
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_phone",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_chat",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_columns",
+   "visible": true
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_dust",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s1",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s2",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s3",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s4",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s5",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s6",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s7",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s8",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s9",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s10",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s11",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s12",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s13",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s14",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s15",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s16",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s17",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s18",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s19",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s20",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s21",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s22",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s23",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s24",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s25",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s26",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s27",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s28",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_s29",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit",
+   "expression": "fear"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_chalk2",
+   "visible": true
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_chalk23",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_wipe",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_circle41",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    2.15,
+    0,
+    -7.0
+   ],
+   "rotationY": 1.5708,
+   "anim": "idle",
+   "expression": "worried"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_teacher",
+   "visible": true,
+   "position": [
+    6.75,
+    0,
+    -7.95
+   ],
+   "rotationY": 3.14159,
+   "anim": "write"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_chalk_hand",
+   "visible": true,
+   "hold": "ep_teacher"
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_register_hand",
+   "visible": true,
+   "position": [
+    7.02,
+    0.752,
+    -7.1
+   ],
+   "rotationY": 3.14159
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_door9b",
+   "visible": true,
+   "rotationY": 1.35
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_peon",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "entity",
+   "target": "ep_backdoor",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "action": "light",
+   "target": "corridor_tube_1",
+   "mode": "off"
+  },
+  {
+   "at": 0,
+   "action": "fade",
+   "to": 0,
+   "duration": 0.3
+  },
+  {
+   "at": 10.81,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "from": [
+    2.15,
+    0,
+    -7.0
+   ],
+   "position": [
+    9.3,
+    0,
+    -7.4
+   ],
+   "speed": 3.1
+  },
+  {
+   "at": 13.21,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "from": [
+    9.3,
+    0,
+    -7.4
+   ],
+   "position": [
+    9.3,
+    0,
+    -4.35
+   ],
+   "speed": 2.6
+  },
+  {
+   "at": 14.51,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    9.3,
+    0,
+    -4.35
+   ],
+   "rotationY": -1.5708,
+   "anim": "hold",
+   "expression": "determined"
+  },
+  {
+   "at": 16.21,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "from": [
+    8.6,
+    0,
+    -4.3
+   ],
+   "position": [
+    9.2,
+    0,
+    -0.6
+   ],
+   "speed": 1.9,
+   "anim": "idle",
+   "expression": "dread"
+  },
+  {
+   "at": 16.21,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "from": [
+    9.3,
+    0,
+    -4.35
+   ],
+   "position": [
+    9.4,
+    0,
+    -0.35
+   ],
+   "speed": 1.9,
+   "anim": "hold"
+  },
+  {
+   "at": 16.41,
+   "action": "sfx",
+   "sound": "rc_scrape",
+   "volume": 0.5
+  },
+  {
+   "at": 18.11,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "from": [
+    5.2,
+    0,
+    -0.6
+   ],
+   "position": [
+    1.2,
+    0,
+    -0.9
+   ],
+   "speed": 2.0
+  },
+  {
+   "at": 18.11,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "from": [
+    5.5,
+    0,
+    -0.4
+   ],
+   "position": [
+    1.5,
+    0,
+    -0.7
+   ],
+   "speed": 2.0
+  },
+  {
+   "at": 19.11,
+   "action": "fade",
+   "to": 1,
+   "duration": 0.5
+  },
+  {
+   "at": 20.07,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "from": [
+    0.6,
+    0,
+    -6.8
+   ],
+   "position": [
+    2.15,
+    0,
+    -7.0
+   ],
+   "speed": 1.2,
+   "expression": "shock"
+  },
+  {
+   "at": 20.07,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit",
+   "expression": "dread"
+  },
+  {
+   "at": 20.07,
+   "action": "entity",
+   "target": "ep_chalk2",
+   "visible": false
+  },
+  {
+   "at": 20.07,
+   "action": "entity",
+   "target": "ep_chalk23",
+   "visible": true
+  },
+  {
+   "at": 20.07,
+   "action": "entity",
+   "target": "ep_wipe",
+   "visible": false
+  },
+  {
+   "at": 20.07,
+   "action": "entity",
+   "target": "ep_circle41",
+   "visible": false
+  },
+  {
+   "at": 20.11,
+   "action": "fade",
+   "to": 0,
+   "duration": 0.4
+  },
+  {
+   "at": 25.71,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    2.15,
+    0,
+    -7.0
+   ],
+   "rotationY": 1.5708,
+   "anim": "idle"
+  },
+  {
+   "at": 27.91,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit_mouth",
+   "headYaw": 0.5,
+   "evil": {
+    "face": "hollow"
+   }
+  },
+  {
+   "at": 28.81,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit",
+   "headYaw": 0.5,
+   "evil": {
+    "face": "hollow"
+   }
+  },
+  {
+   "at": 29.51,
+   "action": "fade",
+   "to": 1,
+   "duration": 0.3
+  },
+  {
+   "at": 29.61,
+   "action": "sfx",
+   "sound": "capture_hit",
+   "volume": 0.35
+  },
+  {
+   "at": 30.41,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit",
+   "expression": "fear",
+   "evil": false
+  },
+  {
+   "at": 30.41,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    2.15,
+    0,
+    -7.0
+   ],
+   "rotationY": 1.5708,
+   "anim": "idle",
+   "expression": "determined"
+  },
+  {
+   "at": 30.41,
+   "action": "entity",
+   "target": "ep_chalk2",
+   "visible": true
+  },
+  {
+   "at": 30.41,
+   "action": "entity",
+   "target": "ep_chalk23",
+   "visible": false
+  },
+  {
+   "at": 30.41,
+   "action": "entity",
+   "target": "ep_wipe",
+   "visible": false
+  },
+  {
+   "at": 30.41,
+   "action": "entity",
+   "target": "ep_circle41",
+   "visible": false
+  },
+  {
+   "at": 30.46,
+   "action": "sfx",
+   "sound": "cassette_click",
+   "volume": 0.6
+  },
+  {
+   "at": 30.46,
+   "action": "fade",
+   "to": 0,
+   "duration": 0.15
+  },
+  {
+   "at": 30.61,
+   "action": "sfx",
+   "sound": "cassette_hiss",
+   "volume": 0.4,
+   "duration": 1.6
+  },
+  {
+   "at": 33.51,
+   "action": "entity",
+   "target": "ep_duster",
+   "visible": false
+  },
+  {
+   "at": 33.51,
+   "action": "entity",
+   "target": "ep_duster_hand",
+   "visible": true,
+   "hold": "ep_you"
+  },
+  {
+   "at": 34.61,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "from": [
+    2.15,
+    0,
+    -7.0
+   ],
+   "position": [
+    2.45,
+    0,
+    -7.42
+   ],
+   "speed": 1.6
+  },
+  {
+   "at": 34.91,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "from": [
+    2.45,
+    0,
+    -7.42
+   ],
+   "position": [
+    6.5,
+    0,
+    -7.4
+   ],
+   "speed": 1.6
+  },
+  {
+   "at": 37.51,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    6.5,
+    0,
+    -7.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "wipe",
+   "expression": "determined"
+  },
+  {
+   "at": 40.01,
+   "action": "sfx",
+   "sound": "rc_scrape",
+   "volume": 0.55
+  },
+  {
+   "at": 40.21,
+   "action": "entity",
+   "target": "ep_chalk2",
+   "visible": false
+  },
+  {
+   "at": 40.21,
+   "action": "entity",
+   "target": "ep_wipe",
+   "visible": true
+  },
+  {
+   "at": 42.31,
+   "action": "entity",
+   "target": "ep_teacher",
+   "visible": true,
+   "keep": true,
+   "anim": "write"
+  },
+  {
+   "at": 42.31,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "keep": true,
+   "anim": "idle"
+  },
+  {
+   "at": 44.81,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "sit_mouth",
+   "expression": "shock"
+  },
+  {
+   "at": 44.81,
+   "action": "sfx",
+   "sound": "breath_tense",
+   "volume": 0.7
+  },
+  {
+   "at": 46.91,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "from": [
+    9.1,
+    0,
+    -4.2
+   ],
+   "position": [
+    9.25,
+    0,
+    -7.45
+   ],
+   "speed": 3.0,
+   "anim": "idle",
+   "expression": "fear"
+  },
+  {
+   "at": 47.01,
+   "action": "sfx",
+   "sound": "rc_scrape",
+   "volume": 0.5
+  },
+  {
+   "at": 48.11,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "from": [
+    9.25,
+    0,
+    -7.45
+   ],
+   "position": [
+    7.15,
+    0,
+    -7.45
+   ],
+   "speed": 2.6
+  },
+  {
+   "at": 49.11,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    7.15,
+    0,
+    -7.45
+   ],
+   "rotationY": -1.5708,
+   "anim": "hold",
+   "expression": "fear"
+  },
+  {
+   "at": 50.21,
+   "action": "entity",
+   "target": "ep_teacher",
+   "visible": true,
+   "position": [
+    5.6,
+    0,
+    -7.95
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 50.21,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    5.2,
+    0,
+    -7.35
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle",
+   "expression": "shock"
+  },
+  {
+   "at": 50.21,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    4.85,
+    0,
+    -7.4
+   ],
+   "rotationY": -1.5708,
+   "anim": "hold",
+   "expression": "fear"
+  },
+  {
+   "at": 50.21,
+   "action": "entity",
+   "target": "ep_duster_hand",
+   "visible": false
+  },
+  {
+   "at": 57.51,
+   "action": "entity",
+   "target": "ep_teacher",
+   "visible": true,
+   "position": [
+    6.75,
+    0,
+    -7.95
+   ],
+   "rotationY": 3.14159,
+   "anim": "write"
+  },
+  {
+   "at": 57.51,
+   "action": "entity",
+   "target": "ep_chalk_hand",
+   "visible": true,
+   "hold": "ep_teacher"
+  },
+  {
+   "at": 57.51,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    6.5,
+    0,
+    -7.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle",
+   "expression": "shock"
+  },
+  {
+   "at": 57.51,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    7.15,
+    0,
+    -7.45
+   ],
+   "rotationY": -1.5708,
+   "anim": "hold",
+   "expression": "fear"
+  },
+  {
+   "at": 57.51,
+   "action": "entity",
+   "target": "ep_duster_hand",
+   "visible": true,
+   "hold": "ep_you"
+  },
+  {
+   "at": 57.51,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "keep": true,
+   "anim": "carry"
+  },
+  {
+   "at": 62.71,
+   "action": "entity",
+   "target": "ep_teacher",
+   "visible": true,
+   "position": [
+    6.75,
+    0,
+    -7.95
+   ],
+   "rotationY": 0,
+   "anim": "idle",
+   "evil": {
+    "face": "smudged",
+    "glow": 0
+   }
+  },
+  {
+   "at": 62.71,
+   "action": "sfx",
+   "sound": "house_cloth",
+   "volume": 0.5
+  },
+  {
+   "at": 65.01,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    6.45,
+    0,
+    -7.25
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle",
+   "expression": "shock"
+  },
+  {
+   "at": 65.01,
+   "action": "entity",
+   "target": "ep_duster_hand",
+   "visible": true,
+   "hold": "ep_you"
+  },
+  {
+   "at": 65.01,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "keep": true,
+   "anim": "carry"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s1",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s4",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s7",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s10",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s13",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s16",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s19",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s22",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s25",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -6.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "entity",
+   "target": "ep_s28",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.01,
+   "action": "sfx",
+   "sound": "rc_scrape",
+   "volume": 0.45
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s2",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s5",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s8",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s11",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s14",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s17",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s20",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s23",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -2.0
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s26",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -5.3
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.03,
+   "action": "entity",
+   "target": "ep_s29",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s3",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s6",
+   "visible": true,
+   "position": [
+    3.3,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s9",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s12",
+   "visible": true,
+   "position": [
+    4.6,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s15",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s18",
+   "visible": true,
+   "position": [
+    5.9,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s21",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -4.2
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s24",
+   "visible": true,
+   "position": [
+    7.2,
+    0,
+    -0.9
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.05,
+   "action": "entity",
+   "target": "ep_s27",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -3.1
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle"
+  },
+  {
+   "at": 74.13,
+   "action": "sfx",
+   "sound": "rc_scrape",
+   "volume": 0.45
+  },
+  {
+   "at": 74.25,
+   "action": "sfx",
+   "sound": "rc_scrape",
+   "volume": 0.45
+  },
+  {
+   "at": 77.71,
+   "action": "entity",
+   "target": "ep_teacher",
+   "visible": true,
+   "position": [
+    6.75,
+    0,
+    -7.95
+   ],
+   "rotationY": 3.14159,
+   "anim": "write"
+  },
+  {
+   "at": 77.71,
+   "action": "entity",
+   "target": "ep_chalk_hand",
+   "visible": true,
+   "hold": "ep_teacher"
+  },
+  {
+   "at": 79.46,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    5.4,
+    0,
+    -7.25
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle",
+   "expression": "shock"
+  },
+  {
+   "at": 79.46,
+   "action": "entity",
+   "target": "ep_duster_hand",
+   "visible": false
+  },
+  {
+   "at": 79.81,
+   "action": "entity",
+   "target": "ep_circle41",
+   "visible": true
+  },
+  {
+   "at": 79.81,
+   "action": "sfx",
+   "sound": "rc_squeak",
+   "volume": 0.5
+  },
+  {
+   "at": 81.51,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    6.45,
+    0,
+    -7.25
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle",
+   "expression": "shock"
+  },
+  {
+   "at": 81.51,
+   "action": "entity",
+   "target": "ep_id41",
+   "visible": true,
+   "position": [
+    6.45,
+    1.08,
+    -7.39
+   ],
+   "rotationY": 3.14159
+  },
+  {
+   "at": 83.51,
+   "action": "entity",
+   "target": "ep_id41",
+   "visible": false
+  },
+  {
+   "at": 83.71,
+   "action": "entity",
+   "target": "ep_teacher",
+   "visible": true,
+   "from": [
+    6.75,
+    0,
+    -7.95
+   ],
+   "position": [
+    4.3,
+    0,
+    -7.55
+   ],
+   "speed": 1.3,
+   "anim": "idle"
+  },
+  {
+   "at": 85.51,
+   "action": "entity",
+   "target": "ep_teacher",
+   "visible": true,
+   "position": [
+    4.3,
+    0,
+    -7.55
+   ],
+   "rotationY": 1.5708,
+   "anim": "idle"
+  },
+  {
+   "at": 85.51,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    7.15,
+    0,
+    -7.45
+   ],
+   "rotationY": -1.5708,
+   "anim": "mouth",
+   "expression": "fear"
+  },
+  {
+   "at": 87.01,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "position": [
+    7.15,
+    0,
+    -7.45
+   ],
+   "rotationY": -1.5708,
+   "anim": "hold",
+   "expression": "fear"
+  },
+  {
+   "at": 89.91,
+   "action": "entity",
+   "target": "ep_crush",
+   "visible": true,
+   "from": [
+    7.15,
+    0,
+    -7.45
+   ],
+   "position": [
+    8.95,
+    0,
+    -7.35
+   ],
+   "speed": 1.4
+  },
+  {
+   "at": 90.01,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "from": [
+    6.45,
+    0,
+    -7.25
+   ],
+   "position": [
+    8.5,
+    0,
+    -7.4
+   ],
+   "speed": 1.3,
+   "anim": "walk"
+  },
+  {
+   "at": 91.51,
+   "action": "entity",
+   "target": "ep_duster_hand",
+   "visible": false
+  },
+  {
+   "at": 94.11,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -7.4
+   ],
+   "rotationY": -0.6,
+   "anim": "idle",
+   "expression": "worried"
+  },
+  {
+   "at": 100.36,
+   "action": "entity",
+   "target": "ep_you",
+   "visible": true,
+   "position": [
+    8.5,
+    0,
+    -7.4
+   ],
+   "rotationY": 3.14159,
+   "anim": "idle",
+   "expression": "shock"
+  }
+ ],
+ "props": {
+  "reel": {
+   "pills": [
+    {
+     "from": 10.81,
+     "to": 29.91,
+     "text": "DRAG HER OUT",
+     "badge": "2",
+     "color": "#e0453a"
+    },
+    {
+     "from": 32.51,
+     "to": 95.71,
+     "text": "ERASE THE BOARD",
+     "badge": "1",
+     "color": "#3d8bff"
+    }
+   ],
+   "rewinds": [
+    {
+     "at": 30.41,
+     "duration": 2.0
+    }
+   ],
+   "tags": [
+    {
+     "from": 6.81,
+     "label": "ERASE THE BOARD",
+     "badge": "1",
+     "color": "#3d8bff",
+     "anchor": [
+      6.9,
+      1.72,
+      -8.32
+     ],
+     "x": 0.32,
+     "y": 0.52,
+     "dock": 9.81
+    },
+    {
+     "from": 8.11,
+     "label": "DRAG HER OUT",
+     "badge": "2",
+     "color": "#e0453a",
+     "anchor": [
+      8.5,
+      1.08,
+      -4.28
+     ],
+     "x": 0.68,
+     "y": 0.44,
+     "dock": 9.81
+    },
+    {
+     "from": 96.81,
+     "label": "CLOSE THE REGISTER",
+     "badge": "1",
+     "color": "#3d8bff",
+     "anchor": [
+      7.02,
+      0.752,
+      -7.1
+     ],
+     "x": 0.3,
+     "y": 0.55,
+     "dock": 99.81
+    },
+    {
+     "from": 98.41,
+     "label": "RUN TOGETHER",
+     "badge": "2",
+     "color": "#e0453a",
+     "anchor": [
+      1.92,
+      1.1,
+      -1.0
+     ],
+     "x": 0.68,
+     "y": 0.4,
+     "dock": 99.81
+    }
+   ],
+   "notes": [
+    {
+     "from": 28.76,
+     "to": 30.36,
+     "text": "You went in a circle. She never left."
+    }
+   ]
+  }
+ }
+}

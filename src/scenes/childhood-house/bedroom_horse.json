@@ -122,7 +122,7 @@
         "volume": 0.2
       }
     ],
-    "music": null
+    "music": "room_score"
   },
   "cues": [
     {
@@ -216,9 +216,58 @@
       "action": "entity",
       "target": "horse",
       "visible": false
+    },
+    {
+      "at": 2.6,
+      "action": "sfx",
+      "sound": "wood_creak",
+      "volume": 0.9,
+      "position": [
+        -1.5,
+        0.2,
+        -3.6
+      ]
+    },
+    {
+      "at": 13.8,
+      "action": "sfx",
+      "sound": "breath_tense",
+      "volume": 0.55
     }
   ],
   "props": {
     "horse": "room"
+  },
+  "rendering": {
+    "profile": "high",
+    "renderScale": 1.5,
+    "antialias": "smaa",
+    "shadowType": "pcf-soft",
+    "shadowMapSize": 1024,
+    "textureAnisotropy": 4,
+    "ao": {
+      "enabled": true,
+      "radius": 1.1,
+      "intensity": 2.2,
+      "quality": "medium",
+      "halfRes": true
+    },
+    "bloom": {
+      "enabled": true,
+      "intensity": 0.34,
+      "threshold": 0.97
+    },
+    "vignette": {
+      "enabled": true,
+      "darkness": 0.78
+    },
+    "grain": {
+      "enabled": true,
+      "opacity": 0.17
+    },
+    "grade": {
+      "saturation": -0.22,
+      "contrast": 0.08
+    }
   }
 }

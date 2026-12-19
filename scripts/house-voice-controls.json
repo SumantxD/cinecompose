@@ -1,0 +1,37 @@
+{
+  "NARRATOR": {
+    "speaker": "ryan",
+    "control": "Speak English as a restrained, intimate horror-film narrator. Use a natural conversational pace of roughly three and a half words per second, quiet authority and clear consonants. Address the listener as you. Do not rush into a trailer voice, or add, repeat or translate words."
+  },
+  "MOTHER": {
+    "speaker": "vivian",
+    "control": "Speak English as an adult woman with calm, courteous restraint and a little too much familiarity. Do not use a villain voice or monster effects. Keep all words exactly as written. Vary only the performance indicated for this specific line."
+  },
+  "GIRL": {
+    "speaker": "serena",
+    "control": "Speak clear English as a very frightened young girl, with a natural high, breathy delivery appropriate to the child role rather than a cartoon. She is urgently trying to save someone. Do not over-sob the words, do not whisper into unintelligibility, and do not add or repeat any words."
+  },
+  "BOY": {
+    "speaker": "aiden",
+    "control": "Speak clear English with a quiet, unsettlingly calm young-boy delivery appropriate to this role, not an adult baritone or villain voice. Keep the diction natural and controlled. Do not add or repeat words."
+  },
+  "perLine": {
+    "house_017": {
+      "control": "An English adult woman whispers this with cold, intimate certainty directly behind the listener. Not a threat performance, growl, monster effect or shout. Preserve every word."
+    },
+    "house_020": {
+      "control": "An English adult woman lets her courteous mask drop and shouts the two short commands in immediate rage. Keep it intelligible and avoid monster effects or an echo. Preserve every word and its command rhythm."
+    },
+    "house_024": {
+      "control": "An English young boy calls after someone from a porch, polite and quiet but insistent enough to stop them. He knows something they do not. No monster effects, no adult baritone, no added words."
+    },
+    "house_029": {
+      "control": "An English young boy says this with an unnervingly calm, almost welcoming recognition, as though he has known the stranded visitor forever. Quiet and controlled; no emphasis on back and no villain effects."
+    },
+    "house_032": {
+      "text": "Hee hee. Hee hee hee.",
+      "speaker": "aiden",
+      "control": "Produce a restrained, soft childish chuckle using these written syllables only, as an unseen young boy after the lights fail. Faintly amused rather than a giant laugh, monster growl, clown laugh or violent shout. Keep it brief and dry."
+    }
+  }
+}

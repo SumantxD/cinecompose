@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "language": "en-gb",
+  "model": {
+    "name": "Kokoro-82M",
+    "upstream": "hexgrad/Kokoro-82M",
+    "sourceLicense": "apache-2.0",
+    "modelRevision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "modelUrl": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx",
+    "modelSha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "modelBytes": 325505369,
+    "voicesUrl": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin",
+    "voicesSha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "voicesBytes": 28214398,
+    "voiceId": "bm_george",
+    "licenseFile": "../vo/KOKORO-APACHE-2.0.txt"
+  },
+  "clipCount": 155,
+  "script": "docs/roll-call.md",
+  "generation": "Local Kokoro ONNX inference at speed 1.05, timed per line and mastered to mono 24 kHz MP3. The school knocks, ball, ringtone, key, wheel, scrape, whistle and bells are original synthesized Foley.",
+  "durations": "src/audio/roll-call-durations.json"
+}

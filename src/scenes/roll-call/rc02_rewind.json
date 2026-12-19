@@ -1,0 +1,222 @@
+{
+  "sceneId": "rc02_rewind",
+  "environment": "roll-call",
+  "duration": 2.0,
+  "shots": [
+    {
+      "type": "slow_push",
+      "from": [
+        -0.1488,
+        1.673,
+        0.744
+      ],
+      "to": [
+        -0.16,
+        1.6800000000000002,
+        0.8
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rewind_0",
+      "duration": 0.4
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_1",
+      "duration": 0.4
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.1488,
+        1.673,
+        0.744
+      ],
+      "to": [
+        -0.16,
+        1.6800000000000002,
+        0.8
+      ],
+      "lookAt": [
+        0,
+        1.58,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rewind_2",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        0.2718,
+        1.4651,
+        0.1965
+      ],
+      "to": [
+        0.29000000000000004,
+        1.47,
+        0.27
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_3",
+      "duration": 0.4
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_4",
+      "duration": 0.4
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 0,
+      "action": "sfx",
+      "sound": "house_light_cut",
+      "volume": 0.22
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 2,
+      "branch": "rewind",
+      "cuts": [
+        {
+          "room": "hall",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "insert",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.7489177489177489
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "wide",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.7489177489177489,
+            0.5021645021645021
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "insert",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.5021645021645021,
+            0.24675324675324675
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "approach",
+          "lens": "face",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            0.24675324675324675,
+            0.0
+          ]
+        },
+        {
+          "room": "hall",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "recoil",
+          "lens": "wide",
+          "prop": "hallbell",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.6808510638297872
+          ]
+        }
+      ]
+    }
+  }
+}

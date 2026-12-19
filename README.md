@@ -23,8 +23,18 @@ Then open one of these:
 |---|---|
 | `http://localhost:5173/?start=part1` | The finished episode, played back |
 | `http://localhost:5173/?studio` | **Director Studio** — the film editor |
+| `http://localhost:5173/?episode=roll-call` | **Roll Call**, ten interactive school horror reels with nine decisions and two endings |
+| `http://localhost:5173/?episode=roll-call&studio` | Edit the Roll Call scenes in Director Studio |
+| `http://localhost:5173/?episode=extra-period` | **Extra Period**, the 12-part school horror series (scripts and scene builders in `stories/extra-period/`) |
+| `http://localhost:5173/?episode=extra-period&studio` | Edit the Extra Period scenes in Director Studio |
 | `http://localhost:5173/?characters` | **Character Lab** — the rig & motion editor |
 | `http://localhost:5173/?start=prototype` | A 27-second cut, for a fast look at the look-dev |
+| `http://localhost:5173/?episode=house-in-rain` | Separate English episode: **THE HOUSE THAT CHOOSES — Episode 1**, with death/retry and two saved Episode 2 hooks |
+| `http://localhost:5173/?voice-director` | Development-only, whole-story **House Voice Director**: emotional beats, fixed speakers, editable multi-take audition and A/B; no automatic film assignment |
+
+**Working on it with others:** everything needed to play and edit every episode is in this repo: scripts (`src/story/*.ink`), scenes (`src/scenes/`), models, textures and the recorded voice clips (`public/`). Rendered videos are intentionally not in git. Regenerating *new* voice lines needs the local TTS model (Aviary · Qwen3-TTS, MLX, Apple Silicon). Without it, the existing clips play fine; only new or changed lines can't be voiced.
+
+**Extra Period sources:** `stories/extra-period/` contains the series plan, all 12 scripts, authored scene builders/JSON, mastered and alternate voice tracks, and timing files. The reusable production tools are in `.claude/skills/horror-reel-script/` and `.claude/skills/reel-voiceover/`. Run a scene builder from `stories/extra-period/scenes/` (for example, `python3 build_ep02.py`), then use `python3 .claude/skills/horror-reel-script/scripts/to_cinecompose.py --help` from the repo root to update the playable part. Final MP4 renders are excluded; the app, school models, textures and source audio needed to render them again are included.
 
 ```bash
 npm run check      # walk every branch + validate scenes/sounds/timings — run before every commit
@@ -32,12 +42,16 @@ npm run typecheck
 npm run build      # static dist/, deployable anywhere
 ```
 
+[Read the complete Roll Call story](docs/roll-call-story.md) or [open the timed shooting script](docs/roll-call.md). The ten vertical MP4s and the continuous cut are in `exports/roll-call/`. To render them again, start the dev server and run `node scripts/render-roll-call.mjs http://localhost:5173/` with FFmpeg and agent-browser installed.
+
 ---
 
 ## Authoring tools
 
 ### 1. Director Studio (`/?studio`)
 Dual-view film editor: a free director camera on the left, the live film camera on the right. Everything you touch writes straight into the scene's JSON — no separate project file, no export step.
+
+**Facial acting:** open **Face**, select a film actor and use the same facial library, expression presets and fine controls as Character Lab. Profiles save in `scene.props.acting`. Bound Ink dialogue can use visemes analysed from the actual local WAVs, with deterministic blinking and gaze. No inference runs in film playback. Actors without profiles keep their existing presentation.
 
 ![Studio camera tools](docs/screenshots/studio-camera-tools.png)
 
@@ -47,6 +61,8 @@ A specialized rig and motion editor for procedural character performance.
 
 ### 3. Story pipeline (`src/story/episode-001.ink`)
 Branching narrative authored in **Ink**. The story decides *what happens*; the scene JSON decides *how you experience it*. Never mix the two.
+
+**House sound and decision Reels:** 33 spatial micro-sound cues use 19 local MCP-generated assets. The girl’s “Don’t enter” remains subtitled/mimed rather than spoken. Studio’s decision-rewind exporter captures the real bad and correct choices with an editorial reverse of the early consequence. Review candidate audio before approval. See `docs/pipeline.md` and `docs/house/story.md`.
 
 ### 4. World Builder (Studio workspace)
 
@@ -279,6 +295,8 @@ Everything is local, with provenance. See [`public/CREDITS.md`](public/CREDITS.m
 
 Characters are **procedural stylized rigs** — no scanned human heads are integrated. Historical 3DAssets.dev content is not automatically CC0; NC/ND/paid/unclear-license content is excluded.
 
+For local development, **Sound & BGM** also opens the complete Audio Studio and **Voice Acting Studio** workspaces. Voice acting uses Aviary with acting-direction presets and the verified Qwen3-TTS CustomVoice BF16/MLX study; the local hub must be running. The House has separately generated outdoor and indoor rain loops in local 48kHz/24-bit PCM; KAALI RAAT's existing rain remains unchanged. The House audio is still provisional pending listening review. Neither editor nor any model is a production/film dependency. Setup and listening-approval boundaries: [`docs/pipeline.md`](docs/pipeline.md).
+
 ---
 
 ## Contributing
@@ -313,6 +331,6 @@ The full decision log is in [`docs/decisions.md`](docs/decisions.md). Production
 - **Branch-video export and player** — the Studio currently captures the live film view with MediaRecorder. A complete offline branch-video library and player have not been built.
 - **Full Hindi voiceover** — 149 clips are generated and the opening is wired; the rest of the episode is captioned. Timing collisions across conditional branches are being resolved before the full dub ships.
 
-**Known gaps:** episode characters are procedural mannequins in close-up (licensed human/hair assets not yet integrated); no public hosting provider is configured yet.
+**Known gaps:** episode characters remain procedural mannequins. The separate House cast has lightweight licensed hair proxies and matte skin, not photorealistic faces or strand simulation; no public hosting provider is configured yet.
 
 No future seasons or episodes are planned in this repo.

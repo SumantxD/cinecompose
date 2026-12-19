@@ -1,0 +1,560 @@
+{
+  "sceneId": "house_refuse",
+  "environment": "house-rain",
+  "duration": 25,
+  "shots": [
+    {
+      "id": "step_back",
+      "type": "pull_back",
+      "duration": 4.2,
+      "from": [
+        -1.3,
+        1.6,
+        1
+      ],
+      "lookAt": [
+        0,
+        1.25,
+        -4.9
+      ],
+      "fov": 36,
+      "fovPortrait": 52,
+      "to": [
+        -1.6,
+        1.65,
+        2
+      ],
+      "eyeLight": 0.45
+    },
+    {
+      "id": "get_inside",
+      "type": "slow_push",
+      "duration": 4.3,
+      "from": [
+        1.28,
+        1.6,
+        -1.7
+      ],
+      "lookAt": [
+        0,
+        1.45,
+        -5.08
+      ],
+      "fov": 30,
+      "fovPortrait": 44,
+      "to": [
+        1.17,
+        1.53,
+        -2.05
+      ],
+      "eyeLight": 0.6
+    },
+    {
+      "id": "the_note",
+      "type": "track_lateral",
+      "duration": 5.6,
+      "from": [
+        -1.9,
+        1.25,
+        2.2
+      ],
+      "lookAt": [
+        -0.3,
+        0.86,
+        -1.6
+      ],
+      "fov": 40,
+      "fovPortrait": 58,
+      "to": [
+        -1.25,
+        1.18,
+        2.1
+      ],
+      "eyeLight": 0.45
+    },
+    {
+      "id": "run",
+      "type": "pull_back",
+      "duration": 4.9,
+      "from": [
+        1.8,
+        1.52,
+        -0.1
+      ],
+      "lookAt": [
+        0,
+        0.9,
+        6.6
+      ],
+      "fov": 42,
+      "fovPortrait": 60,
+      "to": [
+        1.4,
+        1.45,
+        3.3
+      ],
+      "eyeLight": 0.4
+    },
+    {
+      "id": "the_boys_call",
+      "type": "slow_push",
+      "duration": 6,
+      "from": [
+        2,
+        1.6,
+        0.2
+      ],
+      "lookAt": [
+        0.8,
+        1.13,
+        -5
+      ],
+      "fov": 35,
+      "fovPortrait": 50,
+      "to": [
+        1.55,
+        1.46,
+        -0.45
+      ],
+      "eyeLight": 0.6
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.47,
+    "fogDensity": 0.03,
+    "exposure": 1.04,
+    "moon": 0.35,
+    "gi": 0.38
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "house_rain",
+        "volume": 0.5
+      },
+      {
+        "sound": "night_drone",
+        "volume": 0.12
+      }
+    ],
+    "music": "house_score",
+    "backgroundVolume": 0.65,
+    "ducking": 0.28
+  },
+  "cues": [
+    {
+      "at": 0,
+      "action": "light",
+      "target": "porch_lamp",
+      "mode": "on"
+    },
+    {
+      "at": 0,
+      "action": "entity",
+      "target": "house_player",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        -2.6
+      ],
+      "rotationY": 3.141592653589793
+    },
+    {
+      "at": 0,
+      "action": "entity",
+      "target": "house_mother",
+      "visible": true,
+      "position": [
+        -0.06,
+        0.18,
+        -5.1
+      ],
+      "rotationY": 0,
+      "anim": "idle",
+      "smile": false
+    },
+    {
+      "at": 0,
+      "action": "entity",
+      "target": "house_girl",
+      "visible": true,
+      "position": [
+        -0.91,
+        0.18,
+        -4.92
+      ],
+      "rotationY": 0,
+      "anim": "idle"
+    },
+    {
+      "at": 0,
+      "action": "entity",
+      "target": "house_boy",
+      "visible": false
+    },
+    {
+      "at": 0,
+      "action": "entity",
+      "target": "house_car",
+      "visible": true,
+      "position": [
+        1.6,
+        0,
+        9.5
+      ],
+      "rotationY": 3.141592653589793
+    },
+    {
+      "at": 0,
+      "action": "entity",
+      "target": "house_note",
+      "visible": false,
+      "position": [
+        -0.91,
+        0.9,
+        -4.92
+      ]
+    },
+    {
+      "at": 0,
+      "action": "entity",
+      "target": "house_phone",
+      "visible": false
+    },
+    {
+      "at": 0.5,
+      "action": "entity",
+      "target": "house_player",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        -1.5
+      ],
+      "from": [
+        0,
+        0,
+        -2.6
+      ],
+      "speed": 0.65,
+      "rotationY": 3.141592653589793
+    },
+    {
+      "at": 0.62,
+      "sound": "house_cloth",
+      "volume": 0.45,
+      "position": [
+        -0.1,
+        1.4,
+        -2
+      ],
+      "action": "sfx",
+      "detail": true
+    },
+    {
+      "at": 0.78,
+      "sound": "house_breath",
+      "volume": 0.3,
+      "position": [
+        -0.1,
+        1.5,
+        -2
+      ],
+      "action": "sfx",
+      "detail": true
+    },
+    {
+      "at": 6.8,
+      "action": "entity",
+      "target": "house_girl",
+      "visible": true,
+      "position": [
+        -0.62,
+        0,
+        -0.95
+      ],
+      "from": [
+        -0.91,
+        0.18,
+        -4.92
+      ],
+      "speed": 1.25,
+      "anim": "walk"
+    },
+    {
+      "at": 7.68,
+      "sound": "house_cloth",
+      "volume": 0.48,
+      "position": [
+        -0.91,
+        1,
+        -4.92
+      ],
+      "action": "sfx",
+      "detail": true
+    },
+    {
+      "at": 7.8,
+      "action": "entity",
+      "target": "house_note",
+      "visible": true,
+      "position": [
+        -0.14,
+        1.02,
+        0.8
+      ],
+      "from": [
+        -0.7,
+        0.9,
+        -1.35
+      ],
+      "speed": 2.35
+    },
+    {
+      "at": 8.05,
+      "sound": "house_paper",
+      "volume": 0.6,
+      "position": [
+        -0.8,
+        0.9,
+        -3.3
+      ],
+      "action": "sfx",
+      "detail": true
+    },
+    {
+      "at": 9.5,
+      "action": "entity",
+      "target": "house_note",
+      "visible": false
+    },
+    {
+      "at": 10.4,
+      "action": "entity",
+      "target": "house_player",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        7.3
+      ],
+      "from": [
+        0,
+        0,
+        -1.5
+      ],
+      "speed": 1.1,
+      "rotationY": 0
+    },
+    {
+      "at": 11.4,
+      "sound": "house_girl_cry",
+      "volume": 0.2,
+      "position": [
+        -0.5,
+        1.1,
+        -3.2
+      ],
+      "action": "sfx",
+      "detail": true
+    },
+    {
+      "at": 13.3,
+      "action": "entity",
+      "target": "house_player",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        9.1
+      ],
+      "from": [
+        0,
+        0,
+        7.3
+      ],
+      "speed": 3.1,
+      "rotationY": 0
+    },
+    {
+      "at": 15,
+      "action": "entity",
+      "target": "house_girl",
+      "visible": true,
+      "keep": true,
+      "anim": "idle"
+    },
+    {
+      "at": 15.35,
+      "sound": "house_breath",
+      "volume": 0.3,
+      "position": [
+        -0.3,
+        1.5,
+        0
+      ],
+      "action": "sfx",
+      "detail": true
+    },
+    {
+      "at": 15.8,
+      "action": "entity",
+      "target": "house_boy",
+      "visible": true,
+      "position": [
+        0.87,
+        0.18,
+        -5
+      ],
+      "rotationY": 0
+    },
+    {
+      "at": 18.9,
+      "action": "entity",
+      "target": "house_player",
+      "visible": true,
+      "position": [
+        0,
+        0,
+        3.2
+      ],
+      "from": [
+        0,
+        0,
+        9.1
+      ],
+      "speed": 2.9,
+      "rotationY": 3.141592653589793
+    },
+    {
+      "at": 22,
+      "action": "sfx",
+      "sound": "breath_tense",
+      "volume": 0.2
+    },
+    {
+      "at": 24.1,
+      "sound": "house_cloth",
+      "volume": 0.25,
+      "position": [
+        -0.3,
+        1.3,
+        0
+      ],
+      "action": "sfx",
+      "detail": true
+    }
+  ],
+  "props": {
+    "rain": {
+      "enabled": true,
+      "count": 3000,
+      "wind": [
+        0.7,
+        0.15
+      ]
+    },
+    "acting": {
+      "house_mother": {
+        "clip": {
+          "id": "face-angry",
+          "speed": 1,
+          "strength": 1,
+          "mirror": false
+        },
+        "speaker": "MOTHER",
+        "speech": {
+          "mode": "viseme",
+          "intensity": 0.9
+        },
+        "idle": true,
+        "eyeTracking": true,
+        "events": [
+          {
+            "start": 0,
+            "duration": 4,
+            "preset": "forced-smile",
+            "intensity": 0.55,
+            "transition": 0.4,
+            "exit": 0.4
+          },
+          {
+            "start": 4.2,
+            "duration": 3.4,
+            "preset": "suspicious",
+            "intensity": 1,
+            "transition": 0.4,
+            "exit": 0.4
+          }
+        ]
+      },
+      "house_girl": {
+        "clip": {
+          "id": "face-fear",
+          "speed": 1,
+          "strength": 1,
+          "mirror": false
+        },
+        "speaker": "GIRL",
+        "speech": {
+          "mode": "viseme",
+          "intensity": 0.9
+        },
+        "idle": true,
+        "eyeTracking": true,
+        "events": [
+          {
+            "start": 0,
+            "duration": 6.5,
+            "preset": "holding-tears",
+            "intensity": 0.85,
+            "transition": 0.4,
+            "exit": 0.4
+          },
+          {
+            "start": 6.6,
+            "duration": 8,
+            "preset": "panic",
+            "intensity": 0.75,
+            "transition": 0.4,
+            "exit": 0.4
+          }
+        ]
+      },
+      "house_boy": {
+        "clip": {
+          "id": "face-evil-smile",
+          "speed": 1,
+          "strength": 1,
+          "mirror": false
+        },
+        "speaker": "BOY",
+        "speech": {
+          "mode": "viseme",
+          "intensity": 0.9
+        },
+        "idle": true,
+        "eyeTracking": true,
+        "controls": {
+          "eyeOpen": 0.9,
+          "smile": 0.7
+        }
+      }
+    }
+  },
+  "rendering": {
+    "profile": "performance",
+    "renderScale": 1.25,
+    "antialias": "smaa",
+    "shadowMapSize": 512,
+    "bloom": {
+      "enabled": true,
+      "intensity": 0.23,
+      "threshold": 1
+    },
+    "grain": {
+      "opacity": 0.12
+    }
+  }
+}

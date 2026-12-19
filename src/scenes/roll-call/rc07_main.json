@@ -1,0 +1,1301 @@
+{
+  "sceneId": "rc07_main",
+  "environment": "roll-call",
+  "duration": 84.625,
+  "shots": [
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.23,
+        1.47
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        1.3671
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_06_1_window",
+      "duration": 2.1667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        -0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_06_2_window",
+      "duration": 1.9583
+    },
+    {
+      "type": "static",
+      "from": [
+        -0.18,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.1982,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_06_3_window",
+      "duration": 2.4167
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        -0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc07_06_4_window",
+      "duration": 2.1667
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        -0.5093,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc07_07_1_trolley",
+      "duration": 2.7917
+    },
+    {
+      "type": "static",
+      "from": [
+        0.86,
+        1.1800000000000002,
+        0.93
+      ],
+      "to": [
+        0.8418,
+        1.1751,
+        0.8565
+      ],
+      "lookAt": [
+        0.6,
+        1.11,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_07_2_trolley",
+      "duration": 2.9167
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        -0.5093,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc07_07_3_trolley",
+      "duration": 2.6667
+    },
+    {
+      "type": "static",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6231,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc07_08_1_seat",
+      "duration": 2.6667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.33999999999999997,
+        0.8700000000000001,
+        0.93
+      ],
+      "to": [
+        0.3582,
+        0.8651,
+        0.8565
+      ],
+      "lookAt": [
+        0.6,
+        0.8,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_08_2_seat",
+      "duration": 2.25
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc07_08_3_seat",
+      "duration": 3.0833
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.7,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.6818,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_09_1_window",
+      "duration": 2.25
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_09_2_window",
+      "duration": 1.875
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc07_09_3_window",
+      "duration": 2.625
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc07_09_4_window",
+      "duration": 2.2917
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.39,
+        1.2000000000000002,
+        1.47
+      ],
+      "to": [
+        0.3788,
+        1.193,
+        1.3671
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_10_1_handle",
+      "duration": 2.7917
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.07,
+        1.2000000000000002,
+        0.8
+      ],
+      "to": [
+        0.0812,
+        1.193,
+        0.744
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_10_2_handle",
+      "duration": 2.7917
+    },
+    {
+      "type": "static",
+      "from": [
+        -0.18,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.1982,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_10_3_handle",
+      "duration": 2.7917
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.4,
+        1.6900000000000002,
+        0.27
+      ],
+      "to": [
+        0.4182,
+        1.6851,
+        0.1965
+      ],
+      "lookAt": [
+        0.66,
+        1.62,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_11_1_window",
+      "duration": 2.6667
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_11_2_window",
+      "duration": 2.6667
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc07_11_3_window",
+      "duration": 2.3333
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_12_1_window",
+      "duration": 2.1667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.33999999999999997,
+        1.1800000000000002,
+        0.93
+      ],
+      "to": [
+        0.3582,
+        1.1751,
+        0.8565
+      ],
+      "lookAt": [
+        0.6,
+        1.11,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_12_2_window",
+      "duration": 2.1667
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc07_12_3_window",
+      "duration": 2.2083
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        -0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc07_12_4_window",
+      "duration": 2.1667
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.33999999999999997,
+        1.1800000000000002,
+        0.93
+      ],
+      "to": [
+        0.3582,
+        1.1751,
+        0.8565
+      ],
+      "lookAt": [
+        0.6,
+        1.11,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_13_1_shoes",
+      "duration": 2.5417
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        0.6,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        0.5783,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        0.29,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_13_2_shoes",
+      "duration": 2.5833
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc07_13_3_shoes",
+      "duration": 2.5417
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        0.5149,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc07_14_1_handle",
+      "duration": 2.7917
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.020000000000000018,
+        1.46,
+        0.98
+      ],
+      "to": [
+        0.0382,
+        1.4551,
+        0.9065
+      ],
+      "lookAt": [
+        0.28,
+        1.39,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_14_2_handle",
+      "duration": 2.5
+    },
+    {
+      "type": "static",
+      "from": [
+        0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        0.4399,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc07_14_3_handle",
+      "duration": 3.0833
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.33999999999999997,
+        1.1800000000000002,
+        0.93
+      ],
+      "to": [
+        0.3582,
+        1.1751,
+        0.8565
+      ],
+      "lookAt": [
+        0.6,
+        1.11,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc07_15_1_window",
+      "duration": 2.4167
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc07_15_2_window",
+      "duration": 2.7917
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc07_15_3_window",
+      "duration": 2.0833
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.23,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.223,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        1.13,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc07_15_4_window",
+      "duration": 2.4167
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 9.583,
+      "action": "sfx",
+      "sound": "rc_knock",
+      "volume": 0.31
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 7,
+      "branch": "main",
+      "cuts": [
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "tap",
+          "lens": "hand",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.24880382775119617
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "tap",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.24880382775119617,
+            0.47368421052631576
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "tap",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.47368421052631576,
+            0.7511961722488039
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "tap",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.7511961722488039,
+            1.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "kabir",
+          "people": [
+            "kabir",
+            "pupil"
+          ],
+          "action": "lift",
+          "lens": "pair",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "pupil",
+          "people": [
+            "kabir",
+            "pupil"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.681592039800995
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "kabir",
+          "people": [
+            "kabir",
+            "pupil"
+          ],
+          "action": "lift",
+          "lens": "pair",
+          "prop": "trolley",
+          "lettering": [],
+          "progress": [
+            0.681592039800995,
+            1.0
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "sit",
+          "lens": "wide",
+          "prop": "seat",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "sit",
+          "lens": "face",
+          "prop": "seat",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6145833333333334
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "sit",
+          "lens": "wide",
+          "prop": "seat",
+          "lettering": [],
+          "progress": [
+            0.6145833333333334,
+            1.0
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.2488479262672811
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.2488479262672811,
+            0.45622119815668205
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "wide",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.45622119815668205,
+            0.7465437788018433
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.7465437788018433,
+            1.0
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "pull",
+          "lens": "hand",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "pull",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "pull",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.6666666666666666,
+            1.0
+          ]
+        },
+        {
+          "room": "gate",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.34782608695652173
+          ]
+        },
+        {
+          "room": "gate",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.34782608695652173,
+            0.6956521739130435
+          ]
+        },
+        {
+          "room": "gate",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "watch",
+          "lens": "wide",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.6956521739130435,
+            1.0
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "reach",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.24880382775119617
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "reach",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.24880382775119617,
+            0.49760765550239233
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "reach",
+          "lens": "wide",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.49760765550239233,
+            0.7511961722488039
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "reach",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.7511961722488039,
+            1.0
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "shoes",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.33152173913043476
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "shoes",
+          "lettering": [],
+          "progress": [
+            0.33152173913043476,
+            0.6684782608695652
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "watch",
+          "lens": "wide",
+          "prop": "shoes",
+          "lettering": [],
+          "progress": [
+            0.6684782608695652,
+            1.0
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "pull",
+          "lens": "pair",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6318407960199005
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "pull",
+          "lens": "pair",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.6318407960199005,
+            1.0
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "listen",
+          "lens": "face",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.24892703862660945
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "listen",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.24892703862660945,
+            0.5364806866952789
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "listen",
+          "lens": "wide",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.5364806866952789,
+            0.7510729613733905
+          ]
+        },
+        {
+          "room": "coach",
+          "role": "pupil",
+          "people": [
+            "pupil"
+          ],
+          "action": "listen",
+          "lens": "insert",
+          "prop": "window",
+          "lettering": [],
+          "progress": [
+            0.7510729613733905,
+            1.0
+          ]
+        }
+      ]
+    }
+  }
+}

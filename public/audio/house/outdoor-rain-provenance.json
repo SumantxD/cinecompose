@@ -1,0 +1,140 @@
+{
+  "status": "generated-awaiting-listening-review",
+  "approved": false,
+  "application": "Audio Studio MCP 1.2.0",
+  "applicationRevision": "9ee4eca519fa93a93f7e9f60cee18c64aa095fe0",
+  "model": "sm-sfx + same-s",
+  "modelSourceRevision": "77e0398c26f7d22d801ec1bb036307e8b231f741",
+  "weightRevision": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+  "license": "Stability AI Community License",
+  "source": {
+    "source": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_natural_outdoor_rain.wav",
+    "args": {
+      "audio_type": "sfx",
+      "duration_seconds": 24,
+      "title": "House in the Rain - natural outdoor rain",
+      "prompt": "A rich, natural field recording of steady rain at night beside an isolated forest house. Layered fine droplets, gentle runoff and organic changes in density. Continuous ambience, not a shower turning on or off.",
+      "sound_source": "Natural rain falling across broad wet leaves, rough wet asphalt, damp ground, shallow puddles and distant wooden eaves.",
+      "sound_action": "Sustained irregular rainfall, with close detail and a softer distant layer, slowly varying leaf patter and restrained roof runoff. No rhythmic pulse, no loud isolated impacts, no artificial fade-in or fade-out.",
+      "sound_material": "Wet leaves, rainwater, roadside grit, damp earth and timber. Fine tactile droplets and a soft full-bodied rain bed, not synthetic hiss or static.",
+      "sound_space": "Wide, believable stereo outdoors beside a quiet forest house at night. The microphone stays still. No music, people, animals, traffic or thunder.",
+      "negative_prompt": "speech, voices, children, laughter, music, thunder, wind gusts dominating, rhythmic repetition, white noise, synthetic static, hiss, buzzing, electrical hum, metallic impacts, jump scare, cinematic sub-bass",
+      "seed": 197
+    },
+    "jobId": "ec6f1d2c6af5",
+    "sha256": "03039d5c97260db1b189858f046f5253f683f338383e45f73af87ddf3709afd1",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s24le",
+          "sample_rate": "44100",
+          "channels": 2,
+          "duration": "24.000000"
+        }
+      ]
+    },
+    "approval": false
+  },
+  "sourcePlayback": {
+    "time": 0.943998,
+    "paused": false,
+    "muted": false,
+    "volume": 1,
+    "file": "House_in_the_Rain_-_natural_outdoor_rain.wav"
+  },
+  "settings": {
+    "preset": "custom",
+    "normalize": "loudness",
+    "targetLUFS": "-18",
+    "loop": true,
+    "crossfade": "1200",
+    "sampleRate": "48000",
+    "format": "wav",
+    "peak": "-1",
+    "mono": false
+  },
+  "basePreset": "game_loop",
+  "job": {
+    "id": "828b90feb9f8",
+    "tool": "process_audio",
+    "arguments": {
+      "input_audio": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_natural_outdoor_rain.wav",
+      "trim_silence": false,
+      "mono": false,
+      "normalize": "loudness",
+      "loop": true,
+      "fade_in_ms": 0,
+      "fade_out_ms": 0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "peak_ceiling_db": -1,
+      "target_lufs": -18,
+      "loop_crossfade_ms": 1200,
+      "title": "House in the Rain - outdoor rain loop"
+    },
+    "status": "done",
+    "position": null,
+    "created": 1795336350.985659,
+    "started": 1795336350.985798,
+    "finished": 1795336352.368244,
+    "elapsed": 1.4,
+    "waited": 0,
+    "result": {
+      "path": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_outdoor_rain_loop.wav",
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "seconds": 22.8,
+      "steps": [
+        "resample 44100→48000",
+        "loudnorm -18.0 LUFS",
+        "loop xfade 1200.0 ms",
+        "peak ceiling -1.0 dBFS (-0.01 dB)"
+      ],
+      "peak": 0.891,
+      "peak_dbfs": -1,
+      "rms": 0.0663,
+      "input_lufs": -30.73,
+      "input_true_peak_db": -10.1,
+      "output_lufs": -18,
+      "loudnorm_mode": "dynamic",
+      "metadata": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_outdoor_rain_loop.wav.json"
+    },
+    "error": null
+  },
+  "master": "/Users/sumant.tirkey/.cache/cine-compose/audio-authoring/output/House_in_the_Rain_-_outdoor_rain_loop.wav",
+  "masterPlayback": {
+    "time": 0.930957,
+    "paused": false,
+    "muted": false,
+    "volume": 1,
+    "file": "House_in_the_Rain_-_outdoor_rain_loop.wav"
+  },
+  "masterStopped": true,
+  "sha256": "1841dc94e0b9de3e997d5d00af9396e38044897bcc4a171b98d621287ed1a101",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bits_per_sample": 24,
+        "duration": "22.800000"
+      }
+    ]
+  },
+  "levels": [
+    "mean_volume: -23.6 dB",
+    "max_volume: -1.0 dB"
+  ],
+  "output": "/Users/sumant.tirkey/orca/workspaces/cinecompose/cine-compose-first-story/public/audio/house/outdoor_rain.wav",
+  "errors": [],
+  "notes": [
+    "Native game-loop export with a 1.2-second overlap, 48 kHz / 24-bit stereo PCM. No MP3 padding.",
+    "These are generated studies, not field recordings; technical verification is not a naturalness or mix approval."
+  ]
+}

@@ -1,0 +1,1287 @@
+{
+  "sceneId": "rc09_main",
+  "environment": "roll-call",
+  "duration": 83.375,
+  "shots": [
+    {
+      "type": "track_lateral",
+      "from": [
+        0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        0.5149,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc09_06_1_ankle",
+      "duration": 2.7917
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.020000000000000018,
+        1.48,
+        0.98
+      ],
+      "to": [
+        0.0382,
+        1.4751,
+        0.9065
+      ],
+      "lookAt": [
+        0.28,
+        1.41,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_06_2_ankle",
+      "duration": 2.6667
+    },
+    {
+      "type": "static",
+      "from": [
+        0.47,
+        1.52,
+        2.42
+      ],
+      "to": [
+        0.4399,
+        1.4941,
+        2.2282
+      ],
+      "lookAt": [
+        0.04,
+        1.15,
+        -0.32
+      ],
+      "fov": 42,
+      "fovPortrait": 51,
+      "id": "rc09_06_3_ankle",
+      "duration": 2.9583
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.12000000000000002,
+        0.51,
+        0.8
+      ],
+      "to": [
+        0.1312,
+        0.4883,
+        0.744
+      ],
+      "lookAt": [
+        0.28,
+        0.2,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_07_1_ankle",
+      "duration": 2.5833
+    },
+    {
+      "type": "static",
+      "from": [
+        0.54,
+        1.48,
+        0.98
+      ],
+      "to": [
+        0.5218,
+        1.4751,
+        0.9065
+      ],
+      "lookAt": [
+        0.28,
+        1.41,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_07_2_ankle",
+      "duration": 2.5833
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc09_07_3_ankle",
+      "duration": 2.5833
+    },
+    {
+      "type": "static",
+      "from": [
+        0.92,
+        1.6900000000000002,
+        0.27
+      ],
+      "to": [
+        0.9018,
+        1.6851,
+        0.1965
+      ],
+      "lookAt": [
+        0.66,
+        1.62,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_08_1_handle",
+      "duration": 2.5833
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.07,
+        1.2000000000000002,
+        0.8
+      ],
+      "to": [
+        0.0812,
+        1.193,
+        0.744
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_08_2_handle",
+      "duration": 2.5833
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc09_08_3_handle",
+      "duration": 2.5833
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc09_09_1_seat",
+      "duration": 2.9583
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.29000000000000004,
+        1.47,
+        0.27
+      ],
+      "to": [
+        0.2718,
+        1.4651,
+        0.1965
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_09_2_seat",
+      "duration": 2.2083
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc09_09_3_seat",
+      "duration": 2.25
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.08,
+        0.5,
+        1.0
+      ],
+      "to": [
+        0.0688,
+        0.4783,
+        0.944
+      ],
+      "lookAt": [
+        -0.08,
+        0.19,
+        0.2
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_10_1_wheel",
+      "duration": 2.4583
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.23,
+        1.47,
+        0.27
+      ],
+      "to": [
+        -0.2118,
+        1.4651,
+        0.1965
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_10_2_wheel",
+      "duration": 2.5
+    },
+    {
+      "type": "static",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6231,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc09_10_3_wheel",
+      "duration": 2.4583
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.16,
+        1.07,
+        1.47
+      ],
+      "to": [
+        -0.1488,
+        1.063,
+        1.3671
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_11_1_whistle",
+      "duration": 2.5
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.07,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.063,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_11_2_whistle",
+      "duration": 2.0
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.020000000000000018,
+        1.48,
+        0.98
+      ],
+      "to": [
+        0.0382,
+        1.4751,
+        0.9065
+      ],
+      "lookAt": [
+        0.28,
+        1.41,
+        -0.07
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_11_3_whistle",
+      "duration": 2.2917
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.07,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.063,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc09_11_4_whistle",
+      "duration": 2.25
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        0.85,
+        0.66
+      ],
+      "to": [
+        0.1488,
+        0.843,
+        0.604
+      ],
+      "lookAt": [
+        0,
+        0.75,
+        -0.14
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_12_1_chain",
+      "duration": 2.9167
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.7,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.6818,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_12_2_chain",
+      "duration": 2.4583
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc09_12_3_chain",
+      "duration": 2.7083
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.7,
+        1.48,
+        0.93
+      ],
+      "to": [
+        -0.6818,
+        1.4751,
+        0.8565
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_13_1_whistle",
+      "duration": 2.5
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.16,
+        1.07,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.063,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_13_2_whistle",
+      "duration": 2.5
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc09_13_3_whistle",
+      "duration": 2.5
+    },
+    {
+      "type": "static",
+      "from": [
+        0.16,
+        1.07,
+        0.8
+      ],
+      "to": [
+        0.1488,
+        1.063,
+        0.744
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc09_13_4_whistle",
+      "duration": 2.5417
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.39,
+        1.2000000000000002,
+        1.47
+      ],
+      "to": [
+        0.3788,
+        1.193,
+        1.3671
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_14_1_handle",
+      "duration": 2.5833
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.07,
+        1.2000000000000002,
+        0.8
+      ],
+      "to": [
+        0.0812,
+        1.193,
+        0.744
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_14_2_handle",
+      "duration": 2.5833
+    },
+    {
+      "type": "static",
+      "from": [
+        0.92,
+        1.6900000000000002,
+        0.27
+      ],
+      "to": [
+        0.9018,
+        1.6851,
+        0.1965
+      ],
+      "lookAt": [
+        0.66,
+        1.62,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_14_3_handle",
+      "duration": 2.5833
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.23,
+        1.47,
+        0.27
+      ],
+      "to": [
+        -0.2118,
+        1.4651,
+        0.1965
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rc09_15_1_handle",
+      "duration": 2.5
+    },
+    {
+      "type": "static",
+      "from": [
+        0.39,
+        1.2000000000000002,
+        0.8
+      ],
+      "to": [
+        0.3788,
+        1.193,
+        0.744
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rc09_15_2_handle",
+      "duration": 2.1667
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "to": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rc09_15_3_handle",
+      "duration": 2.125
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.39,
+        1.2000000000000002,
+        0.8
+      ],
+      "to": [
+        0.3788,
+        1.193,
+        0.744
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 45,
+      "id": "rc09_15_4_handle",
+      "duration": 2.9167
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [],
+  "props": {
+    "rollCall": {
+      "reel": 9,
+      "branch": "main",
+      "cuts": [
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "lift",
+          "lens": "pair",
+          "prop": "ankle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3316831683168317
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "ankle",
+          "lettering": [],
+          "progress": [
+            0.3316831683168317,
+            0.6485148514851485
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan",
+            "kabir"
+          ],
+          "action": "lift",
+          "lens": "pair",
+          "prop": "ankle",
+          "lettering": [],
+          "progress": [
+            0.6485148514851485,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "walk",
+          "lens": "foot",
+          "prop": "ankle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "walk",
+          "lens": "face",
+          "prop": "ankle",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6666666666666666
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "walk",
+          "lens": "wide",
+          "prop": "ankle",
+          "lettering": [],
+          "progress": [
+            0.6666666666666666,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "gate",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "lift",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "gate",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "lift",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6666666666666666
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "gate",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "lift",
+          "lens": "wide",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.6666666666666666,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "walk",
+          "lens": "wide",
+          "prop": "seat",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.398876404494382
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "walk",
+          "lens": "face",
+          "prop": "seat",
+          "lettering": [],
+          "progress": [
+            0.398876404494382,
+            0.6966292134831461
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "walk",
+          "lens": "wide",
+          "prop": "seat",
+          "lettering": [],
+          "progress": [
+            0.6966292134831461,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "wheel",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.33146067415730335
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "wheel",
+          "lettering": [],
+          "progress": [
+            0.33146067415730335,
+            0.6685393258426966
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "watch",
+          "lens": "wide",
+          "prop": "wheel",
+          "lettering": [],
+          "progress": [
+            0.6685393258426966,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "offer",
+          "lens": "hand",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.2764976958525346
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "offer",
+          "lens": "insert",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.2764976958525346,
+            0.4976958525345622
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "offer",
+          "lens": "face",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.4976958525345622,
+            0.7511520737327189
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "kabir",
+          "people": [
+            "kabir"
+          ],
+          "action": "offer",
+          "lens": "insert",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.7511520737327189,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "gate",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "read",
+          "lens": "insert",
+          "prop": "chain",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.36082474226804123
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "gate",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "read",
+          "lens": "face",
+          "prop": "chain",
+          "lettering": [],
+          "progress": [
+            0.36082474226804123,
+            0.6649484536082474
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "gate",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "read",
+          "lens": "wide",
+          "prop": "chain",
+          "lettering": [],
+          "progress": [
+            0.6649484536082474,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "face",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.24896265560165975
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.24896265560165975,
+            0.4979253112033195
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "wide",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.4979253112033195,
+            0.7468879668049793
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "watch",
+          "lens": "insert",
+          "prop": "whistle",
+          "lettering": [],
+          "progress": [
+            0.7468879668049793,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "pull",
+          "lens": "hand",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.3333333333333333
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "pull",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.6666666666666666
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "dad",
+          "people": [
+            "dad"
+          ],
+          "action": "pull",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.6666666666666666,
+            1.0
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "listen",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.0,
+            0.2575107296137339
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "listen",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.2575107296137339,
+            0.48068669527896996
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "listen",
+          "lens": "wide",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.48068669527896996,
+            0.6995708154506438
+          ],
+          "event": "walking"
+        },
+        {
+          "room": "coach",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "listen",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.6995708154506438,
+            1.0
+          ],
+          "event": "walking"
+        }
+      ]
+    }
+  }
+}

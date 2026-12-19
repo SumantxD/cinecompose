@@ -1,0 +1,2811 @@
+{
+ "status": "provisional AI English narration; user-approved by ear (A/B variant B), 2026-11-24",
+ "synthetic": true,
+ "model": "Qwen3-TTS 1.7B CustomVoice bf16 via MLX (Aviary qwen3_tts), speakers ryan (narrator), vivian (teacher), 5-voice chorus",
+ "processing": "reel-voiceover skill: pause grammar, -3 st resample pitch + single atempo pass, articulation ceiling 4.4 w/s, -14 LUFS",
+ "source_script": "Horror/stories/extra-period/reel-01.md",
+ "referenceCloning": false,
+ "clips": [
+  {
+   "id": "ep01_01",
+   "file": "ep01_01.wav",
+   "durationSeconds": 2.41,
+   "sha256": "f1f15d7ecd5c553a6acc7e1dfe4422842e5cddfb60465dbbe1d1ea11656b383b",
+   "role": "NARRATOR",
+   "text": "Imagine the last bell of the year rings,"
+  },
+  {
+   "id": "ep01_02",
+   "file": "ep01_02.wav",
+   "durationSeconds": 3.32,
+   "sha256": "9c59cd88e12940ee9724354a9dcb639f0b1f4438d7e062365778da84cfdb0b71",
+   "role": "NARRATOR",
+   "text": "and you stay back to finally give your crush a note."
+  },
+  {
+   "id": "ep01_03",
+   "file": "ep01_03.wav",
+   "durationSeconds": 3.03,
+   "sha256": "081762b189559bcce0744f961d655185ab165b537830c26f9009bc230091ed77",
+   "role": "NARRATOR",
+   "text": "She's still inside, cleaning the board. Her duty, last day."
+  },
+  {
+   "id": "ep01_04",
+   "file": "ep01_04.wav",
+   "durationSeconds": 4.21,
+   "sha256": "c5680e0e86cc1e39a79960794d279f9c2f14d44a783a84bc2b81b4c2b2e08a6e",
+   "role": "NARRATOR",
+   "text": "You wait outside. Down the corridor, the peon is locking classrooms, one by one."
+  },
+  {
+   "id": "ep01_05",
+   "file": "ep01_05.wav",
+   "durationSeconds": 2.39,
+   "sha256": "e2aac92776a22bbe7d0c7f649600f82a39794cb77a988679575a9c2d83c149a8",
+   "role": "NARRATOR",
+   "text": "You check your phone. Two percent battery."
+  },
+  {
+   "id": "ep01_06",
+   "file": "ep01_06.wav",
+   "durationSeconds": 3.02,
+   "sha256": "be3ffca4daac38204aeb8af06df3428e8c1b8abc3e74b6894751c567d89401a4",
+   "role": "NARRATOR",
+   "text": "And of course, your friends have already left without you."
+  },
+  {
+   "id": "ep01_07",
+   "file": "ep01_07.wav",
+   "durationSeconds": 3.94,
+   "sha256": "a5e506fe60bc92b6c3cc1e7571ade7b19a00b3a37f5e411de0d5146aceb27b38",
+   "role": "NARRATOR",
+   "text": "On the notice board, a new notice. School closes at three, sharp."
+  },
+  {
+   "id": "ep01_08",
+   "file": "ep01_08.wav",
+   "durationSeconds": 6.84,
+   "sha256": "3e2b838819632b58d1a68974bc99baf63835c606d7b2f904973e57830fa807fc",
+   "role": "NARRATOR",
+   "text": "Under it, an old page from someone's register. Attendance after the ninth bell. Rule one. Never answer when your roll number is called."
+  },
+  {
+   "id": "ep01_09",
+   "file": "ep01_09.wav",
+   "durationSeconds": 1.52,
+   "sha256": "854f0eae4d32f76b26a47d783b9817721a6627552bf9f18eae5c710a4f110cf4",
+   "role": "NARRATOR",
+   "text": "The rest is torn off."
+  },
+  {
+   "id": "ep01_10",
+   "file": "ep01_10.wav",
+   "durationSeconds": 2.09,
+   "sha256": "54592782dc7d40c4eeb7d7792aba3187c447922d7e5436303d47a316800340f1",
+   "role": "NARRATOR",
+   "text": "You laugh. The seniors and their pranks."
+  },
+  {
+   "id": "ep01_11",
+   "file": "ep01_11.wav",
+   "durationSeconds": 2.66,
+   "sha256": "1cea1cc841a54b68f0ede5df9e780842879d88f8355a5cc49676299c308cc20d",
+   "role": "NARRATOR",
+   "text": "The peon hangs up his hand bell, and goes."
+  },
+  {
+   "id": "ep01_12",
+   "file": "ep01_12.wav",
+   "durationSeconds": 4.86,
+   "sha256": "b6b93a380ac5aeae488b084a83af30f369491d60ba0cc20bb429c14174397ce8",
+   "role": "NARRATOR",
+   "text": "Then, at exactly three, a bell rings. A ninth bell. There is no ninth bell."
+  },
+  {
+   "id": "ep01_13",
+   "file": "ep01_13.wav",
+   "durationSeconds": 2.08,
+   "sha256": "8c4921a3ed4d19fd2a7a570c67f6daf257e49c95b63982242608de6a45752df0",
+   "role": "NARRATOR",
+   "text": "And outside the windows, it's suddenly night."
+  },
+  {
+   "id": "ep01_14",
+   "file": "ep01_14.wav",
+   "durationSeconds": 3.3,
+   "sha256": "e03a59c547fe381d3756aa00ba81b65a195a189fa05b3b4edf04623dc9890989",
+   "role": "NARRATOR",
+   "text": "Down below, the gate is chained. The peon is gone."
+  },
+  {
+   "id": "ep01_15",
+   "file": "ep01_15.wav",
+   "durationSeconds": 2.94,
+   "sha256": "07a301111d71e53d4e5c475a7f734c860dc0316e1ccccaaf99fb2f27399c8bd3",
+   "role": "NARRATOR",
+   "text": "Your crush has stopped cleaning. She isn't moving at all."
+  },
+  {
+   "id": "ep01_16",
+   "file": "ep01_16.wav",
+   "durationSeconds": 2.94,
+   "sha256": "bbed14ed7e28c8acdf431ff73722be854b9e36b480a276793ac21302564bdc0d",
+   "role": "NARRATOR",
+   "text": "Then the timetable on her door changes. Period nine. Stay."
+  },
+  {
+   "id": "ep01_17",
+   "file": "ep01_17.wav",
+   "durationSeconds": 3.14,
+   "sha256": "39601e0face5bb7956b263bef7c9ebb65dfbbf27ba2bed9b51f30b63def32e16",
+   "role": "NARRATOR",
+   "text": "Footsteps. A teacher you've never seen before, with a dusty register."
+  },
+  {
+   "id": "ep01_18",
+   "file": "ep01_18.wav",
+   "durationSeconds": 3.42,
+   "sha256": "c7a26671859cfddb5c5f85df7c293a1d030d7017450f087756270ac099b329f9",
+   "role": "NARRATOR",
+   "text": "She walks right past you, like you aren't even there, into 9B."
+  },
+  {
+   "id": "ep01_19",
+   "file": "ep01_19.wav",
+   "durationSeconds": 3.97,
+   "sha256": "56aea465b1ec268f13da4346ada9c160cf06c698e26f6ac41c1c0036cb193760",
+   "role": "NARRATOR",
+   "text": "Your crush walks to her desk and sits. And suddenly, every desk is full."
+  },
+  {
+   "id": "ep01_20",
+   "file": "ep01_20.wav",
+   "durationSeconds": 1.51,
+   "sha256": "e66af38d8f7bd048fcd880b8fdce268362c3bea2c9401ebb1ab2ee02ae6a06b9",
+   "role": "TEACHER",
+   "text": "Roll number one."
+  },
+  {
+   "id": "ep01_21",
+   "file": "ep01_21.wav",
+   "durationSeconds": 1.11,
+   "sha256": "d518dc395dad05199f29bc3e37a01d23825de6295eea749866b96818854fb57d",
+   "role": "CHORUS",
+   "text": "Present."
+  },
+  {
+   "id": "ep01_22",
+   "file": "ep01_22.wav",
+   "durationSeconds": 1.2,
+   "sha256": "78939d078d57b402e61f3270b1a26b8badd8397a4d33c154f7af46144f180ca5",
+   "role": "NARRATOR",
+   "text": "She starts taking attendance."
+  },
+  {
+   "id": "ep01_23",
+   "file": "ep01_23.wav",
+   "durationSeconds": 3.5,
+   "sha256": "3b95c6c9ccd584042da71b3060b167c4a712537ad3f46325181389998b8ae6c8",
+   "role": "TEACHER",
+   "text": "\u2026twenty-two\u2026 twenty-th\u2026"
+  },
+  {
+   "id": "ep01_24",
+   "file": "ep01_24.wav",
+   "durationSeconds": 2.58,
+   "sha256": "960568e0ac0936652795f54e6918f5ddbe6b4b3da326d52aba9cdedad024be6d",
+   "role": "NARRATOR",
+   "text": "Your crush is twenty-three. And she's about to answer."
+  },
+  {
+   "id": "ep01_25",
+   "file": "ep01_25.wav",
+   "durationSeconds": 5.35,
+   "sha256": "8b3c71ea70035d5fe77da5db86d07ae496c58a91dca4d96ee2255e23f1c162de",
+   "role": "NARRATOR",
+   "text": "You can open the door and pull her out, or ring the peon's hand bell and end the period."
+  },
+  {
+   "id": "ep01_26",
+   "file": "ep01_26.wav",
+   "durationSeconds": 1.47,
+   "sha256": "7790ce839c724b2d3a3e4155cb7a764d449df3543387e5524e6e89dc0f9f5dd2",
+   "role": "NARRATOR",
+   "text": "So, what would you do?"
+  },
+  {
+   "id": "ep04_01",
+   "file": "ep04_01.wav",
+   "durationSeconds": 5.96,
+   "sha256": "8e4bb9b99feafca3d1de6bb9a3950e3f3c9589009e62d08f56bd9bced66ec25a",
+   "role": "NARRATOR",
+   "text": "You wiped her board while she was writing. Now her face is smudged, and she has circled your roll number."
+  },
+  {
+   "id": "ep04_02",
+   "file": "ep04_02.wav",
+   "durationSeconds": 3.33,
+   "sha256": "cbe1ed5e2f9a3de1084d59d468c913c4d02c49d276c1e30bb63081dcfd5ca3cf",
+   "role": "NARRATOR",
+   "text": "So, did you close the register, or did you run together?"
+  },
+  {
+   "id": "ep04_03",
+   "file": "ep04_03.wav",
+   "durationSeconds": 3.92,
+   "sha256": "5b972fa91310d4df9def1b1ca712f7f99c38283a490e225b2b8d33b9ef03b147",
+   "role": "NARRATOR",
+   "text": "If you closed the register, you lunge past her and slam it shut."
+  },
+  {
+   "id": "ep04_04",
+   "file": "ep04_04.wav",
+   "durationSeconds": 2.44,
+   "sha256": "32cac6e5c26c3800c668c9c3baf5009afb30eb1aec08087b08bff98070b40599",
+   "role": "NARRATOR",
+   "text": "Daylight floods the windows. The fans start again."
+  },
+  {
+   "id": "ep04_05",
+   "file": "ep04_05.wav",
+   "durationSeconds": 4.5,
+   "sha256": "96bdd41d72a09bc815693225642698c70b88bdb75ebe1eab69c3e664e1068b5e",
+   "role": "NARRATOR",
+   "text": "Your crush looks right through you. Then she walks out, and down to the gate."
+  },
+  {
+   "id": "ep04_06",
+   "file": "ep04_06.wav",
+   "durationSeconds": 3.32,
+   "sha256": "da78a2f33882aab3d61540fbae60303c3fe56945e0f21e74e8144cb6e7f297ab",
+   "role": "NARRATOR",
+   "text": "And you're sitting at a desk. In a uniform from 1994."
+  },
+  {
+   "id": "ep04_07",
+   "file": "ep04_07.wav",
+   "durationSeconds": 1.94,
+   "sha256": "1bb30d660b1f1f6c359743b432dea5b458dd339b375582a20479e7dd125a8765",
+   "role": "TEACHER",
+   "text": "Roll number forty-one."
+  },
+  {
+   "id": "ep04_08",
+   "file": "ep04_08.wav",
+   "durationSeconds": 0.51,
+   "sha256": "b8961be32bc82a1a5e07460e1f35aa1996e6577f1b917df9bcf54a5cf502e0eb",
+   "role": "YOU",
+   "text": "Present."
+  },
+  {
+   "id": "ep04_09",
+   "file": "ep04_09.wav",
+   "durationSeconds": 0.86,
+   "sha256": "030a1664b41f09d893d15891c3e3be928880def5261b94e57a95c4ff0423df2e",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep04_10",
+   "file": "ep04_10.wav",
+   "durationSeconds": 5.09,
+   "sha256": "efbe3c6fa9856674fd32ce726708db0ca7bce0204dc6233f96d6c6305d86ce1b",
+   "role": "NARRATOR",
+   "text": "If you ran together, you run down the window aisle, hand in hand, to the back door."
+  },
+  {
+   "id": "ep04_11",
+   "file": "ep04_11.wav",
+   "durationSeconds": 2.25,
+   "sha256": "8ee486ba5e46130fef951790f97d3d37cf278635f41ad63cc86c7727709811dd",
+   "role": "NARRATOR",
+   "text": "Into the dark. You don't let go."
+  },
+  {
+   "id": "ep04_12",
+   "file": "ep04_12.wav",
+   "durationSeconds": 4.49,
+   "sha256": "ef0c5dbefa89225a94b63089950b106910d2709e8b7f221aba1e41327fd8436b",
+   "role": "NARRATOR",
+   "text": "You come out into the corridor. But it's longer than before. Every door says 9B."
+  },
+  {
+   "id": "ep04_13",
+   "file": "ep04_13.wav",
+   "durationSeconds": 4.34,
+   "sha256": "303692f75b16e22580e7bd46a7a8801c925c1d8c929e44c9cb85c220c24514bb",
+   "role": "NARRATOR",
+   "text": "Fresh paint. A brand new bell. And a calendar on the wall. March, 1994."
+  },
+  {
+   "id": "ep04_14",
+   "file": "ep04_14.wav",
+   "durationSeconds": 3.8,
+   "sha256": "b947ad3552c475f1652e5f86e40105c6226d599399f2afd34434ade7d247b0e6",
+   "role": "NARRATOR",
+   "text": "Your crush is still holding your hand. And her hand is warm again."
+  },
+  {
+   "id": "ep04_15",
+   "file": "ep04_15.wav",
+   "durationSeconds": 3.52,
+   "sha256": "d06d2f99fbcfdef4e8dba16a476a15589294b15b33ad5fd1171f7449995baa8a",
+   "role": "NARRATOR",
+   "text": "And on the notice board, the same page. Not torn this time."
+  },
+  {
+   "id": "ep04_16",
+   "file": "ep04_16.wav",
+   "durationSeconds": 4.37,
+   "sha256": "5e03ad2710e691bcf0d441c317b657fa142dea90f340e4b4ac166e97dfd1d444",
+   "role": "NARRATOR",
+   "text": "Rule two. Never erase the board while she's writing. She will never forget your face."
+  },
+  {
+   "id": "ep04_17",
+   "file": "ep04_17.wav",
+   "durationSeconds": 3.92,
+   "sha256": "0943d8ed9c57bfb8c5711c43cc9678cbd51368e59af501e11747a47f42e720b2",
+   "role": "NARRATOR",
+   "text": "Rule three. If a student is missing at roll call, she goes looking."
+  },
+  {
+   "id": "ep04_18",
+   "file": "ep04_18.wav",
+   "durationSeconds": 2.66,
+   "sha256": "ae4628beeb0f0c05dced9b8cc1d2dfdcfcbbe40477a3bc6dbbc6ec1ca6a37fef",
+   "role": "NARRATOR",
+   "text": "Two students are missing from her roll call now."
+  },
+  {
+   "id": "ep04_19",
+   "file": "ep04_19.wav",
+   "durationSeconds": 1.94,
+   "sha256": "96371e62eacd90b13d1c4ac5db7dfe6a2cc7d2a8de6dd2127b239c1134e082d8",
+   "role": "TEACHER",
+   "text": "Roll number forty-one."
+  },
+  {
+   "id": "ep04_20",
+   "file": "ep04_20.wav",
+   "durationSeconds": 2.85,
+   "sha256": "0d48367fffce3ffe0a9ed829ed4c8c71d5809f0edf66267efee1ec26b21d4c30",
+   "role": "NARRATOR",
+   "text": "Behind the door of 9B, she's still calling your number."
+  },
+  {
+   "id": "ep04_21",
+   "file": "ep04_21.wav",
+   "durationSeconds": 1.74,
+   "sha256": "14cd7668d072dd3bc222b7d35045edf0eaf7de8ffea9f0f09832d6838de8a2bd",
+   "role": "NARRATOR",
+   "text": "Then the handle starts to turn."
+  },
+  {
+   "id": "ep04_22",
+   "file": "ep04_22.wav",
+   "durationSeconds": 4.35,
+   "sha256": "36aa2884c0aa2e9016c4bb98249f35ca9100664a5843d51af669e6bc9019d558",
+   "role": "NARRATOR",
+   "text": "To your left, the stairs down. The sign says first floor. Then first floor again."
+  },
+  {
+   "id": "ep04_23",
+   "file": "ep04_23.wav",
+   "durationSeconds": 3.14,
+   "sha256": "5e14b5baefbb7d30510cf9f9ad1c58f5c0db3034fa6f98bfa1e0ac0c3c898838",
+   "role": "RADIO",
+   "text": "\u2026still no news of the students from Class 9B\u2026"
+  },
+  {
+   "id": "ep04_24",
+   "file": "ep04_24.wav",
+   "durationSeconds": 4.17,
+   "sha256": "2a6b543b734e5ee7d57e06945ac81f8d3c3eb7dc5e4c7361c686f97f7811f71f",
+   "role": "NARRATOR",
+   "text": "To your right, the staff room. The light is on. A radio is playing."
+  },
+  {
+   "id": "ep04_25",
+   "file": "ep04_25.wav",
+   "durationSeconds": 2.03,
+   "sha256": "06c8f897c5ac2493cc42c0555a68e0c3a36bdb710617ee3d0b585b46aa6accc9",
+   "role": "NARRATOR",
+   "text": "The door of 9B opens a crack."
+  },
+  {
+   "id": "ep04_26",
+   "file": "ep04_26.wav",
+   "durationSeconds": 4.25,
+   "sha256": "8a391c21bef515df1a8e95bb4ba457405c7869b6036554500e5ded1e3143571b",
+   "role": "NARRATOR",
+   "text": "You can run down the stairs that don't end, or hide in the staff room."
+  },
+  {
+   "id": "ep04_27",
+   "file": "ep04_27.wav",
+   "durationSeconds": 1.46,
+   "sha256": "930554aeb26e186970ff6c05ff3339842c63ebae7894dc1b6e5bbe47b755341e",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep07_01",
+   "file": "ep07_01.wav",
+   "durationSeconds": 5.07,
+   "sha256": "299703041362641c356d7128c0ccf4e495d16ce2875f2d592112c223736fc3c7",
+   "role": "NARRATOR",
+   "text": "The class of 1994 is taking attendance. If your crush answers to her number, she stays forever."
+  },
+  {
+   "id": "ep07_02",
+   "file": "ep07_02.wav",
+   "durationSeconds": 3.61,
+   "sha256": "9a9061021393ce43ce7de0533858f6f61eff4017c3f0dd5d5c60b98db2f3aa64",
+   "role": "NARRATOR",
+   "text": "So, did you cover her mouth, or did you break the line?"
+  },
+  {
+   "id": "ep07_03",
+   "file": "ep07_03.wav",
+   "durationSeconds": 3.62,
+   "sha256": "6b51f7b40c557dca5a66d2512115b5119419698706098adac1828582a54d6cb2",
+   "role": "NARRATOR",
+   "text": "If you broke the line, you pull her out mid-word and run."
+  },
+  {
+   "id": "ep07_04",
+   "file": "ep07_04.wav",
+   "durationSeconds": 3.03,
+   "sha256": "251c9cf2c761d7883b743c6359e3edf077605ff1dcd0d8a270d7d9c257f39f40",
+   "role": "NARRATOR",
+   "text": "For the first time, every head turns. All at once."
+  },
+  {
+   "id": "ep07_05",
+   "file": "ep07_05.wav",
+   "durationSeconds": 2.74,
+   "sha256": "1c0429980c7b30842ee20df8c5c345c5b25d2eb45fd1684ce24a1efeba061075",
+   "role": "NARRATOR",
+   "text": "Every hand holds out a folded note. Toward you."
+  },
+  {
+   "id": "ep07_06",
+   "file": "ep07_06.wav",
+   "durationSeconds": 3.33,
+   "sha256": "c5bf447237a16b05f3c42a47e4fd6b1ed6dc1afc97ebcba7912dc558dfba1199",
+   "role": "NARRATOR",
+   "text": "Your crush stops running. There's a note in her hand now."
+  },
+  {
+   "id": "ep07_07",
+   "file": "ep07_07.wav",
+   "durationSeconds": 0.84,
+   "sha256": "9c56fdb2f870708c07682a47eddcd911c3e2d3e94db475e1ca00af45276f7d36",
+   "role": "CRUSH",
+   "text": "Present."
+  },
+  {
+   "id": "ep07_08",
+   "file": "ep07_08.wav",
+   "durationSeconds": 2.19,
+   "sha256": "407e4dc01f40773afdb7f51eb364547b644931edd825290e6744c444078dfed8",
+   "role": "TEACHER",
+   "text": "Twenty-three. Present. Thank you."
+  },
+  {
+   "id": "ep07_09",
+   "file": "ep07_09.wav",
+   "durationSeconds": 0.87,
+   "sha256": "7aa3b00b2dcc007e570c14aff68da5726477a0065ac15ad40418cf1e8a29cc93",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep07_10",
+   "file": "ep07_10.wav",
+   "durationSeconds": 4.21,
+   "sha256": "370a0859b3376e82a4d248c97c93347e8304d9f8bdf4782ed2169919f63efbef",
+   "role": "NARRATOR",
+   "text": "If you covered her mouth, you press your hand over it, gently but firmly."
+  },
+  {
+   "id": "ep07_11",
+   "file": "ep07_11.wav",
+   "durationSeconds": 0.94,
+   "sha256": "e151acbcc86b7c9a3fb22afd78b2ade495aac2845f66a868124627ea6b66e534",
+   "role": "TEACHER",
+   "text": "Pre\u2026"
+  },
+  {
+   "id": "ep07_12",
+   "file": "ep07_12.wav",
+   "durationSeconds": 3.19,
+   "sha256": "4f132c8158a130bb769a2083669f6a4502b8754214e0477d558b9857c867fbbd",
+   "role": "NARRATOR",
+   "text": "The word dies in your palm. She nods. She's back."
+  },
+  {
+   "id": "ep07_13",
+   "file": "ep07_13.wav",
+   "durationSeconds": 1.5,
+   "sha256": "9d1e92db6783a326efe66eed71ac016eefabea96c14716c578235f00a10890bb",
+   "role": "NARRATOR",
+   "text": "The whole assembly goes silent."
+  },
+  {
+   "id": "ep07_14",
+   "file": "ep07_14.wav",
+   "durationSeconds": 1.59,
+   "sha256": "680aa2365ab6516c626fc340f3fd41edfd3f460678cf6b1e3f63acfc4f6a13f4",
+   "role": "TEACHER",
+   "text": "Twenty-three. Absent."
+  },
+  {
+   "id": "ep07_15",
+   "file": "ep07_15.wav",
+   "durationSeconds": 2.09,
+   "sha256": "30ce3bc1c23f59b3e35a0e65d3c38611a4626df68b11e50eada57a388c8426a8",
+   "role": "NARRATOR",
+   "text": "She marks it in the register. Absent."
+  },
+  {
+   "id": "ep07_16",
+   "file": "ep07_16.wav",
+   "durationSeconds": 3.19,
+   "sha256": "7d33529cf482002d28f10d8b9fbd9430afb1fd9972b3fae77390b8502efcc342",
+   "role": "TEACHER",
+   "text": "Absent students report to the principal's office."
+  },
+  {
+   "id": "ep07_17",
+   "file": "ep07_17.wav",
+   "durationSeconds": 1.8,
+   "sha256": "f71e0c466470ed1fbe44808cf8cb2460374b03dd2fed55e64fd78a21a89322f4",
+   "role": "NARRATOR",
+   "text": "Then she says one more thing."
+  },
+  {
+   "id": "ep07_18",
+   "file": "ep07_18.wav",
+   "durationSeconds": 3.8,
+   "sha256": "595b89de567d077da2917fd6058686eb3684fb6c65badd10141a8534388b081b",
+   "role": "NARRATOR",
+   "text": "The lines open to your right. Straight to a door behind the stage."
+  },
+  {
+   "id": "ep07_19",
+   "file": "ep07_19.wav",
+   "durationSeconds": 3.51,
+   "sha256": "d35ab46e1cf1828b63eda07882330e61ff03f420473b7c8eb37ca4430f4f3eb6",
+   "role": "NARRATOR",
+   "text": "You walk her there, past the stage. The teacher doesn't turn around."
+  },
+  {
+   "id": "ep07_20",
+   "file": "ep07_20.wav",
+   "durationSeconds": 3.52,
+   "sha256": "09398c5c85ed6b8bc4b26137732679873a88926048d4437da85b556642e30ff0",
+   "role": "NARRATOR",
+   "text": "Inside, a ceiling fan is turning. The first one since three o'clock."
+  },
+  {
+   "id": "ep07_21",
+   "file": "ep07_21.wav",
+   "durationSeconds": 2.65,
+   "sha256": "7454eec8bed63f6d184e5b546f0a84b1b3dbd2c9d00ebca225c893b001a4e4bb",
+   "role": "NARRATOR",
+   "text": "On the desk, the school logbook. Thirty-first March, 1994."
+  },
+  {
+   "id": "ep07_22",
+   "file": "ep07_22.wav",
+   "durationSeconds": 3.81,
+   "sha256": "e7eabd9a5115df537ef222a8eb66fb372832ff71887a134c32bb95f8c4d04a1f",
+   "role": "NARRATOR",
+   "text": "Class 9B stayed back for an extra period. The bell rang nine times."
+  },
+  {
+   "id": "ep07_23",
+   "file": "ep07_23.wav",
+   "durationSeconds": 2.21,
+   "sha256": "23e13e4a712908f071605f30c9aabcd41ff29741d49974d87fb27dc4ca373d45",
+   "role": "NARRATOR",
+   "text": "Attendance, forty present. Left the building, none."
+  },
+  {
+   "id": "ep07_24",
+   "file": "ep07_24.wav",
+   "durationSeconds": 3.14,
+   "sha256": "f54df6656258961525027cf48a6f83698e335ecc67faebf70aa1c5b3b3f1a871",
+   "role": "NARRATOR",
+   "text": "Under it, in fresh ink, someone has added a forty-first line."
+  },
+  {
+   "id": "ep07_25",
+   "file": "ep07_25.wav",
+   "durationSeconds": 2.59,
+   "sha256": "cfc85456b3b4017b0ff330e5f3f10567c28f473fe2b83e521de0ae39c545764f",
+   "role": "NARRATOR",
+   "text": "Your roll number. And the ink is still wet."
+  },
+  {
+   "id": "ep07_26",
+   "file": "ep07_26.wav",
+   "durationSeconds": 3.69,
+   "sha256": "6f62e74823faa56c822b644a2c4b6358b8b34de6cab33ad5a813192c48b95387",
+   "role": "NARRATOR",
+   "text": "On the wall, a photo. Best teacher, 1993. Her face is smudged too."
+  },
+  {
+   "id": "ep07_27",
+   "file": "ep07_27.wav",
+   "durationSeconds": 1.75,
+   "sha256": "f8b54680b32cc0b0f7ebbfab5bdb3125a6038bf7fa13af81fce4aebd8051b984",
+   "role": "CRUSH",
+   "text": "She runs everything from that mic."
+  },
+  {
+   "id": "ep07_28",
+   "file": "ep07_28.wav",
+   "durationSeconds": 2.58,
+   "sha256": "a4083bfc829a09e6801af56e9b024b2dcacb7a2378fb307d9f107ed4ec0bbda3",
+   "role": "NARRATOR",
+   "text": "Your crush points at the microphone on the desk."
+  },
+  {
+   "id": "ep07_29",
+   "file": "ep07_29.wav",
+   "durationSeconds": 2.31,
+   "sha256": "32634de22e9d530e20deaee03e3521c700a678df6eda4b5acd441a79db9efab2",
+   "role": "NARRATOR",
+   "text": "Outside, slow footsteps. Coming up the stage steps."
+  },
+  {
+   "id": "ep07_30",
+   "file": "ep07_30.wav",
+   "durationSeconds": 5.35,
+   "sha256": "b011a3c170bfc6fbc6b837ba1ce734b373c896f14ab52b333841f0129a216bd0",
+   "role": "NARRATOR",
+   "text": "You can tear out the page with your number, or take the mic and speak to the whole school."
+  },
+  {
+   "id": "ep07_31",
+   "file": "ep07_31.wav",
+   "durationSeconds": 1.47,
+   "sha256": "0b0eb4675cc0ba814e68ebebb5050a80f34cda4222bfa799bde1850184ca3f54",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep05_01",
+   "file": "ep05_01.wav",
+   "durationSeconds": 6.53,
+   "sha256": "1ca4d13496c7b4bea728e603e243aa130eacea0c6becee1294b7f4a42e636946",
+   "role": "NARRATOR",
+   "text": "You ran out of 9B, and came out in the same school, in 1994. Behind the door, she's still calling your number."
+  },
+  {
+   "id": "ep05_02",
+   "file": "ep05_02.wav",
+   "durationSeconds": 4.21,
+   "sha256": "3ab37f3e9c9f71ed0b1d013927c3059240c5de8d4c3ea0e3729abe3b7b13ebec",
+   "role": "NARRATOR",
+   "text": "So, did you take the stairs, or did you hide in the staff room?"
+  },
+  {
+   "id": "ep05_03",
+   "file": "ep05_03.wav",
+   "durationSeconds": 4.8,
+   "sha256": "e09a9d9cc7c5048956c4f2fe7788b7dba0bbe099d48d7e6665d5603c41f85c6c",
+   "role": "NARRATOR",
+   "text": "If you hid in the staff room, you both slip inside and crouch behind the door."
+  },
+  {
+   "id": "ep05_04",
+   "file": "ep05_04.wav",
+   "durationSeconds": 2.89,
+   "sha256": "c77482e4257114f77a009887f704cc88556f293b08527bf19be1234bbeed9ef0",
+   "role": "RADIO",
+   "text": "\u2026two more students missing from Class 9B\u2026"
+  },
+  {
+   "id": "ep05_05",
+   "file": "ep05_05.wav",
+   "durationSeconds": 2.14,
+   "sha256": "d6ae88acc7a79e8cd8de358d7cf32244a917e7073707f67441fc0b1aec664664",
+   "role": "NARRATOR",
+   "text": "The radio is still talking about 9B."
+  },
+  {
+   "id": "ep05_06",
+   "file": "ep05_06.wav",
+   "durationSeconds": 3.65,
+   "sha256": "25efa4126d7ebf83eebbd4e62e3ac5b11e0ab431f47afabb673f3dd30d4f4b55",
+   "role": "RADIO",
+   "text": "\u2026roll numbers twenty-three\u2026 and forty-one."
+  },
+  {
+   "id": "ep05_07",
+   "file": "ep05_07.wav",
+   "durationSeconds": 3.03,
+   "sha256": "3f73a116ddf6702fd0c156d73b8d5813fba3e6db00f6dfda1b1220fba4905855",
+   "role": "NARRATOR",
+   "text": "Then it reads out two roll numbers. Yours. And hers."
+  },
+  {
+   "id": "ep05_08",
+   "file": "ep05_08.wav",
+   "durationSeconds": 0.75,
+   "sha256": "10206b1221c1e56ba6507247ea4f679dda5fa661ddabc87d656d45744ac0b174",
+   "role": "TEACHER",
+   "text": "Found them."
+  },
+  {
+   "id": "ep05_09",
+   "file": "ep05_09.wav",
+   "durationSeconds": 2.44,
+   "sha256": "ca0350864038958e3aade1fc88269dadb3b1ae98210774dbd03d37fda48f85eb",
+   "role": "NARRATOR",
+   "text": "And the voice on the radio is hers."
+  },
+  {
+   "id": "ep05_10",
+   "file": "ep05_10.wav",
+   "durationSeconds": 0.86,
+   "sha256": "91018944cb8994ef696394b4e53bcb03167ebc93b36f4446a780a6a5b4bfcf53",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep05_11",
+   "file": "ep05_11.wav",
+   "durationSeconds": 4.81,
+   "sha256": "85b4e4f24ce50d601abe836e2287988da693e1841ed7f4115a96eb776db2e13a",
+   "role": "NARRATOR",
+   "text": "If you took the stairs, you run left and down the first flight, hand in hand."
+  },
+  {
+   "id": "ep05_12",
+   "file": "ep05_12.wav",
+   "durationSeconds": 1.85,
+   "sha256": "5d025a72ff8ab0565aa06094170bd2ffc2c40ec57081f20dd3b8b11469aef7b0",
+   "role": "NARRATOR",
+   "text": "The landing sign says first floor."
+  },
+  {
+   "id": "ep05_13",
+   "file": "ep05_13.wav",
+   "durationSeconds": 2.55,
+   "sha256": "f207d3fe4096fa1ac2f01397997b6f92ce464b744be4354607bbb460c44819ef",
+   "role": "NARRATOR",
+   "text": "So does the next one. And the next."
+  },
+  {
+   "id": "ep05_14",
+   "file": "ep05_14.wav",
+   "durationSeconds": 4.07,
+   "sha256": "2cec367f97b351fed0969f673520ad800c43651d5d8601398253c90daddcb4aa",
+   "role": "NARRATOR",
+   "text": "Then you see words scratched into the wall, like on an old school bench."
+  },
+  {
+   "id": "ep05_15",
+   "file": "ep05_15.wav",
+   "durationSeconds": 3.79,
+   "sha256": "52e3d6abf657b538bf5ea4aabb6ab1aa8274c2d207329940cb9b7ddaa6ce65e5",
+   "role": "NARRATOR",
+   "text": "Count the landings out loud. Lose count, and you start at 9B."
+  },
+  {
+   "id": "ep05_16",
+   "file": "ep05_16.wav",
+   "durationSeconds": 1.02,
+   "sha256": "959a4b6b070dd500fe57ad8f384bb663285d206dc50b5f71740145eaaac344f8",
+   "role": "CRUSH",
+   "text": "Count with me."
+  },
+  {
+   "id": "ep05_17",
+   "file": "ep05_17.wav",
+   "durationSeconds": 2.66,
+   "sha256": "6bffd074381a4835b9794c422a4557fd946eff38581c346309bd04c472434ddf",
+   "role": "NARRATOR",
+   "text": "Your crush squeezes your hand, and whispers to you."
+  },
+  {
+   "id": "ep05_18",
+   "file": "ep05_18.wav",
+   "durationSeconds": 2.83,
+   "sha256": "28cec9b7a12b0fcf9aaab237e52d6154ebd5e1b858c929762ad92295c1a9a0b4",
+   "role": "BOTH",
+   "text": "One. Two. Three. Four."
+  },
+  {
+   "id": "ep05_19",
+   "file": "ep05_19.wav",
+   "durationSeconds": 2.98,
+   "sha256": "2ef41786f256150f03fce026ae05ca35c8d24a9e60513868ad70c64b797e10e3",
+   "role": "NARRATOR",
+   "text": "You go down together, counting. One. Two. Three. Four."
+  },
+  {
+   "id": "ep05_20",
+   "file": "ep05_20.wav",
+   "durationSeconds": 1.23,
+   "sha256": "9bc2d024ce00bb6129c09f2a5abbc8bc5a12a18135257d17340744bf8bbc28c3",
+   "role": "BOTH",
+   "text": "Five. Six."
+  },
+  {
+   "id": "ep05_21",
+   "file": "ep05_21.wav",
+   "durationSeconds": 0.55,
+   "sha256": "38578fcd24dbfd0ffa4be920bfbce3c798103cf1035c1d36699e05b7cf76a5c6",
+   "role": "TEACHER",
+   "text": "Seven."
+  },
+  {
+   "id": "ep05_22",
+   "file": "ep05_22.wav",
+   "durationSeconds": 2.36,
+   "sha256": "e953d9a5a510f4058af27d60524ae96d6396959e71dfc22b62c0648500c616dd",
+   "role": "NARRATOR",
+   "text": "At seven, a third voice counts with you."
+  },
+  {
+   "id": "ep05_23",
+   "file": "ep05_23.wav",
+   "durationSeconds": 2.66,
+   "sha256": "86f5e547547f695167d58d815b8851c2b8b9c5c8351bb75cd29f01a6a9159884",
+   "role": "NARRATOR",
+   "text": "One flight above you, someone is coming down. Counting."
+  },
+  {
+   "id": "ep05_24",
+   "file": "ep05_24.wav",
+   "durationSeconds": 1.66,
+   "sha256": "0e4c5518e053a5c07dbdeafe6caab0053d9164ea43a82d87db20d35e9cb27dd1",
+   "role": "CRUSH",
+   "text": "Don't stop. Eight."
+  },
+  {
+   "id": "ep05_25",
+   "file": "ep05_25.wav",
+   "durationSeconds": 0.94,
+   "sha256": "d0e5b989db6313a8cb4956f7376ff45bb66fa4ca21a680053f2f10071f03b506",
+   "role": "NARRATOR",
+   "text": "You don't stop."
+  },
+  {
+   "id": "ep05_26",
+   "file": "ep05_26.wav",
+   "durationSeconds": 1.23,
+   "sha256": "87985351206c5a5ce3d1082c1583ffb83836f3e84007f6fc09f258f2823583fa",
+   "role": "BOTH",
+   "text": "Nine. Ten."
+  },
+  {
+   "id": "ep05_27",
+   "file": "ep05_27.wav",
+   "durationSeconds": 2.31,
+   "sha256": "babfb217e8850dc6037878c4575cc09b3194248b66c5d2e24e2953e39fad20fd",
+   "role": "NARRATOR",
+   "text": "Ten. And the sign finally changes. Ground floor."
+  },
+  {
+   "id": "ep05_28",
+   "file": "ep05_28.wav",
+   "durationSeconds": 3.69,
+   "sha256": "9a899d6ffaa68f9d0346039548d74e6352ed603f8d6136625437be10f016e6e6",
+   "role": "NARRATOR",
+   "text": "You push through the door at the bottom, out onto the assembly ground."
+  },
+  {
+   "id": "ep05_29",
+   "file": "ep05_29.wav",
+   "durationSeconds": 3.98,
+   "sha256": "724330b3da9c11ec730b29e57f8076cdcb28febc68bd1498951fc3fbb2091102",
+   "role": "NARRATOR",
+   "text": "It's the assembly ground. And it's full. Every student from 9B, standing in lines."
+  },
+  {
+   "id": "ep05_30",
+   "file": "ep05_30.wav",
+   "durationSeconds": 3.77,
+   "sha256": "7eee5b6a4fc013ba9817597868ae04cf9f1bf1487a20c2780dc4984067852480",
+   "role": "NARRATOR",
+   "text": "The main gate is open, on the other side. Straight through the lines."
+  },
+  {
+   "id": "ep05_31",
+   "file": "ep05_31.wav",
+   "durationSeconds": 0.9,
+   "sha256": "f986f6b9728cfe24cd6f8e5590d7796b637df3427ce89b66f67d0d49a57e1a6e",
+   "role": "TEACHER",
+   "text": "Eleven."
+  },
+  {
+   "id": "ep05_32",
+   "file": "ep05_32.wav",
+   "durationSeconds": 3.68,
+   "sha256": "f265d8b24b3bb3f651e70fd404135df75f324dd73e1ef56560bc6a43459036de",
+   "role": "NARRATOR",
+   "text": "Or the long way, along the dark wall. Behind you, she's still counting."
+  },
+  {
+   "id": "ep05_33",
+   "file": "ep05_33.wav",
+   "durationSeconds": 3.97,
+   "sha256": "9cc28c35e62376b1843392a69c8f6127f6c3e3415f4bf093110c73cc6d6c9ec8",
+   "role": "NARRATOR",
+   "text": "You can walk straight through the lines, or go around them, along the wall."
+  },
+  {
+   "id": "ep05_34",
+   "file": "ep05_34.wav",
+   "durationSeconds": 1.46,
+   "sha256": "5345ab660ab78263ba3818315f7d7c1ae0500e33296636f6429d7ac56aa2b38d",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep06_01",
+   "file": "ep06_01.wav",
+   "durationSeconds": 5.96,
+   "sha256": "af650a9890fb472894775aa693a28b22eb56d536956011ccd92c9c46a680ffb2",
+   "role": "NARRATOR",
+   "text": "Every landing said first floor, until it didn't. Now the whole class of 1994 is outside, standing in assembly lines."
+  },
+  {
+   "id": "ep06_02",
+   "file": "ep06_02.wav",
+   "durationSeconds": 3.32,
+   "sha256": "eedca00df81c5d3765ff6694a6bf769f80c6995d74a1a2ce0c8056ed2cfff9f2",
+   "role": "NARRATOR",
+   "text": "So, did you go through the lines, or along the wall?"
+  },
+  {
+   "id": "ep06_03",
+   "file": "ep06_03.wav",
+   "durationSeconds": 4.52,
+   "sha256": "bc455b05588e342ac30339eea1bdb4ce4301a5ddb574c52134db5837d1a28003",
+   "role": "NARRATOR",
+   "text": "If you went along the wall, you keep to the dark, close to the bricks."
+  },
+  {
+   "id": "ep06_04",
+   "file": "ep06_04.wav",
+   "durationSeconds": 2.74,
+   "sha256": "b8005f6303618c30a22d3a278b2a65086f6191ca59a181c356247054bd3e0bcf",
+   "role": "NARRATOR",
+   "text": "Behind you, the lights go out. One by one."
+  },
+  {
+   "id": "ep06_05",
+   "file": "ep06_05.wav",
+   "durationSeconds": 1.41,
+   "sha256": "0bec55719b2c3df68b45f87ca757856b17118aa335799b46ced6a2086b05bc25",
+   "role": "TEACHER",
+   "text": "Twelve. Thirteen."
+  },
+  {
+   "id": "ep06_06",
+   "file": "ep06_06.wav",
+   "durationSeconds": 3.05,
+   "sha256": "b6f9c751c8e82f4ef513072229937f7729395634f06a88dcfb8ce96fdea59f67",
+   "role": "NARRATOR",
+   "text": "The counting gets closer. But it's not behind you anymore."
+  },
+  {
+   "id": "ep06_07",
+   "file": "ep06_07.wav",
+   "durationSeconds": 0.41,
+   "sha256": "a2e987189ab187b763366ed70416bce39257a3ca53e15a4fd96b040b89710b2d",
+   "role": "TEACHER",
+   "text": "Late."
+  },
+  {
+   "id": "ep06_08",
+   "file": "ep06_08.wav",
+   "durationSeconds": 1.54,
+   "sha256": "9b860d7e03721105dfb52576b8d3e8867a9b37cc9f6c8e34aba344c2a5f0603b",
+   "role": "NARRATOR",
+   "text": "It's in front of you."
+  },
+  {
+   "id": "ep06_09",
+   "file": "ep06_09.wav",
+   "durationSeconds": 0.86,
+   "sha256": "917c8141bb9760756324b99a6053bdc6fff8fbda01c7769811655b035d75534e",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep06_10",
+   "file": "ep06_10.wav",
+   "durationSeconds": 3.91,
+   "sha256": "1b206f4a765cd6ec95d6f867bb31949b921913325429f7a896027171cbe10445",
+   "role": "NARRATOR",
+   "text": "If you went through the lines, you step between the first two rows."
+  },
+  {
+   "id": "ep06_11",
+   "file": "ep06_11.wav",
+   "durationSeconds": 2.13,
+   "sha256": "bfa88b0878953596d3c02dce8bad37db8f3136b1b63b0f2455dce1412be5b6e3",
+   "role": "NARRATOR",
+   "text": "Nobody moves. Nobody even looks at you."
+  },
+  {
+   "id": "ep06_12",
+   "file": "ep06_12.wav",
+   "durationSeconds": 3.52,
+   "sha256": "64128792981b47abe4af76169bd324f194ade6e7eb63e9728a7a012c314dec33",
+   "role": "NARRATOR",
+   "text": "Every one of them is holding a folded note. Just like yours."
+  },
+  {
+   "id": "ep06_13",
+   "file": "ep06_13.wav",
+   "durationSeconds": 2.37,
+   "sha256": "2cbb7bd7f4642d8b4f31d37a8e82687fc9618077fa7a14b9cdc9c47826173e69",
+   "role": "NARRATOR",
+   "text": "You check your pocket. Yours is still there."
+  },
+  {
+   "id": "ep06_14",
+   "file": "ep06_14.wav",
+   "durationSeconds": 3.23,
+   "sha256": "fde1f3ef785a747dfde6b869843b4579aa9b4a4ae2aa4a67aa68bb82948a5188",
+   "role": "NARRATOR",
+   "text": "Behind you, the rows close up. Only one path stays open."
+  },
+  {
+   "id": "ep06_15",
+   "file": "ep06_15.wav",
+   "durationSeconds": 3.52,
+   "sha256": "436e79b1ed5bea6d19d72901c81c7833d1d0d5ca2b3faa7fd9b17c6b8eadac04",
+   "role": "NARRATOR",
+   "text": "It leads to a gap in the third line. Two places wide."
+  },
+  {
+   "id": "ep06_16",
+   "file": "ep06_16.wav",
+   "durationSeconds": 3.8,
+   "sha256": "bf07cf4c7cd88f5e32aa52b1dbaaf5415461abd311be50e44944b9588152a7eb",
+   "role": "NARRATOR",
+   "text": "You're standing in it now. On the stage, a banner. Last day, 1994."
+  },
+  {
+   "id": "ep06_17",
+   "file": "ep06_17.wav",
+   "durationSeconds": 2.42,
+   "sha256": "ffd7fc9dcb76e90a4b597dcaa0af95a38e3cea771518a4ecb9ee55d376707857",
+   "role": "NARRATOR",
+   "text": "Then the speakers crackle. She's on the stage."
+  },
+  {
+   "id": "ep06_18",
+   "file": "ep06_18.wav",
+   "durationSeconds": 1.92,
+   "sha256": "89ac709f66edb856bd35ae3d1bbc3825bd9401857fdd82dababefe42b0538b26",
+   "role": "TEACHER",
+   "text": "Class 9B. Attendance."
+  },
+  {
+   "id": "ep06_19",
+   "file": "ep06_19.wav",
+   "durationSeconds": 4.08,
+   "sha256": "eea10c51c84e67461358e0e5c3ec34ebf0eeedf4b3921fde70658ce3f7572e87",
+   "role": "NARRATOR",
+   "text": "She was counting on the stairs behind you. Now she's in front of you."
+  },
+  {
+   "id": "ep06_20",
+   "file": "ep06_20.wav",
+   "durationSeconds": 1.11,
+   "sha256": "57649416fb55a06d528be17b91e198eb25836a2f6319f10fdecd65312e1b62dc",
+   "role": "CHORUS",
+   "text": "Present."
+  },
+  {
+   "id": "ep06_21",
+   "file": "ep06_21.wav",
+   "durationSeconds": 3.8,
+   "sha256": "ed87263e4988f34db37e41f451c56ba76fe3beb278027b8d59c28458b553fda4",
+   "role": "NARRATOR",
+   "text": "The whole assembly answers at once. And you feel your own lips move."
+  },
+  {
+   "id": "ep06_22",
+   "file": "ep06_22.wav",
+   "durationSeconds": 2.03,
+   "sha256": "bfe672d66e8e81b925920e8f3257d83c2ab26cf2df992bc8b71479610a3fec90",
+   "role": "NARRATOR",
+   "text": "You bite down. You don't say it."
+  },
+  {
+   "id": "ep06_23",
+   "file": "ep06_23.wav",
+   "durationSeconds": 3.14,
+   "sha256": "dcc20bd56eebccb785c089b005a67096388234a3d507cb5637a5061e56f03c58",
+   "role": "NARRATOR",
+   "text": "But your crush is fighting it. Her lips are already moving."
+  },
+  {
+   "id": "ep06_24",
+   "file": "ep06_24.wav",
+   "durationSeconds": 1.58,
+   "sha256": "7078066e719c597771417e5036636eb6f15c69e5f9c62e492b89bd093ae9d5ee",
+   "role": "TEACHER",
+   "text": "Roll number twenty-three."
+  },
+  {
+   "id": "ep06_25",
+   "file": "ep06_25.wav",
+   "durationSeconds": 1.75,
+   "sha256": "d0de8720c3ebf7da1ba52e894ff0b4ff7adf9bbedbda829530a49a82b34a4aa7",
+   "role": "NARRATOR",
+   "text": "Then she calls one number. Twenty-three."
+  },
+  {
+   "id": "ep06_26",
+   "file": "ep06_26.wav",
+   "durationSeconds": 2.58,
+   "sha256": "9ba295f11b6269f69fbd72fbd6cd8e448de8bae3553c2c26d09d27f04c7571a2",
+   "role": "NARRATOR",
+   "text": "The gate is forty metres ahead. Three rows away."
+  },
+  {
+   "id": "ep06_27",
+   "file": "ep06_27.wav",
+   "durationSeconds": 0.78,
+   "sha256": "467e4e5a1e225fc0067304bb66a053724b8446dc77eda62090c656ea47cff8eb",
+   "role": "CRUSH",
+   "text": "Pre\u2026"
+  },
+  {
+   "id": "ep06_28",
+   "file": "ep06_28.wav",
+   "durationSeconds": 1.48,
+   "sha256": "100898d236fa93da9082587964c2f9d088405cdcf5864baa0d354887e77184d0",
+   "role": "NARRATOR",
+   "text": "She's about to say it."
+  },
+  {
+   "id": "ep06_29",
+   "file": "ep06_29.wav",
+   "durationSeconds": 5.29,
+   "sha256": "fbe5d3a5dd4cde38b37dcbb11e74400cb6f933555b39e08f250fa73a3d3e773a",
+   "role": "NARRATOR",
+   "text": "You can cover her mouth and keep her quiet, or pull her out of the line and run for the gate."
+  },
+  {
+   "id": "ep06_30",
+   "file": "ep06_30.wav",
+   "durationSeconds": 1.46,
+   "sha256": "6f6e3e552b0b61f564b6eeaff3c91bba91bf9f650f9758a53f607b094f41732b",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep10_01",
+   "file": "ep10_01.wav",
+   "durationSeconds": 5.96,
+   "sha256": "82400d636ca0f3149c4c1a9f4ac07d15da8eb73d206bfaa347e03a07324384b2",
+   "role": "NARRATOR",
+   "text": "You woke up in the sun. It was just a dream. Then a hand bell rang, inside the empty school."
+  },
+  {
+   "id": "ep10_02",
+   "file": "ep10_02.wav",
+   "durationSeconds": 3.03,
+   "sha256": "0c31d1e4cd9a254456fdbdb8a29bda74279a0c8f1d7bc7ab2c0262e84fe16acd",
+   "role": "NARRATOR",
+   "text": "So, did you look back, or did you keep walking?"
+  },
+  {
+   "id": "ep10_03",
+   "file": "ep10_03.wav",
+   "durationSeconds": 4.21,
+   "sha256": "fb660c31036a5ec42e00ca6473712ceb57b2e0855a46fe2fa5ad4ea8b670a19d",
+   "role": "NARRATOR",
+   "text": "If you kept walking, you catch up and walk out of the gate together."
+  },
+  {
+   "id": "ep10_04",
+   "file": "ep10_04.wav",
+   "durationSeconds": 2.75,
+   "sha256": "c84f04aa1fa70856519b722da7e8fe836ab5e4c1d45848d53824479ab7ac67e4",
+   "role": "NARRATOR",
+   "text": "The street outside is long and quiet. Too quiet."
+  },
+  {
+   "id": "ep10_05",
+   "file": "ep10_05.wav",
+   "durationSeconds": 3.03,
+   "sha256": "e5e1db34ddad892629a2e7bd40c9cd19fc100caf89d48874c72da213354edb90",
+   "role": "NARRATOR",
+   "text": "Every house has the same door. Every door says 9B."
+  },
+  {
+   "id": "ep10_06",
+   "file": "ep10_06.wav",
+   "durationSeconds": 3.32,
+   "sha256": "6ff10ac201968e1bb5e1428d3451e51fd0b91828f93d573662a410f33b285146",
+   "role": "NARRATOR",
+   "text": "Your crush lets go of your hand, and walks through one."
+  },
+  {
+   "id": "ep10_07",
+   "file": "ep10_07.wav",
+   "durationSeconds": 0.87,
+   "sha256": "7d941c06f9824baee875d9214eceba275dc620c27a479c33fd4784afa19cfae7",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep10_08",
+   "file": "ep10_08.wav",
+   "durationSeconds": 3.62,
+   "sha256": "e0a6026d7db2b1fef286bc45ff4e2f020441fd3657c1c4e02b521e8ccea029ae",
+   "role": "NARRATOR",
+   "text": "If you looked back, you turn and look up at Block C."
+  },
+  {
+   "id": "ep10_09",
+   "file": "ep10_09.wav",
+   "durationSeconds": 3.02,
+   "sha256": "df2e95ef38d04c6c8ff5ab8f8ce705f5e5dded1d6dfc3562dfbef5f350db901f",
+   "role": "NARRATOR",
+   "text": "In the window of 9B, someone is cleaning the board."
+  },
+  {
+   "id": "ep10_10",
+   "file": "ep10_10.wav",
+   "durationSeconds": 0.97,
+   "sha256": "bae2d728d25f26b06a08070a07b570ddcfcc99edd8b21fd5997b8b169b795e68",
+   "role": "NARRATOR",
+   "text": "It's your crush."
+  },
+  {
+   "id": "ep10_11",
+   "file": "ep10_11.wav",
+   "durationSeconds": 4.38,
+   "sha256": "db65f5f7f1803d2d8d07385b6a5d1b34821062260a9bce77a5e5422a6c0a0eec",
+   "role": "NARRATOR",
+   "text": "You turn back. Beside you, nobody. The peon is gone. The gate is chained."
+  },
+  {
+   "id": "ep10_12",
+   "file": "ep10_12.wav",
+   "durationSeconds": 2.08,
+   "sha256": "b226ae41837b0fe088fa61fe98443c3e8da97ab1540fed68df8138e682fa19f5",
+   "role": "NARRATOR",
+   "text": "Your hand is still warm from hers."
+  },
+  {
+   "id": "ep10_13",
+   "file": "ep10_13.wav",
+   "durationSeconds": 3.23,
+   "sha256": "0a5b1d55ccf9aabb9f7898b22d76affac2beb8dacd5f31a35b461b06225f889b",
+   "role": "NARRATOR",
+   "text": "The sky goes dark in seconds. Your phone says two fifty-nine."
+  },
+  {
+   "id": "ep10_14",
+   "file": "ep10_14.wav",
+   "durationSeconds": 4.08,
+   "sha256": "081ab34623d022668e5f6bc060f109b62bb7e6595da8943d2709cffb8855d1c9",
+   "role": "NARRATOR",
+   "text": "You run back inside, up the stairs. One flight. Then the same flight again."
+  },
+  {
+   "id": "ep10_15",
+   "file": "ep10_15.wav",
+   "durationSeconds": 4.51,
+   "sha256": "3419d8104970dac9827c1a4aba56ed651061d6a79224dbe42825a22ff2895f1d",
+   "role": "NARRATOR",
+   "text": "Through the glass of 9B, she's at her desk. And every other desk is full."
+  },
+  {
+   "id": "ep10_16",
+   "file": "ep10_16.wav",
+   "durationSeconds": 2.38,
+   "sha256": "13174cff4f8d6ffac05d4e24d8bc7ff8674b655ebf1b3a576185fe7f055699d0",
+   "role": "NARRATOR",
+   "text": "On the board, under stays, fresh chalk. Twenty-three."
+  },
+  {
+   "id": "ep10_17",
+   "file": "ep10_17.wav",
+   "durationSeconds": 3.24,
+   "sha256": "61435058bc09911c2a22f2b87753b6f61589cc0dda812ca8b4ed7e942d1e4c90",
+   "role": "NARRATOR",
+   "text": "And next to it, chalk is writing a four. By itself."
+  },
+  {
+   "id": "ep10_18",
+   "file": "ep10_18.wav",
+   "durationSeconds": 1.75,
+   "sha256": "c767360778000c77f931451323f244f8018bca93c68c56960d65ebf0de79e3b4",
+   "role": "NARRATOR",
+   "text": "The timetable says period nine. Stay."
+  },
+  {
+   "id": "ep10_19",
+   "file": "ep10_19.wav",
+   "durationSeconds": 2.87,
+   "sha256": "a859833b707a32764d3dcc53231985f64014da575d4cca9f896e58ef125b5160",
+   "role": "NARRATOR",
+   "text": "At the end of the corridor, she's walking toward you."
+  },
+  {
+   "id": "ep10_20",
+   "file": "ep10_20.wav",
+   "durationSeconds": 1.2,
+   "sha256": "be2e7fe8fc85be8b5cbad734acf477686e8c0e130561f47b71fc5d87b078c94a",
+   "role": "NARRATOR",
+   "text": "Your phone. One percent."
+  },
+  {
+   "id": "ep10_21",
+   "file": "ep10_21.wav",
+   "durationSeconds": 3.94,
+   "sha256": "9ebcb337e7a6b58c77f3c6fbe16c3c474058b5e33a679ac87d359c4ef9ca2120",
+   "role": "NARRATOR",
+   "text": "The hand bell is still on its hook. The door is right there."
+  },
+  {
+   "id": "ep10_22",
+   "file": "ep10_22.wav",
+   "durationSeconds": 3.31,
+   "sha256": "bebca38bdcea13b31cdb8ed1fd9da1d29f6b1429b85c48f2d1c26a5aca54dfe4",
+   "role": "NARRATOR",
+   "text": "Then the clock hits three. And the ninth bell rings again."
+  },
+  {
+   "id": "ep10_23",
+   "file": "ep10_23.wav",
+   "durationSeconds": 4.25,
+   "sha256": "e9e0347e8a881afa6e84caaa0558727d48ef74fc2b19470b5f0b21b5a2ae1afd",
+   "role": "NARRATOR",
+   "text": "You can go back into 9B, or call her phone with your last one percent."
+  },
+  {
+   "id": "ep10_24",
+   "file": "ep10_24.wav",
+   "durationSeconds": 1.46,
+   "sha256": "a6e7ab43af4847ac010042b2da84eabff5a6ddecde8a7ca93b28b1fe64da2184",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep08_01",
+   "file": "ep08_01.wav",
+   "durationSeconds": 5.07,
+   "sha256": "b96273402387464262dd52bd9aae8d73922f5ea8ef62905a38d6720da3ff7bbc",
+   "role": "NARRATOR",
+   "text": "In 1994, nobody left this school. And someone has just added your roll number to the list."
+  },
+  {
+   "id": "ep08_02",
+   "file": "ep08_02.wav",
+   "durationSeconds": 3.62,
+   "sha256": "740340afc7395d105cd908b2795e1f5c799b9e79af89aa33e54e839ab9f661da",
+   "role": "NARRATOR",
+   "text": "So, did you tear the page, or did you take the mic?"
+  },
+  {
+   "id": "ep08_03",
+   "file": "ep08_03.wav",
+   "durationSeconds": 3.63,
+   "sha256": "e18b14cdeacaee85555852360e7c51f1d7bb7a17316d947a24ab0086a6fad25e",
+   "role": "NARRATOR",
+   "text": "If you tore the page, you rip it out in one pull."
+  },
+  {
+   "id": "ep08_04",
+   "file": "ep08_04.wav",
+   "durationSeconds": 3.32,
+   "sha256": "f178405596e585f488cf1b1d399a17b2828fd5fe6a8ed1bfbbe6078210304169",
+   "role": "NARRATOR",
+   "text": "On the next page, the same line is writing itself. Forty-one."
+  },
+  {
+   "id": "ep08_05",
+   "file": "ep08_05.wav",
+   "durationSeconds": 1.57,
+   "sha256": "782e8a3ff576130f6cc492ad94ec6675d5dbafe850e401c5aad2135054ef0687",
+   "role": "NARRATOR",
+   "text": "And the next. Every page."
+  },
+  {
+   "id": "ep08_06",
+   "file": "ep08_06.wav",
+   "durationSeconds": 1.32,
+   "sha256": "095cba26cac3b91abf16075f26da02f6aad304fba68f840c5b410da1a2acfd23",
+   "role": "TEACHER",
+   "text": "Pages don't leave either."
+  },
+  {
+   "id": "ep08_07",
+   "file": "ep08_07.wav",
+   "durationSeconds": 2.44,
+   "sha256": "4dba7cfbc5013ae643fae7ed5d8591346b4ddae08083284fecfb1b69b8dbb3cc",
+   "role": "NARRATOR",
+   "text": "The door opens. She's already holding your page."
+  },
+  {
+   "id": "ep08_08",
+   "file": "ep08_08.wav",
+   "durationSeconds": 0.86,
+   "sha256": "7db7c392dfdf2ad811dace86ed2bab48c8993b6d4c8c60694dafd48ea5ae646a",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep08_09",
+   "file": "ep08_09.wav",
+   "durationSeconds": 4.34,
+   "sha256": "f01713778dafdae089b8a1099a8e0f1482e89452b3460bfd0d358fe65c380947",
+   "role": "NARRATOR",
+   "text": "If you took the mic, you press the button. A red light comes on."
+  },
+  {
+   "id": "ep08_10",
+   "file": "ep08_10.wav",
+   "durationSeconds": 1.29,
+   "sha256": "906e45cfce29db6a5a51f822c8aeffcd69fd503e8e72b847d938f4b850e9ed38",
+   "role": "CRUSH",
+   "text": "Tell them school's over."
+  },
+  {
+   "id": "ep08_11",
+   "file": "ep08_11.wav",
+   "durationSeconds": 1.84,
+   "sha256": "1e87e9b3f78d04e1572a53b59802c958049ae02c216d6e0a708bf4b1a7e9b0d0",
+   "role": "NARRATOR",
+   "text": "Your crush whispers in your ear."
+  },
+  {
+   "id": "ep08_12",
+   "file": "ep08_12.wav",
+   "durationSeconds": 1.98,
+   "sha256": "dfed7d9dd62fe28e664bc9f71acd954784f2f7d016778ba3d216ca0efa6212b2",
+   "role": "YOU",
+   "text": "School is over. Everyone can go home."
+  },
+  {
+   "id": "ep08_13",
+   "file": "ep08_13.wav",
+   "durationSeconds": 2.37,
+   "sha256": "809a7be21877d836b413da2d74b58649ffa7be4dc7da6352883a9047af50e400",
+   "role": "NARRATOR",
+   "text": "Your own voice booms across the assembly ground."
+  },
+  {
+   "id": "ep08_14",
+   "file": "ep08_14.wav",
+   "durationSeconds": 2.07,
+   "sha256": "63dc011e43a5ede3e7e3438c89b0b5b5b0146cccbd47dfcb9dffe0ea21d4f3a5",
+   "role": "NARRATOR",
+   "text": "And they listen. Every student turns around."
+  },
+  {
+   "id": "ep08_15",
+   "file": "ep08_15.wav",
+   "durationSeconds": 2.94,
+   "sha256": "0e329af35ff1c488e2e72819bc997df839f3734207a83025a024f7820d025895",
+   "role": "NARRATOR",
+   "text": "But they don't walk to the gate. They walk inside."
+  },
+  {
+   "id": "ep08_16",
+   "file": "ep08_16.wav",
+   "durationSeconds": 4.38,
+   "sha256": "88797cf33c1e2a746fce2aa7d11727c65ae8126197fdeef1ca72bdcfedb285ce",
+   "role": "NARRATOR",
+   "text": "Then the school starts to change. Doors appear in every wall. Every door says 9B."
+  },
+  {
+   "id": "ep08_17",
+   "file": "ep08_17.wav",
+   "durationSeconds": 3.51,
+   "sha256": "d5d5380a700f8065f167ef9ce7f60777598b3a569f55e46e0e50717a2dec7c54",
+   "role": "NARRATOR",
+   "text": "Above the ground, the sky is gone. There's a ceiling. With fans."
+  },
+  {
+   "id": "ep08_18",
+   "file": "ep08_18.wav",
+   "durationSeconds": 3.79,
+   "sha256": "a7847d8f409919a76317870aca4ba0b4c542107c041f46eee3927d2e98faa242",
+   "role": "NARRATOR",
+   "text": "On the desk, your note is lying open. You never took it out."
+  },
+  {
+   "id": "ep08_19",
+   "file": "ep08_19.wav",
+   "durationSeconds": 2.94,
+   "sha256": "b3f13ea59e17b630aa278c51e8b9524b411285441327ee6b5ad0a86ac2f41896",
+   "role": "NARRATOR",
+   "text": "Under your words, someone has written in chalk. I know."
+  },
+  {
+   "id": "ep08_20",
+   "file": "ep08_20.wav",
+   "durationSeconds": 2.37,
+   "sha256": "e0e8696bfb32fe73f92a792890699912133351e805556b0ed43e94082322dab4",
+   "role": "NARRATOR",
+   "text": "Your crush reads it. She doesn't say anything."
+  },
+  {
+   "id": "ep08_21",
+   "file": "ep08_21.wav",
+   "durationSeconds": 1.55,
+   "sha256": "615a0f16f8e3279721d4b206fa73bd2365e821ddc69536b9eddb770ce0d5bed5",
+   "role": "TEACHER",
+   "text": "Nobody says that but me."
+  },
+  {
+   "id": "ep08_22",
+   "file": "ep08_22.wav",
+   "durationSeconds": 3.13,
+   "sha256": "7041fca426b50575a426cac5b73c6d0f5a4e294d1e9f88c18f1ae5cafa7a159a",
+   "role": "NARRATOR",
+   "text": "The door opens. For the first time, she talks to you."
+  },
+  {
+   "id": "ep08_23",
+   "file": "ep08_23.wav",
+   "durationSeconds": 2.57,
+   "sha256": "c4a12ff8c29674542141fe3a30eeb63a39bd5c6e82e65de1c7c5549019444bf7",
+   "role": "NARRATOR",
+   "text": "She holds out a piece of chalk. To you."
+  },
+  {
+   "id": "ep08_24",
+   "file": "ep08_24.wav",
+   "durationSeconds": 2.66,
+   "sha256": "f3245378e1862f46a73834235f9f7548910e5683edd6f9fb5a620d575dcda01d",
+   "role": "NARRATOR",
+   "text": "On the office blackboard, just two words. Period nine."
+  },
+  {
+   "id": "ep08_25",
+   "file": "ep08_25.wav",
+   "durationSeconds": 1.3,
+   "sha256": "b8745c658ff910084ccd9a8a3b706b544b5d3e5fac4a85f2e83c70b139e3e63c",
+   "role": "CRUSH",
+   "text": "Don't. Run."
+  },
+  {
+   "id": "ep08_26",
+   "file": "ep08_26.wav",
+   "durationSeconds": 3.64,
+   "sha256": "6264d53d96749b8530a9516cc8fce8a8513b0c84035b2b235db03b88aa492cea",
+   "role": "NARRATOR",
+   "text": "Your crush pulls at your sleeve. Toward the window, and the gate."
+  },
+  {
+   "id": "ep08_27",
+   "file": "ep08_27.wav",
+   "durationSeconds": 2.85,
+   "sha256": "a8be76de5797ebc4f03c4f43d814ae5502f048533dad6225826ba1fe16d00299",
+   "role": "NARRATOR",
+   "text": "She just waits. The chalk in her hand doesn't shake."
+  },
+  {
+   "id": "ep08_28",
+   "file": "ep08_28.wav",
+   "durationSeconds": 4.06,
+   "sha256": "67085cc5ada3c30a1907a1c032aa71668ce9ad1418ed1043960c6eebf14c8bc8",
+   "role": "NARRATOR",
+   "text": "You can take the chalk from her, or run with your crush for the gate."
+  },
+  {
+   "id": "ep08_29",
+   "file": "ep08_29.wav",
+   "durationSeconds": 1.46,
+   "sha256": "957bf9e9a8a091cd6567ccea07c5273c7538350509601cc6fde5483721913aa1",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep09_01",
+   "file": "ep09_01.wav",
+   "durationSeconds": 5.94,
+   "sha256": "234232c5f9a9247c970ffda441f21d0a8f1d36f2d63b5551057b3700e067a4df",
+   "role": "NARRATOR",
+   "text": "You told the whole school it was over. Now the teacher is holding out a piece of chalk. To you."
+  },
+  {
+   "id": "ep09_02",
+   "file": "ep09_02.wav",
+   "durationSeconds": 3.61,
+   "sha256": "8906adcb3883bb9bf3baed8ea8bac3fd847d4658d81fa4fca421d8b3f36fa914",
+   "role": "NARRATOR",
+   "text": "So, did you take the chalk, or did you run with her?"
+  },
+  {
+   "id": "ep09_03",
+   "file": "ep09_03.wav",
+   "durationSeconds": 4.21,
+   "sha256": "53e38f0acf8b962ca71c8153f97723f9ba0e03c98f7b47a73bdb5bab3c9399ed",
+   "role": "NARRATOR",
+   "text": "If you ran with her, you climb out of the window together and run."
+  },
+  {
+   "id": "ep09_04",
+   "file": "ep09_04.wav",
+   "durationSeconds": 4.69,
+   "sha256": "3210ed5d0f11bb145a84d41ee02a84a197b3b34164a4770ab48a124067e23b45",
+   "role": "NARRATOR",
+   "text": "The gate is a door now. It says 9B. You go through it."
+  },
+  {
+   "id": "ep09_05",
+   "file": "ep09_05.wav",
+   "durationSeconds": 3.62,
+   "sha256": "4bcea3d6c254749f9f2a1ae084884f65173d5c3ff1cb5bff3374c1cc53ad5b56",
+   "role": "NARRATOR",
+   "text": "And you're both sitting in 9B. In the front row. Hands folded."
+  },
+  {
+   "id": "ep09_06",
+   "file": "ep09_06.wav",
+   "durationSeconds": 2.25,
+   "sha256": "908281b184c02bcff1f853e42af025196273fca4a6512e50273d3d121fa30464",
+   "role": "NARRATOR",
+   "text": "Like in the photo on the wall."
+  },
+  {
+   "id": "ep09_07",
+   "file": "ep09_07.wav",
+   "durationSeconds": 0.86,
+   "sha256": "f36aee1a558eebafa6a00f9da9829d4ae341f7163cfe284a86cac27417b50420",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep09_08",
+   "file": "ep09_08.wav",
+   "durationSeconds": 4.82,
+   "sha256": "e2dd339e95797c3ff2d14319fb20ec98a4bb601df3cf2da3d710a69a60e6c3af",
+   "role": "NARRATOR",
+   "text": "If you took the chalk, it's warm. As if someone has been holding it for years."
+  },
+  {
+   "id": "ep09_09",
+   "file": "ep09_09.wav",
+   "durationSeconds": 3.61,
+   "sha256": "57b3254f76481a9af0fb6ffcf6826694737396aa2c87f18665ca42c08d342dc0",
+   "role": "NARRATOR",
+   "text": "You walk to the board. Under period nine, you write one word."
+  },
+  {
+   "id": "ep09_10",
+   "file": "ep09_10.wav",
+   "durationSeconds": 0.38,
+   "sha256": "f06a39f407079f00b1d3e0a95b9ccc81299bf5eeafcc13691e42437bd2a2f4a1",
+   "role": "NARRATOR",
+   "text": "Over."
+  },
+  {
+   "id": "ep09_11",
+   "file": "ep09_11.wav",
+   "durationSeconds": 4.37,
+   "sha256": "8b25b2a3c557e5c029700478abc308d1e0a5162256679e139fc2bbac4bd5308d",
+   "role": "NARRATOR",
+   "text": "Behind you, she lets out a breath. Like she's been holding it for thirty years."
+  },
+  {
+   "id": "ep09_12",
+   "file": "ep09_12.wav",
+   "durationSeconds": 2.08,
+   "sha256": "6b99afe76bc606b861481a904fea27b19a5c118f244d21ffb1bfd29d09f29a58",
+   "role": "NARRATOR",
+   "text": "Then a bell rings. An ordinary bell."
+  },
+  {
+   "id": "ep09_13",
+   "file": "ep09_13.wav",
+   "durationSeconds": 4.37,
+   "sha256": "9e61b7d423d53f8c4ab97b2a9fe4d5cc1db792a6bdba55b4fe6946c908629eac",
+   "role": "NARRATOR",
+   "text": "You open your eyes. You're at a desk in 9B. Sunlight. The fans are spinning."
+  },
+  {
+   "id": "ep09_14",
+   "file": "ep09_14.wav",
+   "durationSeconds": 1.51,
+   "sha256": "fc7ebb8324fc02cdfa4a34c4922b5651153de067b4319eef3ff5c41346bdea53",
+   "role": "NARRATOR",
+   "text": "Your phone says two fifty-two."
+  },
+  {
+   "id": "ep09_15",
+   "file": "ep09_15.wav",
+   "durationSeconds": 1.1,
+   "sha256": "42fa1fa6022d0c89ca6a78a560dabbb3685a281cfe2ce4322602d5b19eaaf95f",
+   "role": "CRUSH",
+   "text": "Did you just fall asleep?"
+  },
+  {
+   "id": "ep09_16",
+   "file": "ep09_16.wav",
+   "durationSeconds": 3.45,
+   "sha256": "609e3d6357dd478afad5b4a52d66331df5d8f8f0a2a82f6b2564536b127bee2a",
+   "role": "NARRATOR",
+   "text": "Your crush is at the board, cleaning it, laughing at you."
+  },
+  {
+   "id": "ep09_17",
+   "file": "ep09_17.wav",
+   "durationSeconds": 2.64,
+   "sha256": "793f1e2b49d7e8f24b60e5c7b163504abff50eb38f9bb7f8bc873a099d352c83",
+   "role": "NARRATOR",
+   "text": "The board is clean. No columns. Just today's date."
+  },
+  {
+   "id": "ep09_18",
+   "file": "ep09_18.wav",
+   "durationSeconds": 2.95,
+   "sha256": "6b3b98ffed28558bd4be192e4c10fbb1a3d5a0bb82084095c8ce49d3d2b16834",
+   "role": "NARRATOR",
+   "text": "On the wall, this year's class photo. Just your class."
+  },
+  {
+   "id": "ep09_19",
+   "file": "ep09_19.wav",
+   "durationSeconds": 4.37,
+   "sha256": "367cb77c46c9a860807792c5070f42ba4966dc22dadfb60a57edcbeff749404b",
+   "role": "NARRATOR",
+   "text": "You walk out together. The corridor has windows again. Every door has its own number."
+  },
+  {
+   "id": "ep09_20",
+   "file": "ep09_20.wav",
+   "durationSeconds": 1.8,
+   "sha256": "80993ccc819afd603d821747645875f66e374eed6257d1f55172fba223a7c4c2",
+   "role": "NARRATOR",
+   "text": "One flight of stairs. Ground floor."
+  },
+  {
+   "id": "ep09_21",
+   "file": "ep09_21.wav",
+   "durationSeconds": 3.82,
+   "sha256": "3c5fbe13c427d3ed2aa5c5a8b53c3d99f944603d0a75e81b5bb6fb2b613f4f9f",
+   "role": "NARRATOR",
+   "text": "At the gate, the peon is just opening it. He nods at you."
+  },
+  {
+   "id": "ep09_22",
+   "file": "ep09_22.wav",
+   "durationSeconds": 0.52,
+   "sha256": "4a53b0604b53084c6f49b915fbe75e4244088ad9051feea38534c5ba5d1e72a8",
+   "role": "CRUSH",
+   "text": "Coming?"
+  },
+  {
+   "id": "ep09_23",
+   "file": "ep09_23.wav",
+   "durationSeconds": 3.42,
+   "sha256": "d59386c7281ae148d07fdc8cfa0317f8d1282fc772782833c05fc0bbb677ba51",
+   "role": "NARRATOR",
+   "text": "Your crush turns around and smiles. It was nothing. A bad dream."
+  },
+  {
+   "id": "ep09_24",
+   "file": "ep09_24.wav",
+   "durationSeconds": 3.96,
+   "sha256": "9a86d677dfd5cbb74cdc502b8ae0bc046acf9957ed8acf992e86fabe9b9cc0b8",
+   "role": "NARRATOR",
+   "text": "Your note is still in your pocket. Folded. You never gave it to her."
+  },
+  {
+   "id": "ep09_25",
+   "file": "ep09_25.wav",
+   "durationSeconds": 2.42,
+   "sha256": "681cddf380570a5407e3bb9751695f487a4ccf474072dc577885b5ef71d4e265",
+   "role": "NARRATOR",
+   "text": "Then, behind you, a hand bell rings. Once."
+  },
+  {
+   "id": "ep09_26",
+   "file": "ep09_26.wav",
+   "durationSeconds": 2.59,
+   "sha256": "fafdb36ecdbbc793e406bf9ae585d75482948bf9713a5b5afa8049eaa6b18153",
+   "role": "NARRATOR",
+   "text": "The peon is right here. His hands are empty."
+  },
+  {
+   "id": "ep09_27",
+   "file": "ep09_27.wav",
+   "durationSeconds": 3.7,
+   "sha256": "d2f5bda6a526a59cae7c2f970e7f87c9cfbe7d1aa94a246935070b470c8a3092",
+   "role": "NARRATOR",
+   "text": "You can look back at the school, or keep walking with your crush."
+  },
+  {
+   "id": "ep09_28",
+   "file": "ep09_28.wav",
+   "durationSeconds": 1.46,
+   "sha256": "8469d276c2207dca3d50bfd2f9e1229e1a485078e0807c221e27a437c2021d4c",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep11_01",
+   "file": "ep11_01.wav",
+   "durationSeconds": 5.95,
+   "sha256": "bad80b7c608165d269f397dcd4db9a8a3791058bdd29048af85ec437e269a4b0",
+   "role": "NARRATOR",
+   "text": "Your crush is back in 9B. The clock just hit three, and the roll call is starting all over again."
+  },
+  {
+   "id": "ep11_02",
+   "file": "ep11_02.wav",
+   "durationSeconds": 3.34,
+   "sha256": "13179800b299795da160b56af5ca3648f8c3c1a21675eb1efb649d0b7a3aedb6",
+   "role": "NARRATOR",
+   "text": "So, did you go back in, or did you call her?"
+  },
+  {
+   "id": "ep11_03",
+   "file": "ep11_03.wav",
+   "durationSeconds": 2.44,
+   "sha256": "eddb3a1c22420977f8c9c9ecfd5fc8794c890c78429283db20e812ec47532ea4",
+   "role": "NARRATOR",
+   "text": "If you called her, you dial. It rings."
+  },
+  {
+   "id": "ep11_04",
+   "file": "ep11_04.wav",
+   "durationSeconds": 3.62,
+   "sha256": "b5cd982377cea3bae01a9a0190d5cb5c8df6f4bcb5f04ab5acf71510095f8eee",
+   "role": "NARRATOR",
+   "text": "Inside 9B, her phone lights up on her desk. She doesn't move."
+  },
+  {
+   "id": "ep11_05",
+   "file": "ep11_05.wav",
+   "durationSeconds": 1.42,
+   "sha256": "f63b23da3c7427863f1e70d7a70c571811e2cb6fcae0f88a1682b47b99c115ca",
+   "role": "TEACHER",
+   "text": "Twenty-three is present."
+  },
+  {
+   "id": "ep11_06",
+   "file": "ep11_06.wav",
+   "durationSeconds": 1.26,
+   "sha256": "7f821249496e2ce4c58d5f938f997a628ee4801970ed780ed870ad98f9874d89",
+   "role": "NARRATOR",
+   "text": "Then someone picks up."
+  },
+  {
+   "id": "ep11_07",
+   "file": "ep11_07.wav",
+   "durationSeconds": 0.97,
+   "sha256": "9f133702652a429df178a674e56c9592f5753fd6fa8487fef2cbabbaedbdbd9e",
+   "role": "NARRATOR",
+   "text": "Your phone dies."
+  },
+  {
+   "id": "ep11_08",
+   "file": "ep11_08.wav",
+   "durationSeconds": 0.86,
+   "sha256": "b1c94a4b57b3318b2b8b5440be78e029d89c0e26bddc0574fd5fff29e9553a77",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep11_09",
+   "file": "ep11_09.wav",
+   "durationSeconds": 5.09,
+   "sha256": "b7fced138d9e95d409408b8897ae8137a251d37feea3c204493d38adb8fb2dd9",
+   "role": "NARRATOR",
+   "text": "If you went back in, you grab the hand bell on your way. You don't know why."
+  },
+  {
+   "id": "ep11_10",
+   "file": "ep11_10.wav",
+   "durationSeconds": 2.73,
+   "sha256": "3fd0f532d23491da76bf375c5ee12fbbd701ab255eda963c23abd67956c2879f",
+   "role": "NARRATOR",
+   "text": "You push open the door. She isn't here yet."
+  },
+  {
+   "id": "ep11_11",
+   "file": "ep11_11.wav",
+   "durationSeconds": 3.88,
+   "sha256": "0ceea76eceeadd4361cc306603c922c6dd915ee4df2c9c207e5f5b65e39fb035",
+   "role": "NARRATOR",
+   "text": "You run down the aisle to your crush's desk and kneel next to her."
+  },
+  {
+   "id": "ep11_12",
+   "file": "ep11_12.wav",
+   "durationSeconds": 2.94,
+   "sha256": "3b538396fbb44fb50b23c3b366eaed2501ac64142e8fc69924184e87183859f8",
+   "role": "NARRATOR",
+   "text": "Only her eyes move. To you. She still knows you."
+  },
+  {
+   "id": "ep11_13",
+   "file": "ep11_13.wav",
+   "durationSeconds": 4.09,
+   "sha256": "04a895ca688fbb6cc7f3369778aadc83628eaf7d1630c1a6df8f19874a270b4c",
+   "role": "NARRATOR",
+   "text": "On every desk, a note has been opened. They all say the same thing."
+  },
+  {
+   "id": "ep11_14",
+   "file": "ep11_14.wav",
+   "durationSeconds": 1.21,
+   "sha256": "1b85bdd2ca25e321cd900a7de7f622bf6140ef1299aa4763afc62a4adb20edd2",
+   "role": "NARRATOR",
+   "text": "I'll tell you tomorrow."
+  },
+  {
+   "id": "ep11_15",
+   "file": "ep11_15.wav",
+   "durationSeconds": 2.38,
+   "sha256": "37ac9727190bd3866c50508524df0efafdb92ce68d776eac948ea80b3b31ab8d",
+   "role": "NARRATOR",
+   "text": "Forty notes. Forty people still waiting for tomorrow."
+  },
+  {
+   "id": "ep11_16",
+   "file": "ep11_16.wav",
+   "durationSeconds": 3.8,
+   "sha256": "5e15a9ad97fd6008c697925e471c909e831e5ca8d58e6e326ba8fd5f5c6e1fbf",
+   "role": "NARRATOR",
+   "text": "Then she walks in. And she looks at the bell in your hand."
+  },
+  {
+   "id": "ep11_17",
+   "file": "ep11_17.wav",
+   "durationSeconds": 3.8,
+   "sha256": "8470a3d7f7b359581b35c1c5baf9480d4c962f6e1f9f2490c07e0ff93ec99fdc",
+   "role": "NARRATOR",
+   "text": "She doesn't stop you. She doesn't even look surprised. She opens the register."
+  },
+  {
+   "id": "ep11_18",
+   "file": "ep11_18.wav",
+   "durationSeconds": 1.5,
+   "sha256": "82378368f4d289dedda9f3893d9e885aed35e2db9d6995ffecde1170e63eeba6",
+   "role": "TEACHER",
+   "text": "Roll number one."
+  },
+  {
+   "id": "ep11_19",
+   "file": "ep11_19.wav",
+   "durationSeconds": 1.12,
+   "sha256": "64dac19575e394acef9ad235dd84f1b73fc0ca267aed4750c8ac36e95ab1f4de",
+   "role": "CHORUS",
+   "text": "Present."
+  },
+  {
+   "id": "ep11_20",
+   "file": "ep11_20.wav",
+   "durationSeconds": 2.94,
+   "sha256": "e915b2eb5070280d382c99f2c479eaf1ea1832ec5c644cba9e67ba439e7cfb30",
+   "role": "NARRATOR",
+   "text": "And she starts the attendance again. From roll number one."
+  },
+  {
+   "id": "ep11_21",
+   "file": "ep11_21.wav",
+   "durationSeconds": 2.26,
+   "sha256": "d12bb6088374adb074201922345e9e5d77998d83f68e4fb6e027443a8e529284",
+   "role": "TEACHER",
+   "text": "\u2026twenty-one\u2026 twenty-two\u2026"
+  },
+  {
+   "id": "ep11_22",
+   "file": "ep11_22.wav",
+   "durationSeconds": 0.64,
+   "sha256": "d3693a196b3f44220f7789838b3db9a4dcc1a6473c9bb4505c547ca8bdb501a3",
+   "role": "NARRATOR",
+   "text": "Twenty-one. Twenty-two."
+  },
+  {
+   "id": "ep11_23",
+   "file": "ep11_23.wav",
+   "durationSeconds": 2.95,
+   "sha256": "007e4fa50b75eeae767a129b98bfce730c1f3b16aa4e6ad900d23151cf1e8ed1",
+   "role": "NARRATOR",
+   "text": "Your crush is fighting it again. Her mouth is opening."
+  },
+  {
+   "id": "ep11_24",
+   "file": "ep11_24.wav",
+   "durationSeconds": 3.19,
+   "sha256": "cf25259675b27e338e5965fc4161ec28078d8ea4c55f8f6460cc888a4ebef6e1",
+   "role": "NARRATOR",
+   "text": "You could answer for her. Say present, in her place."
+  },
+  {
+   "id": "ep11_25",
+   "file": "ep11_25.wav",
+   "durationSeconds": 3.42,
+   "sha256": "4596373a8608829dff65d5d922e31b237f10530d065ebf79eec64bd2d0fad438",
+   "role": "NARRATOR",
+   "text": "Or ring the bell, right here, in the middle of her class."
+  },
+  {
+   "id": "ep11_26",
+   "file": "ep11_26.wav",
+   "durationSeconds": 1.89,
+   "sha256": "c7fa0616373fd3694f5026e9d852b4dba9d1bff445d24be61914003071707f0b",
+   "role": "TEACHER",
+   "text": "Roll number twenty-th\u2026"
+  },
+  {
+   "id": "ep11_27",
+   "file": "ep11_27.wav",
+   "durationSeconds": 1.63,
+   "sha256": "4113a9633ef80c5a40ee3309726a60c602ca1479a6978270bf636e6fdf4fe740",
+   "role": "NARRATOR",
+   "text": "And then, she calls it."
+  },
+  {
+   "id": "ep11_28",
+   "file": "ep11_28.wav",
+   "durationSeconds": 3.42,
+   "sha256": "8478b8e7fc91731c309c157482473b49e5c4a0fdb9e17829c71750dd7508d5df",
+   "role": "NARRATOR",
+   "text": "You can answer for her, or ring the bell in your hand."
+  },
+  {
+   "id": "ep11_29",
+   "file": "ep11_29.wav",
+   "durationSeconds": 1.46,
+   "sha256": "9054113e2eab50b86fd877534f9721d6117dfabdba96adcec5ecb21581486ae2",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep03_01",
+   "file": "ep03_01.wav",
+   "durationSeconds": 5.67,
+   "sha256": "a8b50508b47d85b2ffefd0597b771e949132c69f0b556fe1d1f48119ce86205b",
+   "role": "NARRATOR",
+   "text": "A teacher from 1994 is taking attendance in your classroom. Your crush can't move. And her number is next."
+  },
+  {
+   "id": "ep03_02",
+   "file": "ep03_02.wav",
+   "durationSeconds": 3.62,
+   "sha256": "f3179a292cc0a4414b8d5149d94387821a98f110eefb43e91672044572e2c6bf",
+   "role": "NARRATOR",
+   "text": "So, did you erase the board, or did you drag her out?"
+  },
+  {
+   "id": "ep03_03",
+   "file": "ep03_03.wav",
+   "durationSeconds": 5.09,
+   "sha256": "5dbf04339d48ba3b404b044d54aa9b1a55cef525bc1aca3ef727b187201b0d68",
+   "role": "NARRATOR",
+   "text": "If you dragged her out, you run down the aisle to her. She's as heavy as stone."
+  },
+  {
+   "id": "ep03_04",
+   "file": "ep03_04.wav",
+   "durationSeconds": 3.04,
+   "sha256": "253a806e03f84a287c585120cc6aed8f5acc524989b97d7aaf2945cb3379fadb",
+   "role": "NARRATOR",
+   "text": "You haul her through the back door, into the dark."
+  },
+  {
+   "id": "ep03_05",
+   "file": "ep03_05.wav",
+   "durationSeconds": 3.03,
+   "sha256": "54d30ef8785e065482164f9dfa94b4d5b24261a803b0849d140a5b8f3d5cd046",
+   "role": "NARRATOR",
+   "text": "And you walk in through the front door of 9B."
+  },
+  {
+   "id": "ep03_06",
+   "file": "ep03_06.wav",
+   "durationSeconds": 4.21,
+   "sha256": "32b247d446c2cd5f9d787a3a12b67601bf4dabb895b655d844a734f1c9748d98",
+   "role": "NARRATOR",
+   "text": "Her number is finished on the board. And somehow, she's back at her desk."
+  },
+  {
+   "id": "ep03_07",
+   "file": "ep03_07.wav",
+   "durationSeconds": 0.56,
+   "sha256": "82c22b6bc41c45ec4e55c1dc287ddb85988af95db14ab55d1d31911b690c98a0",
+   "role": "CRUSH",
+   "text": "Present."
+  },
+  {
+   "id": "ep03_08",
+   "file": "ep03_08.wav",
+   "durationSeconds": 0.86,
+   "sha256": "48b1383175f4b5b1b17af32d90ecf0638e6ab07e8bd767cac2759c156b82d604",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep03_09",
+   "file": "ep03_09.wav",
+   "durationSeconds": 4.21,
+   "sha256": "bcf45a2c09b12a243d1849c36a2fa9559e01866b119dd34dd6c188fa258a0f21",
+   "role": "NARRATOR",
+   "text": "If you erased the board, you grab the duster and step up behind her."
+  },
+  {
+   "id": "ep03_10",
+   "file": "ep03_10.wav",
+   "durationSeconds": 4.5,
+   "sha256": "d3f024987e287b3aa23c1d3f290ced435779432d4d9b6d1d6666445ae119a80e",
+   "role": "NARRATOR",
+   "text": "Her back is to you. You wipe her number before she can finish the three."
+  },
+  {
+   "id": "ep03_11",
+   "file": "ep03_11.wav",
+   "durationSeconds": 1.79,
+   "sha256": "b2b626992983b90dc9a3c3af202c337a56e2f32d109c6520a8eaae758b2f8302",
+   "role": "NARRATOR",
+   "text": "The chalk stops. Her hand stops."
+  },
+  {
+   "id": "ep03_12",
+   "file": "ep03_12.wav",
+   "durationSeconds": 5.08,
+   "sha256": "c4e2383db1d95baa4052243ae5bff6fef3e41c46d1893b58c1db4fe3849a5b49",
+   "role": "NARRATOR",
+   "text": "Your crush takes a breath. A real one. She climbs over her desk and runs to you."
+  },
+  {
+   "id": "ep03_13",
+   "file": "ep03_13.wav",
+   "durationSeconds": 2.95,
+   "sha256": "343c2d6d7a79030ddf80075782dce3fb549cad7d39d4942933865eb70012800d",
+   "role": "NARRATOR",
+   "text": "But under the dust, there's older writing on the board."
+  },
+  {
+   "id": "ep03_14",
+   "file": "ep03_14.wav",
+   "durationSeconds": 2.95,
+   "sha256": "7ac497f1c24fe81b1ee2a9e74d834672cac8e41768d3ff36cd731bb1332c2986",
+   "role": "NARRATOR",
+   "text": "It says, period nine ends when the register is closed."
+  },
+  {
+   "id": "ep03_15",
+   "file": "ep03_15.wav",
+   "durationSeconds": 3.52,
+   "sha256": "0680bfca4a6954d9346ed8f5ab78daa3a2925ea9497b86d054caa7c4e6a9bc91",
+   "role": "NARRATOR",
+   "text": "The register is lying open on the desk. Right at her elbow."
+  },
+  {
+   "id": "ep03_16",
+   "file": "ep03_16.wav",
+   "durationSeconds": 2.37,
+   "sha256": "94eb06ce2b64d367333b6644b37de0a2d7effa2f1f19dd3222c766a13e96e621",
+   "role": "NARRATOR",
+   "text": "Then, for the first time, she turns around."
+  },
+  {
+   "id": "ep03_17",
+   "file": "ep03_17.wav",
+   "durationSeconds": 3.23,
+   "sha256": "18e2febd858ce6919e290fd5812c3cbac73bf3040dc1b9b4f12a58747984bccf",
+   "role": "NARRATOR",
+   "text": "Her face is smudged. Exactly like the board you just wiped."
+  },
+  {
+   "id": "ep03_18",
+   "file": "ep03_18.wav",
+   "durationSeconds": 2.58,
+   "sha256": "1ce98d88d765329d8703ce6a529bf175b171cba01de2f56373779f0baca9768c",
+   "role": "NARRATOR",
+   "text": "You did that. You did that to her."
+  },
+  {
+   "id": "ep03_19",
+   "file": "ep03_19.wav",
+   "durationSeconds": 2.86,
+   "sha256": "1d5e9bb1b0cab58d20a170dfe1984ae1f9155cfd53778cdb0da16420853e71e8",
+   "role": "NARRATOR",
+   "text": "Every student in 9B stands up. At the same time."
+  },
+  {
+   "id": "ep03_20",
+   "file": "ep03_20.wav",
+   "durationSeconds": 3.41,
+   "sha256": "d0ee78c1e0c072d3f0d27b983234778ab6db0a7f850c2631a70a1be930f9b29b",
+   "role": "NARRATOR",
+   "text": "She lifts the chalk and circles a number on the board. Forty-one."
+  },
+  {
+   "id": "ep03_21",
+   "file": "ep03_21.wav",
+   "durationSeconds": 0.91,
+   "sha256": "6b170210724dfca1c9ed0d127b88cf2a374b5649550a9b6af9c1fe68c5910170",
+   "role": "NARRATOR",
+   "text": "Your roll number."
+  },
+  {
+   "id": "ep03_22",
+   "file": "ep03_22.wav",
+   "durationSeconds": 1.51,
+   "sha256": "db9ce26806bf485b1787990d968cd20b98b3451452fd338f45b47715cdbd2fe6",
+   "role": "CRUSH",
+   "text": "The back door. Come on."
+  },
+  {
+   "id": "ep03_23",
+   "file": "ep03_23.wav",
+   "durationSeconds": 4.33,
+   "sha256": "eac40394148da1ed2416283d6727233e9138ec91bb8e0171c43c1e598038130b",
+   "role": "NARRATOR",
+   "text": "She's standing between you and the front door. Your crush pulls you toward the back."
+  },
+  {
+   "id": "ep03_24",
+   "file": "ep03_24.wav",
+   "durationSeconds": 3.6,
+   "sha256": "302e8cdd85449837f280e8ed87a5fab3a1a8d5facbbfb20a5a393858052564e0",
+   "role": "NARRATOR",
+   "text": "You look at the open register. Then at the back door."
+  },
+  {
+   "id": "ep03_25",
+   "file": "ep03_25.wav",
+   "durationSeconds": 3.41,
+   "sha256": "ac54f1e5af4d0e10f4a12a733a2e61d77d8a251df3ee7a74e8daf46dddf18435",
+   "role": "NARRATOR",
+   "text": "You can close her register, or run out the back door together."
+  },
+  {
+   "id": "ep03_26",
+   "file": "ep03_26.wav",
+   "durationSeconds": 1.46,
+   "sha256": "beb263b13f4a2d205595b8935a476860ac199d97fab7395a6d2eaa558881d106",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  },
+  {
+   "id": "ep12_01",
+   "file": "ep12_01.wav",
+   "durationSeconds": 5.37,
+   "sha256": "6a762a39e912929bb0c741052937b4fd4caae6a527a42eceebdc4a641524d1ad",
+   "role": "NARRATOR",
+   "text": "Final part. The teacher is calling your crush's number. And her old brass bell is in your hand."
+  },
+  {
+   "id": "ep12_02",
+   "file": "ep12_02.wav",
+   "durationSeconds": 3.63,
+   "sha256": "9192a32bcf083077b31cad57a982dc97e1f90c5a5962a47620a4ab8d6edfd557",
+   "role": "NARRATOR",
+   "text": "So, did you answer for her, or did you ring the bell?"
+  },
+  {
+   "id": "ep12_03",
+   "file": "ep12_03.wav",
+   "durationSeconds": 0.51,
+   "sha256": "c3b7a51f8be584dacf85438f91bf92b4d40c0e6edc53f87e0c76f76c55404c47",
+   "role": "YOU",
+   "text": "Present."
+  },
+  {
+   "id": "ep12_04",
+   "file": "ep12_04.wav",
+   "durationSeconds": 3.33,
+   "sha256": "b956599a2ff3d41535b32e9695531b6ff8db8827ff9610d7c32b046fc8224b14",
+   "role": "NARRATOR",
+   "text": "If you answered for her, you stand up and say it."
+  },
+  {
+   "id": "ep12_05",
+   "file": "ep12_05.wav",
+   "durationSeconds": 3.02,
+   "sha256": "4808f704af20b4bbfeea5cbab98c4bdcad1aaf8cac6352e5195b4fa90b5562e9",
+   "role": "NARRATOR",
+   "text": "Your crush can move again. And the teacher writes forty-one."
+  },
+  {
+   "id": "ep12_06",
+   "file": "ep12_06.wav",
+   "durationSeconds": 3.91,
+   "sha256": "5df848f9f57022a5e995b5b4e79a837fc83b6dfb52d4a471b1e632d64007a5e0",
+   "role": "NARRATOR",
+   "text": "She's at the door, reaching for you. Then the door closes between you."
+  },
+  {
+   "id": "ep12_07",
+   "file": "ep12_07.wav",
+   "durationSeconds": 1.84,
+   "sha256": "e3d21b62d9109c9aff1b8362dd1d78b78f8a10441488c357b8a57c3c70d2c170",
+   "role": "NARRATOR",
+   "text": "And you sit back down. Forever."
+  },
+  {
+   "id": "ep12_08",
+   "file": "ep12_08.wav",
+   "durationSeconds": 0.86,
+   "sha256": "132ecc673bbdc96f17d09b3a49592c2e74fa769fdca91bbe878618db6e0ca1b3",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep12_09",
+   "file": "ep12_09.wav",
+   "durationSeconds": 5.09,
+   "sha256": "1a4fb5ca2463eb82e15bc6b5c54d9a1f98a7eca6e3381331f6346057fb44c4a8",
+   "role": "NARRATOR",
+   "text": "If you rang the bell, you stand up in the middle of her class, and ring it."
+  },
+  {
+   "id": "ep12_10",
+   "file": "ep12_10.wav",
+   "durationSeconds": 2.73,
+   "sha256": "83233343f832c19a572b604e5660715e1e5232dbb77fa2a04bc5cb8c6c62e7c4",
+   "role": "NARRATOR",
+   "text": "The timetable on the door rolls over. Period ten."
+  },
+  {
+   "id": "ep12_11",
+   "file": "ep12_11.wav",
+   "durationSeconds": 2.4,
+   "sha256": "2fd2df675193a7c08f6e5084638c51bf87edcbacf64c1e6b15e2900b36fe8913",
+   "role": "TEACHER",
+   "text": "You rang the bell. So you're the monitor now."
+  },
+  {
+   "id": "ep12_12",
+   "file": "ep12_12.wav",
+   "durationSeconds": 2.74,
+   "sha256": "e1dd536c8efb98a4e87ff43d8891fac4f859b90907697e8c433eadfafccc45ad",
+   "role": "NARRATOR",
+   "text": "She walks to you, and holds out the register."
+  },
+  {
+   "id": "ep12_13",
+   "file": "ep12_13.wav",
+   "durationSeconds": 3.02,
+   "sha256": "208fdba1647f71d790bf2f642a53bac92d43dc2b65459f0b0445f7d6dc6b81e6",
+   "role": "NARRATOR",
+   "text": "It's heavy. Forty-one roll numbers. Every one of them, present."
+  },
+  {
+   "id": "ep12_14",
+   "file": "ep12_14.wav",
+   "durationSeconds": 3.76,
+   "sha256": "b71185d41d1e400d19fbef9218334bc61425a24f2a0fe543f9cf8646f13ffeb1",
+   "role": "NARRATOR",
+   "text": "The monitor takes attendance. So you open it, and you take it."
+  },
+  {
+   "id": "ep12_15",
+   "file": "ep12_15.wav",
+   "durationSeconds": 1.06,
+   "sha256": "b56b9e3f63a015163a6f28c1e138c2b1cf4031203d8fd242aaf2ba3d722a7ac2",
+   "role": "YOU",
+   "text": "Roll number one."
+  },
+  {
+   "id": "ep12_16",
+   "file": "ep12_16.wav",
+   "durationSeconds": 0.95,
+   "sha256": "7b3cc51094f36265410390a1a3b7ffc43d1279617a901282d25884f458dfcd93",
+   "role": "NARRATOR",
+   "text": "Roll number one."
+  },
+  {
+   "id": "ep12_17",
+   "file": "ep12_17.wav",
+   "durationSeconds": 0.59,
+   "sha256": "8ddfb5b244ed1998eaa4d348bc9e111513d3d5b39a53cf512a1cda719e562700",
+   "role": "YOU",
+   "text": "Left."
+  },
+  {
+   "id": "ep12_18",
+   "file": "ep12_18.wav",
+   "durationSeconds": 3.22,
+   "sha256": "3055b470aa490e3f551b33e6ba69250c72e2534ffbdeb90a41e3b3133dd5e20f",
+   "role": "NARRATOR",
+   "text": "And before anyone can answer, you say the word yourself. Left."
+  },
+  {
+   "id": "ep12_19",
+   "file": "ep12_19.wav",
+   "durationSeconds": 2.94,
+   "sha256": "8430fd3af1abba18760151f3a1b6da05d05004b8f830080a4f863dd55d2191aa",
+   "role": "NARRATOR",
+   "text": "Their desk is empty. Only the note is left behind."
+  },
+  {
+   "id": "ep12_20",
+   "file": "ep12_20.wav",
+   "durationSeconds": 3.11,
+   "sha256": "7a22867f68a6cc2285b1e2d6a07cc0a1df6f7cffcda4a2c1b53a1e790367714d",
+   "role": "YOU",
+   "text": "Two. Left. Three. Left. Four. Left."
+  },
+  {
+   "id": "ep12_21",
+   "file": "ep12_21.wav",
+   "durationSeconds": 2.65,
+   "sha256": "7c19acc55059cf934a0e2b101203871dfd732392610386546ac15626239ff1d8",
+   "role": "NARRATOR",
+   "text": "Two, left. Three, left. Four, left. You keep going."
+  },
+  {
+   "id": "ep12_22",
+   "file": "ep12_22.wav",
+   "durationSeconds": 3.23,
+   "sha256": "f9736033a42178cc0cc8e14ba7b55f86a4efc7f58a8e5c231294af2728de670f",
+   "role": "NARRATOR",
+   "text": "With every number, a desk empties. And the windows get lighter."
+  },
+  {
+   "id": "ep12_23",
+   "file": "ep12_23.wav",
+   "durationSeconds": 1.13,
+   "sha256": "edbceceb932de84fdd3736080a508a275710f86d8135aa97f3151487bb1a7aee",
+   "role": "YOU",
+   "text": "Twenty-three. Left."
+  },
+  {
+   "id": "ep12_24",
+   "file": "ep12_24.wav",
+   "durationSeconds": 2.38,
+   "sha256": "f008f36d3b325145143072e98b9ef08958cea93eb1593101233aab2bdac059db",
+   "role": "NARRATOR",
+   "text": "Then twenty-three. You look at your crush. Left."
+  },
+  {
+   "id": "ep12_25",
+   "file": "ep12_25.wav",
+   "durationSeconds": 3.8,
+   "sha256": "55fac615351d449b88f73189842d6655680d75bb46ad12ed4a4057d01bcc579e",
+   "role": "NARRATOR",
+   "text": "She climbs over her desk and runs to you. She's crying and laughing."
+  },
+  {
+   "id": "ep12_26",
+   "file": "ep12_26.wav",
+   "durationSeconds": 3.52,
+   "sha256": "afd0eacd53d737fecb6976343e66961f03cbbb791cfca898d5b97398f23863c5",
+   "role": "NARRATOR",
+   "text": "Forty-one. Your own number. You don't answer it. You don't have to."
+  },
+  {
+   "id": "ep12_27",
+   "file": "ep12_27.wav",
+   "durationSeconds": 1.02,
+   "sha256": "d79436e18730652210fa94fede9ebce6c779d0403246de9db3cb49f7c85ac097",
+   "role": "YOU",
+   "text": "Forty-one. Left."
+  },
+  {
+   "id": "ep12_28",
+   "file": "ep12_28.wav",
+   "durationSeconds": 1.23,
+   "sha256": "c1cf509d9731ae8a1ce5a86c21ebd7b32e513b330fc14d46f232f57b32a919d1",
+   "role": "NARRATOR",
+   "text": "You call it. Left."
+  },
+  {
+   "id": "ep12_29",
+   "file": "ep12_29.wav",
+   "durationSeconds": 3.5,
+   "sha256": "f5b37a05eb0a21af098f7a5729080462efbfe262bd04a1888ad1c2f7c3cc72d7",
+   "role": "NARRATOR",
+   "text": "The teacher's face slowly clears. It's the kind face from the photo."
+  },
+  {
+   "id": "ep12_30",
+   "file": "ep12_30.wav",
+   "durationSeconds": 2.95,
+   "sha256": "c93dac8e9860ef366ce913f7dd010038a982eef4b542b83e1661efc90227fa97",
+   "role": "NARRATOR",
+   "text": "She takes the register back. And she closes it herself."
+  },
+  {
+   "id": "ep12_31",
+   "file": "ep12_31.wav",
+   "durationSeconds": 2.47,
+   "sha256": "470d7bee15f999d373cd9056ff06a67de814ddd0fadd6b494ea348b4d043899a",
+   "role": "NARRATOR",
+   "text": "An ordinary bell rings. Sunlight. It's three o'clock."
+  },
+  {
+   "id": "ep12_32",
+   "file": "ep12_32.wav",
+   "durationSeconds": 4.25,
+   "sha256": "0ae3072bc5a8b1cdc4a72f47b1ee878f61dd7337c6913c574f2009b0684af292",
+   "role": "NARRATOR",
+   "text": "You walk out together. Every door has its own number again, and there are windows."
+  },
+  {
+   "id": "ep12_33",
+   "file": "ep12_33.wav",
+   "durationSeconds": 4.36,
+   "sha256": "d243229d9b1253b25579b7e0ca84879d4caac50fa526dffafd129733061d7320",
+   "role": "NARRATOR",
+   "text": "At the gate, the peon is just opening up. You walk out into the sun."
+  },
+  {
+   "id": "ep12_34",
+   "file": "ep12_34.wav",
+   "durationSeconds": 1.89,
+   "sha256": "0213bd6814bf8db787ef82ec05f64e5fe5687eaa1d56d2675a84c810f495799e",
+   "role": "CRUSH",
+   "text": "Weren't you going to give me something?"
+  },
+  {
+   "id": "ep12_35",
+   "file": "ep12_35.wav",
+   "durationSeconds": 2.86,
+   "sha256": "9fa838b10c7e417512057dab56ac40983c56d30a9ba2c3cdc0dc51537f1656dd",
+   "role": "NARRATOR",
+   "text": "Your crush stops. She says you had something for her."
+  },
+  {
+   "id": "ep12_36",
+   "file": "ep12_36.wav",
+   "durationSeconds": 2.86,
+   "sha256": "47d2f9bc49b3b5af22ddea79f83a8be4deaf6c623942d3b055af2bb2ce0dc169",
+   "role": "NARRATOR",
+   "text": "Your pocket is empty. The note is gone."
+  },
+  {
+   "id": "ep12_37",
+   "file": "ep12_37.wav",
+   "durationSeconds": 2.86,
+   "sha256": "703c1e95e07bd8ffedcee1796ca2a80429d6a4822b51262065839e461b34dd82",
+   "role": "NARRATOR",
+   "text": "You don't need it now. She takes your hand anyway."
+  },
+  {
+   "id": "ep12_38",
+   "file": "ep12_38.wav",
+   "durationSeconds": 2.87,
+   "sha256": "526da342e96008736378134f07cc86f8e65d3c39e43f09dff184caf46cc8fc10",
+   "role": "NARRATOR",
+   "text": "Up in 9B, the board has been wiped clean. Almost."
+  },
+  {
+   "id": "ep02_01",
+   "file": "ep02_01.wav",
+   "durationSeconds": 6.55,
+   "sha256": "88e30898a59428fd21172767c9a651188cd432e2af4f19bfe87f6e55063d4499",
+   "role": "NARRATOR",
+   "text": "You stayed after school for your crush. Then a ninth bell rang, and a teacher from 1994 walked in to take attendance."
+  },
+  {
+   "id": "ep02_02",
+   "file": "ep02_02.wav",
+   "durationSeconds": 3.63,
+   "sha256": "0d80e6a0301d56e10cd50ceb926fddcb065e66ce3c29cbf38235ad9bf4833584",
+   "role": "NARRATOR",
+   "text": "So, did you open the door, or did you ring the bell?"
+  },
+  {
+   "id": "ep02_03",
+   "file": "ep02_03.wav",
+   "durationSeconds": 4.37,
+   "sha256": "206582fe648d621c2c23feff1dfc35825f9bbd03be475f486281bf77703c1d66",
+   "role": "NARRATOR",
+   "text": "If you rang the bell, you grab it off its hook and swing it hard."
+  },
+  {
+   "id": "ep02_04",
+   "file": "ep02_04.wav",
+   "durationSeconds": 2.53,
+   "sha256": "7988b49576b8e4b1aa84aa7e959c247d0eb4fe5817a20d49fcff9949f5d8ae2f",
+   "role": "NARRATOR",
+   "text": "For a second, it works. She stops counting."
+  },
+  {
+   "id": "ep02_05",
+   "file": "ep02_05.wav",
+   "durationSeconds": 3.03,
+   "sha256": "e26f10efadb8a81c9f0043ee1c0d1a24450268f073ecde70f8a517d67937f559",
+   "role": "NARRATOR",
+   "text": "Then the timetable on the door changes again. Period ten."
+  },
+  {
+   "id": "ep02_06",
+   "file": "ep02_06.wav",
+   "durationSeconds": 2.73,
+   "sha256": "81ca891f93f87aef8b28aa7e38c1691fe9aed2b4386c4a66666abc54404b993f",
+   "role": "NARRATOR",
+   "text": "Every face in 9B turns to look at you."
+  },
+  {
+   "id": "ep02_07",
+   "file": "ep02_07.wav",
+   "durationSeconds": 2.4,
+   "sha256": "535078363cb93a18addd5cb1f54f8e4035e3e6d8f57d8ba5d5e3117dbe9080f9",
+   "role": "TEACHER",
+   "text": "You rang the bell. So you're the monitor now."
+  },
+  {
+   "id": "ep02_08",
+   "file": "ep02_08.wav",
+   "durationSeconds": 0.98,
+   "sha256": "e57234346ea017c12867cda0acef264d58f143dbd26a66332a30b02775669974",
+   "role": "NARRATOR",
+   "text": "The door opens."
+  },
+  {
+   "id": "ep02_09",
+   "file": "ep02_09.wav",
+   "durationSeconds": 0.86,
+   "sha256": "0ee7adf9db85dd82f6274e914e0dc6a0d7bbbcea7f19a476fe8a4923eadb51d3",
+   "role": "NARRATOR",
+   "text": "Let's rewind."
+  },
+  {
+   "id": "ep02_10",
+   "file": "ep02_10.wav",
+   "durationSeconds": 3.91,
+   "sha256": "1517382160ca93c3981ee2fae000d8580973841516587ed655adba453f8fdb39",
+   "role": "NARRATOR",
+   "text": "If you opened the door, you push it so hard the glass rattles."
+  },
+  {
+   "id": "ep02_11",
+   "file": "ep02_11.wav",
+   "durationSeconds": 3.33,
+   "sha256": "f69365145ac505b8668ff693a96c4d2f947abc0ea54839d2ddb27891d2a635ea",
+   "role": "NARRATOR",
+   "text": "Thirty heads turn to look at you. The teacher stops mid-word."
+  },
+  {
+   "id": "ep02_12",
+   "file": "ep02_12.wav",
+   "durationSeconds": 3.22,
+   "sha256": "58e7b8c4b04e54e23c9152ff35216083c132bc1079d6e9532a03d822bc80ea3d",
+   "role": "NARRATOR",
+   "text": "Your crush closes her mouth. Only her eyes move. To you."
+  },
+  {
+   "id": "ep02_13",
+   "file": "ep02_13.wav",
+   "durationSeconds": 3.81,
+   "sha256": "77956f444b5b43b2dbd25e65ca78a82d98d3066369ba8f8596ac077cb9140810",
+   "role": "NARRATOR",
+   "text": "Up close, the students don't breathe. The dust in the air doesn't fall."
+  },
+  {
+   "id": "ep02_14",
+   "file": "ep02_14.wav",
+   "durationSeconds": 1.44,
+   "sha256": "284c0bff832a729b47c49906ce7ce9201819d83285a50871181d9de9402868cd",
+   "role": "TEACHER",
+   "text": "Roll number twenty-three."
+  },
+  {
+   "id": "ep02_15",
+   "file": "ep02_15.wav",
+   "durationSeconds": 1.19,
+   "sha256": "edebedb13a918880236ed9d14ccac12c841b09f12e4a4c51979814e4a67fcb56",
+   "role": "NARRATOR",
+   "text": "She calls it again."
+  },
+  {
+   "id": "ep02_16",
+   "file": "ep02_16.wav",
+   "durationSeconds": 1.22,
+   "sha256": "50915cad0eaca1d301fcaf3e871819dbcfddd1175a130bdaac0fce340f4f686f",
+   "role": "NARRATOR",
+   "text": "Your crush doesn't answer."
+  },
+  {
+   "id": "ep02_17",
+   "file": "ep02_17.wav",
+   "durationSeconds": 0.81,
+   "sha256": "8e5f70019d08e8859ee702595f229f16dfd547d562be295f6a13d3d7acd66fd0",
+   "role": "TEACHER",
+   "text": "No answer."
+  },
+  {
+   "id": "ep02_18",
+   "file": "ep02_18.wav",
+   "durationSeconds": 4.35,
+   "sha256": "74e857a5515045fa2e03e3151a349a2ae643916f073aa601c0d5e5a227b72c0c",
+   "role": "NARRATOR",
+   "text": "She turns to the board, two steps from you. Two columns. Present. And stays."
+  },
+  {
+   "id": "ep02_19",
+   "file": "ep02_19.wav",
+   "durationSeconds": 3.8,
+   "sha256": "db6183e96867761067e58eb8d5b89366edb553776ac70990bb532c8908c0b2bd",
+   "role": "NARRATOR",
+   "text": "Under stays, there are already twenty-two roll numbers. Old chalk. Yellow with age."
+  },
+  {
+   "id": "ep02_20",
+   "file": "ep02_20.wav",
+   "durationSeconds": 4.23,
+   "sha256": "3f2961676ed2aff5eaf9ebec568bb8b71aa74326c194259777ed019360fd19ae",
+   "role": "NARRATOR",
+   "text": "She picks up a new piece of chalk and starts writing. A two."
+  },
+  {
+   "id": "ep02_21",
+   "file": "ep02_21.wav",
+   "durationSeconds": 3.51,
+   "sha256": "09c308ba8f73e78af61954d674e17044cb62216e4ff9c0f3758d1b48681eb4f6",
+   "role": "NARRATOR",
+   "text": "You remember the torn page. Never erase the board while she is\u2026"
+  },
+  {
+   "id": "ep02_22",
+   "file": "ep02_22.wav",
+   "durationSeconds": 1.74,
+   "sha256": "1c579e96ee76e9f5063b6df89b9342908906742721d4b6c618ff418438c48489",
+   "role": "NARRATOR",
+   "text": "And the rest was torn off."
+  },
+  {
+   "id": "ep02_23",
+   "file": "ep02_23.wav",
+   "durationSeconds": 3.68,
+   "sha256": "6298dec8d65259f24d792dcfb13616273fc1f747d0b8f8a4e3a961744511e902",
+   "role": "NARRATOR",
+   "text": "Your crush is six desks away, by the window. She still can't move."
+  },
+  {
+   "id": "ep02_24",
+   "file": "ep02_24.wav",
+   "durationSeconds": 2.87,
+   "sha256": "25e63b33461f05dd3a65b3f9c596c9a78bafe7924845b41eb9aa2ebc81ea958c",
+   "role": "NARRATOR",
+   "text": "The duster is on her desk. One step from you."
+  },
+  {
+   "id": "ep02_25",
+   "file": "ep02_25.wav",
+   "durationSeconds": 4.63,
+   "sha256": "3aac0d390774ccfded46f9679b5f733089b56c9c78eebe5f847587690f461da8",
+   "role": "NARRATOR",
+   "text": "And at the back of the class, the back door is open. Dark, but open."
+  },
+  {
+   "id": "ep02_26",
+   "file": "ep02_26.wav",
+   "durationSeconds": 2.3,
+   "sha256": "dc1d2fb86e6bdc501d2e08b040ecf0b360d612a1068a3b690f65f397342b8154",
+   "role": "NARRATOR",
+   "text": "She finishes the two. She starts the three."
+  },
+  {
+   "id": "ep02_27",
+   "file": "ep02_27.wav",
+   "durationSeconds": 5.99,
+   "sha256": "e858d9611e943adba41e977cb47e49ca8f768030c37035990c6274c7ee7a46c0",
+   "role": "NARRATOR",
+   "text": "You can erase the board behind her back, or run to your crush and drag her out the back door."
+  },
+  {
+   "id": "ep02_28",
+   "file": "ep02_28.wav",
+   "durationSeconds": 1.47,
+   "sha256": "149982a4e11813b96fb8b6616b15c63308d5dd93f94987c134ad3fb9729d9e6f",
+   "role": "NARRATOR",
+   "text": "So, what do you do?"
+  }
+ ],
+ "note": "Per-line clips cut at the line boundaries of the mastered Reel 1 track (Horror/stories/extra-period/voice/reel-01-voice.wav)."
+}

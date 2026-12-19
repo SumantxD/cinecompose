@@ -1,3 +1,5 @@
+import type { ExpressionName } from '../characters/face'
+import type { EvilFaceCue } from '../characters/evilFace'
 export type Vec3 = [number, number, number]
 
 /** Camera presets. Behaviour lives in cinematic/presets.ts — scenes only pick one. */
@@ -61,6 +63,8 @@ export interface Shot {
   exposure?: number
   /** Soft cool fill riding on the camera (film "eye light") so close subjects read. 0 = off. */
   eyeLight?: number
+  /** Optional source-image placeholder for a reference study. Never recovered 3D geometry. */
+  reference?: import('../reference/compose').ReferenceFrame
   /** Camera roll in radians (Dutch angle, CAM-10). Keep under 0.12. */
   roll?: number
   rollTo?: number
@@ -71,12 +75,24 @@ export interface Shot {
 
 export type LightMode = 'off' | 'on' | 'flicker' | 'dying'
 
+/** Malo reel UI drawn by the Reels exporter: branch pill, VHS rewind, choice tags with leader lines to real objects. */
+export interface ReelOverlay {
+  pills?: { from: number; to: number; text: string; badge?: string; color?: string }[]
+  rewinds?: { at: number; duration: number }[]
+  /** Final part: fade to black and a title card ("THE END") from `at`. */
+  end?: { at: number; text: string }
+  /** A consequence card over a darkened frame, only where a losing branch's outcome isn't obvious from the picture. */
+  notes?: { from: number; to: number; text: string }[]
+  /** A tag pops in at `from` at screen (x, y) fractions, a leader line to a glowing dot on `anchor` (world); docks to the top row at `dock`. */
+  tags?: { from: number; to?: number; dock?: number; label: string; badge: string; color: string; anchor: Vec3; x: number; y: number }[]
+}
+
 /** A timed event on the scene clock (seconds from scene start). */
 export type Cue =
   | { at: number; action: 'light'; target: string; mode: LightMode }
-  | { at: number; action: 'entity'; target: string; visible: boolean; position?: Vec3; tilt?: number; speed?: number; from?: Vec3; shadowOnly?: boolean; rotationY?: number; anim?: string; headYaw?: number; keep?: boolean; face?: boolean; feetForward?: boolean; smile?: boolean }
+  | { at: number; action: 'entity'; target: string; visible: boolean; position?: Vec3; tilt?: number; speed?: number; from?: Vec3; shadowOnly?: boolean; rotationY?: number; anim?: string; headYaw?: number; keep?: boolean; face?: boolean; feetForward?: boolean; smile?: boolean; expression?: ExpressionName; evil?: EvilFaceCue | false; hold?: string }
   | { at: number; action: 'train'; target: string; from: Vec3; to: Vec3; duration: number }
-  | { at: number; action: 'sfx'; sound: string; volume?: number; position?: Vec3; rate?: number }
+  | { at: number; action: 'sfx'; sound: string; volume?: number; position?: Vec3; rate?: number; duration?: number }
   | { at: number; action: 'ambience'; sound: string; volume: number; fade?: number }
   | { at: number; action: 'title'; visible: boolean }
   | { at: number; action: 'fade'; to: number; duration: number }
@@ -119,7 +135,7 @@ export type AntiAliasing = 'none' | 'msaa' | 'smaa'
 export type AoQuality = 'performance' | 'low' | 'medium' | 'high' | 'ultra'
 export type ShadowType = 'basic' | 'pcf' | 'pcf-soft'
 export type ToneMapping = 'aces' | 'neutral' | 'none'
-export type HdriId = 'moonless_golf'
+export type HdriId = 'moonless_golf' | 'kloppenheim_02_puresky'
 
 export interface RenderSettings {
   profile: QualityProfile
@@ -141,7 +157,20 @@ export interface RenderSettings {
   chromatic: { enabled: boolean; offset: number }
   godRays: { enabled: boolean; position: Vec3; intensity: number; density: number; decay: number }
   /** Local, provenance-recorded HDRI; omit for the environments' procedural night fill. */
-  environment?: { hdri: HdriId; intensity: number; rotation: number }
+  environment?: { hdri: HdriId; intensity: number; rotation: number; background?: boolean; backgroundIntensity?: number; backgroundBlurriness?: number; backgroundRotation?: number }
+}
+
+export interface ForestSettings {
+  seed: number
+  density: number
+  textureScale: number
+  normalStrength: number
+  /** Physical bump amplitude in metres. Optional for older saved forest scenes. */
+  relief?: number
+  wetness: number
+  wind: number
+  mist: number
+  puddles: boolean
 }
 
 /** JSON-friendly partial authoring form. Missing fields retain the legacy rendering baseline. */
@@ -183,12 +212,12 @@ export interface SceneConfig {
   lighting: { ambientIntensity: number; fogDensity: number; exposure?: number; fogColor?: string; moon?: number; /** image-based fill (NightSky) intensity */ gi?: number }
   /** Optional rendering-quality authoring. Omitted scenes retain the legacy image. */
   rendering?: RenderSettingsPatch
-  audio: { ambience: { sound: string; volume: number }[]; music: string | null }
+  audio: { ambience: { sound: string; volume: number }[]; music: string | null; backgroundVolume?: number; /** Remaining bed level during speech; default 0.7. */ ducking?: number; orchestration?: import('../audio/orchestration').AdaptiveScorePlan }
   cues: Cue[]
   /** Optional environmental effects authored in the Studio. Empty by default. */
   effects?: EnvironmentEffect[]
   /** Set dressing selected by the story branch. */
-  props?: { horse?: 'room' | 'carried' | 'meera' | 'absent' | 'inventory'; footprints?: boolean; cassette?: boolean; paperBurn?: { at: number; duration: number }; groundMist?: GroundMistConfig; rain?: RainConfig; world?: import('../world/types').SceneSpecification }
+  props?: { reel?: ReelOverlay; rollCall?: import('../roll-call/types').RollCallTrack; acting?: Record<string, import('../characters/performance').FacePerformanceSettings>; house?: { interior?: boolean; photo?: boolean; photoBack?: boolean | { at: number } }; horse?: 'room' | 'carried' | 'meera' | 'absent' | 'inventory'; footprints?: boolean; cassette?: boolean; paperBurn?: { at: number; duration: number }; groundMist?: GroundMistConfig; rain?: RainConfig; forest?: ForestSettings; referenceStudy?: import('../reference/compose').ReferenceStudy; choreography?: import('./choreography').ChoreographyPlan; characterChoreography?: import('./characterChoreography').CharacterSequence; cce?: import('../cce/types').CceTrack; world?: import('../world/types').SceneSpecification }
   /** Technique macros (cinematic/techniques.ts) — expanded into cues at build time. */
   techniques?: import('./techniques').TechniqueUse[]
 }

@@ -5,7 +5,8 @@ import { periodMaterial } from './DomesticProps'
 export type HeadRole = 'aarav' | 'meera' | 'driver'
 
 /** Attachments use normalized actor-head coordinates. Licensed models can use this same slot. */
-export function HeadDetails({ role, material, children }: { role: HeadRole; material: THREE.Material; children?: ReactNode }) {
+export function HeadDetails({ role, material, children, cap }: { role: HeadRole; material: THREE.Material; children?: ReactNode; cap?: ReactNode }) {
+  if (cap) return <group name='head-accessories'>{cap}{children}</group>
   return <group name='head-accessories'>
     <mesh position={[0, 0.1, -0.012]} scale={[0.92, 0.95, 1.05]} material={material} castShadow>
       <sphereGeometry args={[0.104, 20, 12, 0, Math.PI * 2, 0, 1.75]} />

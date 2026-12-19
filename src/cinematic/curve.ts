@@ -108,6 +108,12 @@ function segmentRuntime(path: CameraPath, index: number) {
   return runtimes[index]
 }
 
+export function sampleSceneCamera(shots: Shot[], time: number) {
+  let start = 0, index = 0
+  while (index < shots.length - 1 && time >= start + shots[index].duration) start += shots[index++].duration
+  return sampleShot(shots[index], time - start)
+}
+
 export function sampleShot(shot: Shot, t: number) {
   if (shot.type === 'static' || shot.type === 'security') {
     const initial = shot.path?.nodes[0]

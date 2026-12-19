@@ -1,0 +1,222 @@
+{
+  "sceneId": "rc04_rewind",
+  "environment": "roll-call",
+  "duration": 2.0,
+  "shots": [
+    {
+      "type": "track_lateral",
+      "from": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_0",
+      "duration": 0.4
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        -0.1488,
+        0.913,
+        0.664
+      ],
+      "to": [
+        -0.16,
+        0.9199999999999999,
+        0.7200000000000001
+      ],
+      "lookAt": [
+        0,
+        0.82,
+        -0.08
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rewind_1",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        0.2718,
+        1.4651,
+        0.1965
+      ],
+      "to": [
+        0.29000000000000004,
+        1.47,
+        0.27
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_2",
+      "duration": 0.4
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_3",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        -0.1982,
+        1.4751,
+        0.8565
+      ],
+      "to": [
+        -0.18,
+        1.48,
+        0.93
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_4",
+      "duration": 0.4
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 0,
+      "action": "sfx",
+      "sound": "house_light_cut",
+      "volume": 0.22
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 4,
+      "branch": "rewind",
+      "cuts": [
+        {
+          "room": "office",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "grab",
+          "lens": "wide",
+          "prop": "tray",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.6684491978609626
+          ]
+        },
+        {
+          "room": "office",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "grab",
+          "lens": "insert",
+          "prop": "tray",
+          "lettering": [],
+          "progress": [
+            0.6684491978609626,
+            0.3315508021390374
+          ]
+        },
+        {
+          "room": "office",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "grab",
+          "lens": "face",
+          "prop": "tray",
+          "lettering": [],
+          "progress": [
+            0.3315508021390374,
+            0.0
+          ]
+        },
+        {
+          "room": "office",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "fall",
+          "lens": "wide",
+          "prop": "tray",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.6358974358974359
+          ]
+        },
+        {
+          "room": "office",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "fall",
+          "lens": "face",
+          "prop": "tray",
+          "lettering": [],
+          "progress": [
+            0.6358974358974359,
+            0.3333333333333333
+          ]
+        }
+      ]
+    }
+  }
+}

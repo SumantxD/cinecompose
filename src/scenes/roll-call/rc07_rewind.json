@@ -1,0 +1,222 @@
+{
+  "sceneId": "rc07_rewind",
+  "environment": "roll-call",
+  "duration": 2.0,
+  "shots": [
+    {
+      "type": "track_lateral",
+      "from": [
+        0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_0",
+      "duration": 0.4
+    },
+    {
+      "type": "slow_push",
+      "from": [
+        0.0812,
+        1.193,
+        0.744
+      ],
+      "to": [
+        0.07,
+        1.2000000000000002,
+        0.8
+      ],
+      "lookAt": [
+        0.23,
+        1.1,
+        0
+      ],
+      "fov": 41,
+      "fovPortrait": 50,
+      "id": "rewind_1",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        0.2718,
+        1.4651,
+        0.1965
+      ],
+      "to": [
+        0.29000000000000004,
+        1.47,
+        0.27
+      ],
+      "lookAt": [
+        0.03,
+        1.4,
+        -0.78
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_2",
+      "duration": 0.4
+    },
+    {
+      "type": "track_lateral",
+      "from": [
+        -0.6980999999999999,
+        1.435,
+        2.8085
+      ],
+      "to": [
+        -0.67,
+        1.47,
+        3.05
+      ],
+      "lookAt": [
+        0,
+        0.97,
+        -0.4
+      ],
+      "fov": 44,
+      "fovPortrait": 53,
+      "id": "rewind_3",
+      "duration": 0.4
+    },
+    {
+      "type": "static",
+      "from": [
+        -0.1982,
+        1.4751,
+        0.8565
+      ],
+      "to": [
+        -0.18,
+        1.48,
+        0.93
+      ],
+      "lookAt": [
+        -0.44,
+        1.41,
+        -0.12
+      ],
+      "fov": 34,
+      "fovPortrait": 43,
+      "id": "rewind_4",
+      "duration": 0.4
+    }
+  ],
+  "lighting": {
+    "ambientIntensity": 0.52,
+    "fogDensity": 0.013,
+    "exposure": 0.9
+  },
+  "audio": {
+    "ambience": [
+      {
+        "sound": "hum",
+        "volume": 0.065
+      }
+    ],
+    "music": null
+  },
+  "cues": [
+    {
+      "at": 0,
+      "action": "sfx",
+      "sound": "house_light_cut",
+      "volume": 0.22
+    }
+  ],
+  "props": {
+    "rollCall": {
+      "reel": 7,
+      "branch": "rewind",
+      "cuts": [
+        {
+          "room": "bus",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "reach",
+          "lens": "wide",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.6666666666666666
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "reach",
+          "lens": "insert",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.6666666666666666,
+            0.3333333333333333
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "prefect",
+          "people": [
+            "prefect"
+          ],
+          "action": "reach",
+          "lens": "face",
+          "prop": "handle",
+          "lettering": [],
+          "progress": [
+            0.3333333333333333,
+            0.0
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "pull",
+          "lens": "wide",
+          "prop": "wheel",
+          "lettering": [],
+          "progress": [
+            1.0,
+            0.6306818181818182
+          ]
+        },
+        {
+          "room": "bus",
+          "role": "vihaan",
+          "people": [
+            "vihaan"
+          ],
+          "action": "pull",
+          "lens": "face",
+          "prop": "wheel",
+          "lettering": [],
+          "progress": [
+            0.6306818181818182,
+            0.3352272727272727
+          ]
+        }
+      ]
+    }
+  }
+}

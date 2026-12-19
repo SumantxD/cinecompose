@@ -1,0 +1,41 @@
+[  0.00-  4.62] So, did you listen to them, or did you open the door before they caught you?
+[  5.32-  8.48] If you chose to listen, you slowly take your hand off the handle.
+[  8.98- 10.32] They finally reach you.
+[ 10.56- 12.68] You did the right thing, listening to us.
+[ 13.12- 14.58] You beg them to let you go home.
+[ 15.42- 16.70] Then another one steps closer.
+[ 17.26- 18.18] You're never going home.
+[ 18.82- 19.84] This is your home now.
+[ 20.72- 21.42] Let's rewind.
+[ 22.24- 24.92] If you chose to open the door, there's no time to think.
+[ 25.40- 28.80] You throw it open, rush inside, and slam it shut behind you.
+[ 28.80- 31.48] On the other side, one of them pounds on the door.
+[ 32.18- 33.86] No, this can't be happening.
+[ 34.48- 36.40] You turn around, the control room.
+[ 36.94- 38.18] It's nothing like you expected.
+[ 38.82- 41.20] Dozens of screens show every corner of the station,
+[ 41.70- 43.24] and people you've never seen before.
+[ 43.74- 45.68] Below them, a huge control panel.
+[ 46.36- 48.06] Doors, lights, even the trains.
+[ 48.76- 50.78] Suddenly, one of the screens flickers on.
+[ 51.30- 52.58] You recognize him instantly.
+[ 53.16- 55.46] The train driver, he looks into the camera.
+[ 55.96- 58.76] If you're watching this, it means the guards have failed.
+[ 59.32- 62.00] And if you're here, it's because you missed the last train.
+[ 62.62- 64.92] Every night, someone misses the last train
+[ 64.92- 66.18] and ends up here.
+[ 66.52- 68.28] He points at the screens behind him.
+[ 68.62- 70.12] The ones you've met are the guards.
+[ 70.62- 72.20] They make sure no one ever leaves.
+[ 72.78- 74.84] Those who make the wrong choice disappear.
+[ 75.44- 77.82] In 1998, I drove the last train.
+[ 78.30- 79.30] I ended up here too.
+[ 79.82- 82.10] I made it to this room, but I chose wrong.
+[ 82.66- 84.82] Before they got me, I locked some of the controls.
+[ 85.38- 88.46] They run the station now, but they never broke what I set up.
+[ 88.92- 92.00] To get out, find the button that opens the emergency exits.
+[ 92.84- 95.06] But be careful, you only get one chance.
+[ 95.60- 96.64] The screen goes black.
+[ 97.08- 98.74] You look at the panel and see a warning.
+[ 99.36-101.10] Only one command can be activated.
+[101.66-102.94] Every mistake is final.

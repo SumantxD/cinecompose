@@ -1,0 +1,359 @@
+{
+ "reel": "reel-04",
+ "duration": 104.25,
+ "script_duration": 97.0,
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 5.9,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You wiped her board while she was writing. Now her face is smudged, and she has circled your roll number.",
+   "beat": [
+    0.0,
+    5.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-you-wiped-her-board-while-she-was-writin-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 6.8,
+   "end": 10.05,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "So, did you close the register, or did you run together?",
+   "beat": [
+    0.0,
+    4.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-so-did-you-close-the-register-or-did-you-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 10.81,
+   "end": 14.65,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "If you closed the register, you lunge past her and slam it shut.",
+   "beat": [
+    4.0,
+    8.0
+   ],
+   "late_by": 0.01,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-if-you-closed-the-register-you-lunge-pas-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 15.18,
+   "end": 17.54,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Daylight floods the windows. The fans start again.",
+   "beat": [
+    8.0,
+    12.0
+   ],
+   "late_by": 0.38,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-daylight-floods-the-windows-the-fans-sta-ea4d7a-s199.wsola-3873d97b.wav"
+  },
+  {
+   "start": 18.8,
+   "end": 23.22,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your crush looks right through you. Then she walks out, and down to the gate.",
+   "beat": [
+    12.0,
+    16.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-your-crush-looks-right-through-you-then--ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 23.98,
+   "end": 27.22,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "And you're sitting at a desk. In a uniform from 1994.",
+   "beat": [
+    16.0,
+    20.0
+   ],
+   "late_by": 1.18,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-and-you-re-sitting-at-a-desk-in-a-unifor-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 27.75,
+   "end": 29.61,
+   "role": "TEACHER",
+   "filter": "none",
+   "text": "Roll number forty-one.",
+   "beat": [
+    20.0,
+    23.0
+   ],
+   "late_by": 0.95,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/TEACHER-vivian-roll-number-forty-one--2e2fe7.capped.post.wav"
+  },
+  {
+   "start": 30.11,
+   "end": 30.54,
+   "role": "YOU",
+   "filter": "none",
+   "text": "Present.",
+   "beat": [
+    20.0,
+    23.0
+   ],
+   "late_by": 3.31,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/YOU-aiden-present--e62ebb.capped.post.wav"
+  },
+  {
+   "start": 31.3,
+   "end": 32.08,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Let's rewind.",
+   "beat": [
+    24.0,
+    26.0
+   ],
+   "late_by": 0.5,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-let-s-rewind--ea4d7a-s198.wsola-0c307442.wav"
+  },
+  {
+   "start": 32.84,
+   "end": 37.85,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "If you ran together, you run down the window aisle, hand in hand, to the back door.",
+   "beat": [
+    26.0,
+    30.0
+   ],
+   "late_by": 0.04,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-if-you-ran-together-you-run-down-the-win-ea4d7a.wsola-3873d97b.wav"
+  },
+  {
+   "start": 38.38,
+   "end": 40.55,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Into the dark. You don't let go.",
+   "beat": [
+    30.0,
+    34.0
+   ],
+   "late_by": 1.58,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-into-the-dark-you-don-t-let-go--ea4d7a-s198.wsola-3873d97b.wav"
+  },
+  {
+   "start": 41.08,
+   "end": 45.49,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You come out into the corridor. But it's longer than before. Every door says 9B.",
+   "beat": [
+    34.0,
+    38.0
+   ],
+   "late_by": 0.28,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-you-come-out-into-the-corridor-but-it-s--ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 46.02,
+   "end": 50.28,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Fresh paint. A brand new bell. And a calendar on the wall. March, 1994.",
+   "beat": [
+    38.0,
+    43.0
+   ],
+   "late_by": 1.22,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-fresh-paint-a-brand-new-bell-and-a-calen-ea4d7a-s198.wsola-56257785.wav"
+  },
+  {
+   "start": 50.81,
+   "end": 54.53,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Your crush is still holding your hand. And her hand is warm again.",
+   "beat": [
+    43.0,
+    47.0
+   ],
+   "late_by": 1.01,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-your-crush-is-still-holding-your-hand-an-ea4d7a-s198.wsola-56257785.wav"
+  },
+  {
+   "start": 55.29,
+   "end": 58.73,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "And on the notice board, the same page. Not torn this time.",
+   "beat": [
+    47.0,
+    51.0
+   ],
+   "late_by": 1.49,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-and-on-the-notice-board-the-same-page-no-ea4d7a-s199.wsola-56257785.wav"
+  },
+  {
+   "start": 59.26,
+   "end": 63.55,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Rule two. Never erase the board while she's writing. She will never forget your face.",
+   "beat": [
+    51.0,
+    58.0
+   ],
+   "late_by": 1.46,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-rule-two-never-erase-the-board-while-she-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 64.8,
+   "end": 68.64,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Rule three. If a student is missing at roll call, she goes looking.",
+   "beat": [
+    58.0,
+    63.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-rule-three-if-a-student-is-missing-at-ro-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 69.8,
+   "end": 72.38,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Two students are missing from her roll call now.",
+   "beat": [
+    63.0,
+    67.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-two-students-are-missing-from-her-roll-c-ea4d7a.wsola-56257785.wav"
+  },
+  {
+   "start": 73.8,
+   "end": 75.66,
+   "role": "TEACHER",
+   "filter": "glass",
+   "text": "Roll number forty-one.",
+   "beat": [
+    67.0,
+    71.0
+   ],
+   "late_by": 0,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/TEACHER-vivian-roll-number-forty-one--2e2fe7.capped.post.glass.wav"
+  },
+  {
+   "start": 76.16,
+   "end": 78.93,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Behind the door of 9B, she's still calling your number.",
+   "beat": [
+    67.0,
+    71.0
+   ],
+   "late_by": 2.36,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-behind-the-door-of-9b-she-s-still-callin-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 79.69,
+   "end": 81.35,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "Then the handle starts to turn.",
+   "beat": [
+    71.0,
+    75.0
+   ],
+   "late_by": 1.89,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-then-the-handle-starts-to-turn--ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 81.88,
+   "end": 86.15,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "To your left, the stairs down. The sign says first floor. Then first floor again.",
+   "beat": [
+    75.0,
+    79.0
+   ],
+   "late_by": 0.08,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-to-your-left-the-stairs-down-the-sign-sa-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 86.68,
+   "end": 89.74,
+   "role": "RADIO",
+   "filter": "phone",
+   "text": "\u2026still no news of the students from Class 9B\u2026",
+   "beat": [
+    79.0,
+    83.0
+   ],
+   "late_by": 0.88,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/RADIO-eric--still-no-news-of-the-students-from-clas-6df7f4.capped.post.phone.wav"
+  },
+  {
+   "start": 90.24,
+   "end": 94.33,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "To your right, the staff room. The light is on. A radio is playing.",
+   "beat": [
+    79.0,
+    83.0
+   ],
+   "late_by": 4.44,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-to-your-right-the-staff-room-the-light-i-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 94.86,
+   "end": 96.81,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "The door of 9B opens a crack.",
+   "beat": [
+    83.0,
+    87.0
+   ],
+   "late_by": 5.06,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-the-door-of-9b-opens-a-crack--ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 97.34,
+   "end": 101.51,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "You can run down the stairs that don't end, or hide in the staff room.",
+   "beat": [
+    87.0,
+    93.0
+   ],
+   "late_by": 3.54,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-you-can-run-down-the-stairs-that-don-t-e-ea4d7a.wsola-eaa047c6.wav"
+  },
+  {
+   "start": 102.27,
+   "end": 103.65,
+   "role": "NARRATOR",
+   "filter": "none",
+   "text": "So, what do you do?",
+   "beat": [
+    93.0,
+    97.0
+   ],
+   "late_by": 2.47,
+   "file": "/private/tmp/claude-502/-Users-sumant-tirkey-Desktop-Horror/614ab943-91e1-4925-a8e3-712d7e9b1e1e/scratchpad/outB/reel-04/lines/NARRATOR-ryan-so-what-do-you-do--ea4d7a.wsola-eaa047c6.wav"
+  }
+ ],
+ "premise_shift": 6.8
+}

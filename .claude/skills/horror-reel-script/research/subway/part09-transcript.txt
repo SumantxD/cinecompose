@@ -1,0 +1,61 @@
+[  0.00-  3.76] So, did you press the yellow button or the blue one?
+[  4.52-  7.86] If you press the blue button, you close your eyes for a few seconds.
+[  8.70-  9.18] Nothing happens.
+[ 10.42- 10.96] Absolutely nothing.
+[ 11.92- 15.02] Then suddenly, every door in the station opens at once.
+[ 15.54- 16.24] Even this one.
+[ 16.72- 17.54] You turn around.
+[ 18.16- 20.18] The guards were waiting right behind you.
+[ 20.84- 21.58] Let's rewind.
+[ 22.32- 25.84] If you pressed yellow, a hidden door slides open at the back of the room.
+[ 26.38- 27.32] You step inside.
+[ 27.84- 30.26] The walls are covered in photos of missing people.
+[ 30.94- 32.02] Some are decades old.
+[ 32.72- 34.60] Files explain why this station exists.
+[ 35.32- 37.68] It keeps a record of everyone who never got out.
+[ 38.46- 42.18] Then, photos of the guards locking people into rooms with no windows.
+[ 42.76- 44.78] Now you understand what happened to all of them.
+[ 45.54- 48.30] Then you spot an emergency exit at the end of the corridor.
+[ 48.80- 50.70] You run to it and push it open.
+[ 51.26- 52.62] Behind it, a platform.
+[ 53.26- 54.24] A sign on the wall.
+[ 55.30- 56.00] Survivors last stop.
+[ 56.00- 57.96] A train is waiting for you.
+[ 58.40- 59.50] The doors slide open.
+[ 60.02- 61.16] You hesitate for a second.
+[ 61.62- 62.62] Then you step on board.
+[ 63.12- 64.32] The train pulls away.
+[ 65.22- 67.26] Faster and faster, the lights flicker.
+[ 67.78- 69.00] And then, a flash.
+[ 69.54- 71.74] You're standing on the platform at Ashford Road.
+[ 72.18- 73.32] You hear people talking.
+[ 74.02- 74.50] Phones ringing.
+[ 75.08- 76.48] A woman walks up to you.
+[ 76.84- 77.84] Sir, are you okay?
+[ 78.34- 80.46] She looks at your face and steps back.
+[ 80.92- 81.24] Wait!
+[ 81.90- 82.54] It's you!
+[ 83.04- 83.96] Everyone turns.
+[ 84.48- 85.80] Someone holds up a phone.
+[ 86.54- 88.08] Your face is all over the news.
+[ 88.66- 89.84] Everyone's been looking for you.
+[ 90.44- 91.68] You've been missing for months.
+[ 92.28- 94.72] The last trace of you was on this platform.
+[ 96.26- 96.94] Months for them.
+[ 97.46- 99.40] For you, it only lasted one night.
+[ 99.92-102.98] Your sister came here every single night, looking for you.
+[103.46-104.38] Your heart stops.
+[105.00-106.84] Three weeks ago, she stopped coming.
+[107.30-109.64] The last trace of her was on this platform.
+[110.54-112.26] Then, the lights begin to flicker.
+[112.26-115.12] Two headlights appear, deep in the tunnel.
+[115.66-116.76] A train pulls in.
+[117.18-119.10] No driver, not one passenger.
+[119.72-121.74] And nobody on the platform even looks up.
+[122.16-124.56] The doors slide open, right in front of you.
+[124.98-127.00] On a seat inside, you see a bag.
+[127.46-128.30] Your sister's bag.
+[128.80-129.54] You know the rule.
+[130.10-131.40] Never board an empty train.
+[131.98-133.22] The doors begin to close.
+[134.16-135.50] So, what do you do?

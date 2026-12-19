@@ -2,12 +2,13 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import * as THREE from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
+import { jointMap } from '../src/characters/retarget.ts'
 import { CharacterController } from '../src/characters/controller.ts'
 import { AnimationLibrary, CharacterAnimation, documentToAnimationClip } from '../src/characters/library.ts'
 import { LIBRARY_DEFINITIONS } from '../src/characters/motion-pack.ts'
 import { createCharacterRig } from '../src/characters/rig.ts'
 import { exportAnimationPackGLB } from '../src/characters/export.ts'
-import { validClip, retimeClip, retimeFaceKeys } from '../src/characters/types.ts'
+import { validClip, retimeClip, retimeFaceKeys, FOOT_ANKLE_HEIGHT } from '../src/characters/types.ts'
 
 globalThis.FileReader ??= class {
   result = null
@@ -29,6 +30,64 @@ for (const clip of source.animations) {
   for (const track of clip.tracks) assert.ok(track.times.length && [...track.times, ...track.values].every(Number.isFinite), `${clip.name}: invalid source track`)
 }
 const library = new AnimationLibrary({ source: { root: source.scene, animations: source.animations } })
+{
+  const rig = createCharacterRig(), controller = new CharacterController(rig, {}, library)
+  const walking = await library.getClip('walk-forwards')
+  rig.group.position.set(1, 0, 2); rig.group.rotation.y = .45; rig.group.scale.setScalar(1.05)
+  let planted = 0, minimum = Infinity
+  for (let frame = 0; frame < 90; frame++) {
+    const time = frame / 90 * walking.duration
+    controller.update(time, { clip: walking, clipTime: time, footPlacement: { groundY: 0, swingHeight: .22 } })
+    rig.group.updateMatrixWorld(true)
+    for (const side of ['left', 'right']) {
+      const foot = rig.bones[`${side}Ankle`].getWorldPosition(new THREE.Vector3())
+      minimum = Math.min(minimum, foot.y)
+      if (Math.abs(foot.y - FOOT_ANKLE_HEIGHT * 1.05) < .002) planted++
+    }
+  }
+  assert.ok(planted > 45, `Foot IK must plant actual stance feet (${planted} samples)`)
+  assert.ok(minimum >= FOOT_ANKLE_HEIGHT * 1.05 - .005, `Animated feet must not penetrate the ground (${minimum.toFixed(4)}m)`)
+  const running = await library.getClip('run-sprint')
+  let grounded = 0
+  for (let frame = 0; frame < 90; frame++) {
+    const time = frame / 90 * running.duration
+    controller.update(time, { clip: running, clipTime: time, footPlacement: { groundY: 0 } })
+    const left = rig.bones.leftAnkle.getWorldPosition(new THREE.Vector3()).y, right = rig.bones.rightAnkle.getWorldPosition(new THREE.Vector3()).y
+    if (Math.min(left, right) <= FOOT_ANKLE_HEIGHT + .013) grounded++
+  }
+  assert.ok(grounded >= 35, `The crowd run cycle must retain genuine ground contact (${grounded}/90)`)
+  controller.dispose()
+}
+const poseDirection = (clip, a, b, fraction = .55) => {
+  const sampleScene = source.scene.clone(true), joints = jointMap(sampleScene), mixer = new THREE.AnimationMixer(sampleScene)
+  const action = mixer.clipAction(clip).play()
+  action.time = clip.duration * fraction; mixer.update(0); sampleScene.updateMatrixWorld(true)
+  const result = joints.get(b).getWorldPosition(new THREE.Vector3()).sub(joints.get(a).getWorldPosition(new THREE.Vector3())).normalize()
+  mixer.uncacheClip(clip)
+  return result
+}
+const targetPoseDirection = async (clip, a, b, fraction = .55) => {
+  const rig = createCharacterRig(), controller = new CharacterController(rig, {}, library)
+  controller.update(clip.duration * fraction, { clip, clipTime: clip.duration * fraction })
+  const result = rig.bones[b].getWorldPosition(new THREE.Vector3()).sub(rig.bones[a].getWorldPosition(new THREE.Vector3())).normalize()
+  rig.dispose()
+  return result
+}
+for (const [id, a, b] of [['idle-arms-folded-waiting', 'leftElbow', 'leftWrist'], ['punch-cross-right-2', 'rightElbow', 'rightWrist'], ['death-fall-backwards', 'leftHip', 'leftKnee']]) {
+  const clip = await library.getClip(id)
+  const sourceName = LIBRARY_DEFINITIONS.find(entry => entry.id === id)?.sourceClip
+  assert.ok(sourceName, `${id}: definition must name its source clip`)
+  const sourceClip = source.animations.find(sample => sample.name === sourceName)
+  assert.ok(sourceClip, `${id}: source clip must exist`)
+  const expected = poseDirection(sourceClip, a, b)
+  const actual = await targetPoseDirection(clip, a, b)
+  assert.ok(expected.dot(actual) > .97, `${id}: ${a} to ${b} direction is not retargeted (${expected.dot(actual).toFixed(3)})`)
+}
+const dodge = await library.getClip('dodge-roll'), dodgeSource = source.animations.find(clip => clip.name === 'Dodge_roll')
+assert.ok(dodgeSource)
+const firstHip = dodge.tracks.hips.position[0].v, lastHip = dodge.tracks.hips.position.at(-1).v
+assert.ok(Math.hypot(...lastHip.map((value, index) => value - firstHip[index])) > 1, 'Dodge Roll must preserve its final travel, not wrap to the opening pose')
+assert.ok(poseDirection(dodgeSource, 'leftHip', 'leftKnee', 1).dot(await targetPoseDirection(dodge, 'leftHip', 'leftKnee', 1)) > .97, 'Dodge Roll final pose must match the source end pose')
 const controller = new CharacterController(createCharacterRig(), {}, library)
 const minima = [], seams = [], motions = new Map()
 for (const definition of LIBRARY_DEFINITIONS) {
@@ -53,6 +112,12 @@ for (const definition of LIBRARY_DEFINITIONS) {
     minima.push({ id: definition.id, t, y: bounds.min.y, max: bounds.max.y })
   }
   assert.equal(JSON.stringify(clip), sourceBefore, `${definition.id}: playback mutated its clip`)
+  if (['idle-defensive', 'survival-aim', 'interaction-listen-door'].includes(definition.id)) {
+    controller.update(clip.duration * .2, { clip, clipTime: clip.duration * .2 })
+    const before = controller.rig.bones.head.quaternion.clone()
+    controller.update(clip.duration * .65, { clip, clipTime: clip.duration * .65 })
+    assert.ok(before.angleTo(controller.rig.bones.head.quaternion) > 1e-3, `${definition.id}: restrained idle motion must not freeze`)
+  }
   if (clip.loop) {
     let worstRatio = 1
     for (const [name, track] of Object.entries(clip.tracks)) {
@@ -80,6 +145,27 @@ for (const id of ['fear-startle', 'face-scream', 'creature-crawl']) {
 const walk = await library.getClip('walk-forwards', { speed: 2 })
 const normalWalk = await library.getClip('walk-forwards')
 assert.ok(Math.abs(walk.duration - normalWalk.duration / 2) < 1e-10)
+for (const [id, limit] of [['walk-forwards', .1], ['run-jog-forwards', .3]]) {
+  const clip = await library.getClip(id), hips = clip.tracks.hips.position
+  const travel = Math.max(...hips.map(key => Math.hypot(key.v[0], key.v[2])))
+  assert.ok(travel < limit, `${id}: in-place hips must not surge through the locomotion route (${travel.toFixed(3)} m)`)
+  const first = hips[0].v, last = hips.at(-1).v
+  assert.ok(Math.hypot(first[0] - last[0], first[2] - last[2]) < 1e-8, `${id}: loop hips must not teleport back to the origin`)
+  const rig = createCharacterRig(), controller = new CharacterController(rig, {}, library)
+  let maximumAnkleStep = 0
+  const previous = { left: null, right: null }
+  for (let frame = 1; frame <= Math.ceil(clip.duration * 60) + 1; frame++) {
+    const time = frame / 60
+    controller.update(time, { clip, clipTime: time % clip.duration, groundY: 0 })
+    for (const side of ['left', 'right']) {
+      const ankle = rig.bones[`${side}Ankle`].getWorldPosition(new THREE.Vector3())
+      if (previous[side]) maximumAnkleStep = Math.max(maximumAnkleStep, ankle.distanceTo(previous[side]))
+      previous[side] = ankle
+    }
+  }
+  assert.ok(maximumAnkleStep < .2, `${id}: ankle loop steps must stay continuous (${maximumAnkleStep.toFixed(3)} m/frame)`)
+  rig.dispose()
+}
 const longFace = await library.getClip('idle-breathing')
 const staleFace = { ...longFace, ...normalWalk, libraryId: normalWalk.source.id }
 assert.equal(validClip(staleFace), false, 'The body-replacement regression must catch stale facial timing')

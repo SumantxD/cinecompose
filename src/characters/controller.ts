@@ -2,13 +2,24 @@ import * as THREE from 'three'
 import type { CharacterRig } from './rig.ts'
 import { DEFAULT_MOTION } from './types.ts'
 import type { AnimationContext, CharacterClip, CharacterMotion, FacialChannel, IKTarget } from './types.ts'
-import { samplePositionKeys, sampleRotationKeys, sampleScalarKeys, solveTwoBone } from './pose.ts'
+import { samplePositionKeys, sampleRotationKeys, sampleScalarKeys, solveTwoBone, placeFeetOnGround } from './pose.ts'
 import { CharacterAnimation, sharedAnimationLibrary, ANIMATION_STATES } from './library.ts'
 import type { ClipPlayOptions } from './library.ts'
 import type { AuthoringSettings } from './motion-pack.ts'
+import { FacialAnimationController } from './facial.ts'
+import { createFaceAdapter } from './adapters.ts'
+import { DialogueController } from './lipsync.ts'
 
-const euler = new THREE.Euler(), clipRotation = new THREE.Quaternion(), clipPosition = new THREE.Vector3()
+const euler = new THREE.Euler(), clipRotation = new THREE.Quaternion(), clipPosition = new THREE.Vector3(), eyeDirection = new THREE.Vector3()
 const FACE_CHANNELS: FacialChannel[] = ['mouthOpen', 'smile', 'frown', 'eyes', 'browAngle', 'browRaise', 'eyeShift']
+
+export type FaceChannels = Record<FacialChannel, number>
+
+export function sampleFaceKeys(clip: CharacterClip | undefined, time: number, defaults: FaceChannels): FaceChannels {
+  if (!clip?.face) return defaults
+  for (const channel of FACE_CHANNELS) defaults[channel] = sampleScalarKeys(clip.face[channel], time) ?? defaults[channel]
+  return defaults
+}
 
 interface FacialOverride {
   clip?: CharacterClip
@@ -21,6 +32,8 @@ interface FacialOverride {
 
 export class CharacterController {
   readonly rig: CharacterRig
+  readonly facial: FacialAnimationController
+  readonly dialogue: DialogueController
   motion: CharacterMotion
   private from: Record<string, THREE.Quaternion> | null = null
   private started = 0
@@ -36,6 +49,8 @@ export class CharacterController {
     this.rig = rig
     this.motion = { ...DEFAULT_MOTION, ...motion }
     this.library = library
+    this.facial = new FacialAnimationController(createFaceAdapter(this))
+    this.dialogue = new DialogueController()
   }
 
   get animations(): CharacterAnimation { return this.animationPlayer ??= new CharacterAnimation(this.library) }
@@ -61,7 +76,7 @@ export class CharacterController {
     return id ? this.playClip(id, options) : Promise.reject(new Error(`Unknown animation state: ${state}`))
   }
 
-  pauseClip(time = this.lastTime): void { this.animationPlayer?.pause(time); this.clipPausedAt = time }
+  pauseClip(time = this.lastTime): void { this.animationPlayer?.pause(time); this.clipPausedAt = time; this.dialogue.pause() }
   resumeClip(time = this.lastTime): void {
     const frozen = this.clipPausedAt
     if (frozen !== undefined) {
@@ -103,28 +118,21 @@ export class CharacterController {
     }
   }
 
-  private faceValues(clip: CharacterClip | undefined, time: number, m: CharacterMotion): Record<FacialChannel, number> {
-    const defaults = this.baseFace(m, time)
-    if (!clip?.face) return defaults
-    for (const channel of FACE_CHANNELS) defaults[channel] = sampleScalarKeys(clip.face[channel], time) ?? defaults[channel]
-    return defaults
-  }
-
   private currentFace(): Record<FacialChannel, number> {
     const influences = this.rig.face.mouth.morphTargetInfluences ?? [0, 0, 0]
     return {
       mouthOpen: influences[0], smile: influences[1] ?? 0, frown: influences[2] ?? 0,
-      eyes: this.rig.face.eyes[0].scale.y, browAngle: -this.rig.face.brows[0].rotation.z / .3,
-      browRaise: (this.rig.face.brows[0].position.y - this.rig.face.browRest[0].y) / .024,
-      eyeShift: (this.rig.face.eyes[0].position.x - this.rig.face.eyeRest[0].x) / .005,
+      eyes: this.rig.face.eyes[0].scale.y / .7, browAngle: -this.rig.face.brows[0].rotation.z / .3,
+      browRaise: (this.rig.face.brows[0].position.y - this.rig.face.browRest[0].y) / .012,
+      eyeShift: this.facial.pose.pupilX,
     }
   }
 
-  private applyFace(clipTime: number, m: CharacterMotion, time: number, externalClip?: CharacterClip, evaluation?: ReturnType<CharacterAnimation['sample']>): void {
+  private applyFace(clipTime: number, m: CharacterMotion, time: number, externalClip?: CharacterClip, evaluation?: ReturnType<CharacterAnimation['sample']>, context?: AnimationContext): void {
     const rig = this.rig
-    const current = this.faceValues(externalClip, clipTime, m)
+    const current = sampleFaceKeys(externalClip, clipTime, this.baseFace(m, time))
     if (evaluation?.previousClip) {
-      const previous = this.faceValues(evaluation.previousClip, evaluation.previousTime, evaluation.previousClip.motion)
+      const previous = sampleFaceKeys(evaluation.previousClip, evaluation.previousTime, this.baseFace(evaluation.previousClip.motion, evaluation.previousTime))
       for (const channel of FACE_CHANNELS) current[channel] = THREE.MathUtils.lerp(previous[channel], current[channel], evaluation.blend)
     }
     const overlay = this.faceOverride
@@ -133,7 +141,7 @@ export class CharacterController {
       if (overlay.clip) {
         const elapsed = Math.max(0, time - overlay.anchor) * overlay.rate
         const targetTime = overlay.clip.loop === false ? Math.min(elapsed, overlay.clip.duration) : elapsed % overlay.clip.duration
-        const target = this.faceValues(overlay.clip, targetTime, m)
+        const target = sampleFaceKeys(overlay.clip, targetTime, this.baseFace(m, time))
         for (const channel of FACE_CHANNELS) current[channel] = THREE.MathUtils.lerp(overlay.from[channel], target[channel], weight)
         const targetHead = new THREE.Quaternion()
         sampleRotationKeys(overlay.clip.tracks.head?.rotation, targetTime, targetHead)
@@ -148,16 +156,25 @@ export class CharacterController {
       if (externalClip?.faceHead) this.faceOffset.setFromEuler(euler.set(...externalClip.faceHead))
     }
     rig.bones.head.quaternion.multiply(this.faceOffset)
-    const dictionary = rig.face.mouth.morphTargetDictionary ?? {}, influences = rig.face.mouth.morphTargetInfluences!
-    for (const channel of ['mouthOpen', 'smile', 'frown'] as const) if (dictionary[channel] !== undefined) influences[dictionary[channel]] = current[channel]
-    rig.face.eyes.forEach((eye, i) => {
-      eye.scale.y = current.eyes
-      eye.position.copy(rig.face.eyeRest[i]).x += current.eyeShift * .005
-    })
-    rig.face.brows.forEach((brow, i) => {
-      brow.rotation.z = (i ? 1 : -1) * current.browAngle * .3
-      brow.position.copy(rig.face.browRest[i]).y += current.browRaise * .024
-    })
+    this.dialogue.restore(externalClip?.faceAnimation?.speech)
+    this.facial.setLegacy(current)
+    this.facial.bind(externalClip?.faceAnimation, time, context?.paused === true)
+    if (externalClip?.faceAnimation?.eyeTracking && context?.cameraPosition) {
+      eyeDirection.copy(context.cameraPosition)
+      rig.bones.head.worldToLocal(eyeDirection)
+      const depth = Math.max(.03, Math.abs(eyeDirection.z))
+      this.facial.setEyeTarget(THREE.MathUtils.clamp(eyeDirection.x / depth, -.8, .8), THREE.MathUtils.clamp(eyeDirection.y / depth, -.5, .5))
+    } else this.facial.setEyeTarget(0, 0)
+    this.facial.update(time, externalClip?.faceAnimation?.events, this.dialogue.loaded ? this.dialogue.sample() : undefined)
+    const tilt = this.facial.pose.headTilt * -.22 + Math.sin(time * 16) * this.facial.pose.tremble * .05
+    if (Math.abs(tilt) > 1e-6) rig.bones.head.rotateZ(tilt)
+    rig.bones.head.scale.set(1 + this.facial.pose.squash * .08, 1 - this.facial.pose.squash * .035, 1)
+  }
+
+  dispose(): void {
+    this.dialogue.dispose()
+    this.facial.dispose()
+    this.rig.dispose()
   }
 
   /** Layered state: procedural locomotion → authored keys → gaze and contact IK. */
@@ -177,6 +194,9 @@ export class CharacterController {
     time = this.clipPausedAt ?? time
     const evaluation = context.clip ? undefined : this.animationPlayer?.sample(time)
     const clip = context.clip ?? evaluation?.clip, m = clip?.motion ?? this.motion
+    const previousClip = context.previousClip ?? evaluation?.previousClip
+    const previousTime = context.previousClipTime ?? evaluation?.previousTime
+    const blend = context.blend ?? evaluation?.blend ?? 1
     const seed = m.seed ?? 0.371
     for (const [name, bone] of Object.entries(bones)) {
       bone.position.copy(rig.rest[name].position)
@@ -208,17 +228,32 @@ export class CharacterController {
     if (m.posture === 'disturbed') bones.head.quaternion.multiply(new THREE.Quaternion().setFromEuler(euler.set(0.04, 0, 0.13)))
 
     const clipTime = clip ? THREE.MathUtils.clamp(context.clip ? (context.clipTime ?? time) : (evaluation?.clipTime ?? time), 0, clip.duration) : 0
-    if (clip) for (const [name, track] of Object.entries(clip.tracks)) {
-      const bone = bones[name]
-      if (!bone) continue
-      sampleRotationKeys(track.rotation, clipTime, bone.quaternion)
-      samplePositionKeys(track.position, clipTime, bone.position)
-      if (evaluation?.previousClip) {
-        clipRotation.copy(bone.quaternion); clipPosition.copy(bone.position)
-        sampleRotationKeys(evaluation.previousClip.tracks[name]?.rotation, evaluation.previousTime, bone.quaternion)
-        samplePositionKeys(evaluation.previousClip.tracks[name]?.position, evaluation.previousTime, bone.position)
-        bone.quaternion.slerp(clipRotation, evaluation.blend)
-        bone.position.lerp(clipPosition, evaluation.blend)
+    // Blend across the union of both clips' tracks: a bone driven by only one clip must
+    // ease to/from the rest pose, not snap when the clips' track sets differ.
+    if (clip) {
+      const names = new Set(Object.keys(clip.tracks))
+      if (previousClip && blend < 1) for (const name of Object.keys(previousClip.tracks)) names.add(name)
+      for (const name of names) {
+        const bone = bones[name]
+        if (!bone) continue
+        const track = clip.tracks[name]
+        if (track) {
+          sampleRotationKeys(track.rotation, clipTime, bone.quaternion)
+          samplePositionKeys(track.position, clipTime, bone.position)
+        }
+        if (previousClip && blend < 1) {
+          clipRotation.copy(bone.quaternion); clipPosition.copy(bone.position)
+          const previous = previousClip.tracks[name]
+          if (previous) {
+            sampleRotationKeys(previous.rotation, previousTime ?? 0, bone.quaternion)
+            samplePositionKeys(previous.position, previousTime ?? 0, bone.position)
+          } else {
+            bone.quaternion.copy(rig.rest[name].quaternion)
+            bone.position.copy(rig.rest[name].position)
+          }
+          bone.quaternion.slerp(clipRotation, blend)
+          bone.position.lerp(clipPosition, blend)
+        }
       }
     }
     rig.group.updateMatrixWorld(true)
@@ -256,7 +291,8 @@ export class CharacterController {
       for (const [name, from] of Object.entries(this.from)) bones[name].quaternion.slerpQuaternions(from, bones[name].quaternion, amount)
       if (amount === 1 || time < this.started) this.from = null
     }
-    this.applyFace(clipTime, m, time, clip, evaluation)
+    if (context.footPlacement) placeFeetOnGround(rig, context.footPlacement.groundY, context.footPlacement.swingHeight)
+    this.applyFace(clipTime, m, time, clip, evaluation, context)
     rig.group.updateMatrixWorld(true)
   }
 }

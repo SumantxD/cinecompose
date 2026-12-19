@@ -1,5 +1,6 @@
 // Procedural fallbacks for every sound in the manifest, rendered offline and encoded to WAV blobs.
 // ponytail: synthesized placeholders; replace with recorded CC0 files via `file` in manifest.ts.
+import { rng } from '../utils/random.ts'
 
 const SR = 44100
 
@@ -13,11 +14,12 @@ async function render(seconds: number, build: Build, channels = 2): Promise<Audi
 
 function noise(ctx: BaseAudioContext, seconds: number, color: 'white' | 'brown' = 'white', channels = 2) {
   const buf = ctx.createBuffer(channels, Math.ceil(seconds * SR), SR)
+  const random = rng(Math.round(seconds * 1000) + (color === 'brown' ? 37 : 0))
   for (let c = 0; c < channels; c++) {
     const d = buf.getChannelData(c)
     let last = 0
     for (let i = 0; i < d.length; i++) {
-      const w = Math.random() * 2 - 1
+      const w = random() * 2 - 1
       if (color === 'brown') {
         last = (last + 0.02 * w) / 1.02
         d[i] = last * 3.5
@@ -66,7 +68,8 @@ function shaped(ctx: BaseAudioContext, seconds: number, f: (t: number) => number
 
 /** Slow random intensity waves (rain gusting) multiplied into a buffer: depth 0..1 at roughly `rate` Hz. */
 function waves(buf: AudioBuffer, depth: number, rate: number) {
-  const pts = Array.from({ length: Math.ceil((buf.length / SR) * rate * 4) + 2 }, () => Math.random())
+  const random = rng(buf.length)
+  const pts = Array.from({ length: Math.ceil((buf.length / SR) * rate * 4) + 2 }, () => random())
   for (let c = 0; c < buf.numberOfChannels; c++) {
     const d = buf.getChannelData(c)
     for (let i = 0; i < d.length; i++) {
@@ -95,7 +98,46 @@ function loopify(buf: AudioBuffer, xf: number): AudioBuffer {
   return out
 }
 
+async function fallbackScore(pitches: number[]) {
+  return loopify(await render(12, ctx => {
+    pitches.forEach((pitch, index) => {
+      const o = ctx.createOscillator(), envelope = gain(ctx, 0), lfo = ctx.createOscillator()
+      const level = 0.14 / (index * 0.55 + 1)
+      o.type = index % 2 ? 'sine' : 'triangle'; o.frequency.value = pitch
+      envelope.gain.setValueAtTime(0, 0); envelope.gain.linearRampToValueAtTime(level, 2)
+      envelope.gain.setValueAtTime(level, 9.5); envelope.gain.linearRampToValueAtTime(0, 12)
+      lfo.frequency.value = 0.07 + index * 0.021
+      lfo.connect(gain(ctx, level * 0.2)).connect(envelope.gain)
+      o.connect(envelope).connect(filter(ctx, 'lowpass', 2200)).connect(ctx.destination)
+      o.start(); o.stop(12); lfo.start(); lfo.stop(12)
+    })
+  }), 1)
+}
+
 const synths: Record<string, () => Promise<AudioBuffer>> = {
+  road_score: () => fallbackScore([146.83, 220, 233.08, 293.66, 415.3]),
+  crossing_score: () => fallbackScore([164.81, 246.94, 261.63, 369.99]),
+  room_score: () => fallbackScore([220, 233.08, 329.63, 349.23]),
+  wood_creak: () => render(2.7, ctx => {
+    const s = ctx.createBufferSource()
+    s.buffer = shaped(ctx, 2.7, t => (Math.sin(2 * Math.PI * (180 * t - 18 * t * t)) + 0.45 * Math.sin(2 * Math.PI * (367 * t - 27 * t * t))) * (0.15 + 0.85 * Math.max(0, Math.sin(2 * Math.PI * 6 * t)) ** 4) * Math.exp(-t * 1.35) * 0.6)
+    chain(ctx, s, filter(ctx, 'lowpass', 1800), gain(ctx, 0.55)); s.start()
+  }, 1),
+  iron_creak: () => render(3.1, ctx => {
+    const s = ctx.createBufferSource()
+    s.buffer = shaped(ctx, 3.1, t => [223, 347, 419, 571].reduce((sum, f, i) => sum + Math.sin(2 * Math.PI * (f * t - (5 + i) * t * t)) / (i + 2), 0) * Math.exp(-t * 1.6) * (0.2 + 0.8 * Math.max(0, Math.sin(2 * Math.PI * 5.3 * t)) ** 2))
+    chain(ctx, s, filter(ctx, 'lowpass', 2200), gain(ctx, 0.65)); s.start()
+  }, 1),
+  breath_tense: () => render(5.5, ctx => {
+    const s = ctx.createBufferSource(); s.buffer = noise(ctx, 5.5)
+    const envelope = gain(ctx, 0)
+    for (let at = 0; at < 5; at += 2.5) {
+      envelope.gain.setValueAtTime(0, at); envelope.gain.linearRampToValueAtTime(0.42, at + 0.8)
+      envelope.gain.linearRampToValueAtTime(0.12, at + 1.25); envelope.gain.linearRampToValueAtTime(0, at + 2.25)
+    }
+    chain(ctx, s, filter(ctx, 'highpass', 450), filter(ctx, 'lowpass', 2400), envelope); s.start()
+  }),
+
   // Monsoon rain, layer A: broadband hiss with slow intensity waves. 11.3 s loop.
   rain: async () => loopify(await render(12.8, (ctx) => {
     const hiss = ctx.createBufferSource()
@@ -394,7 +436,7 @@ const synths: Record<string, () => Promise<AudioBuffer>> = {
 
 export type SynthId = keyof typeof synths
 
-function toWav(buf: AudioBuffer): Blob {
+export function toWav(buf: AudioBuffer): Blob {
   const ch = buf.numberOfChannels
   const len = buf.length * ch * 2
   const view = new DataView(new ArrayBuffer(44 + len))

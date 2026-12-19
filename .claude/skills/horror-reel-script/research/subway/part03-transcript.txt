@@ -1,0 +1,34 @@
+[  0.00-  3.20] So, did you stay on the train, or did you get off?
+[  3.98-  6.50] If you stayed on board, the countdown hits zero.
+[  7.10- 11.62] The doors close, the train starts moving again, and you think you made the right choice.
+[ 12.08- 13.32] You breathe a sigh of relief.
+[ 14.00- 15.68] Maybe, finally, it's over.
+[ 16.48- 18.50] But suddenly, all the lights go out.
+[ 18.96- 22.16] At the end of the car, the driver's cabin door slowly opens.
+[ 22.76- 25.94] A figure steps out, and it starts walking toward you.
+[ 26.66- 28.40] Then a deep voice fills the car.
+[ 28.40- 29.44] One more.
+[ 29.92- 31.72] They'll be so happy to see you again.
+[ 32.30- 33.64] You realize it was all a trap.
+[ 34.18- 37.40] You run to the nearest window and smash it with everything you've got.
+[ 37.94- 41.40] But the glass doesn't break, and the figure is right in front of you.
+[ 41.78- 44.50] And before you can even scream, it lunges at you.
+[ 45.20- 45.98] Let's rewind.
+[ 46.78- 49.96] If you got off the train, you gather all your courage and run out.
+[ 50.40- 51.90] You remember the note from the beginning.
+[ 52.66- 53.88] Never board an empty train.
+[ 54.32- 57.26] The doors close, and the train disappears into the tunnel.
+[ 57.82- 60.26] You're standing alone, in complete darkness.
+[ 60.98- 62.72] Suddenly, the lights flicker on.
+[ 63.20- 63.84] You look around.
+[ 64.42- 69.72] You're in a station you've never seen before, Station Zero, the last stop of the missing.
+[ 70.22- 74.84] You walk up to the wall and find a board covered in dozens of photos of missing people.
+[ 75.60- 78.50] Then your eyes land on one photo at the very bottom.
+[ 79.08- 79.60] It's you.
+[ 80.16- 81.50] Underneath, there's a date.
+[ 82.20- 82.22] Tomorrow.
+[ 82.86- 84.26] You stumble back in panic.
+[ 84.70- 85.54] It's 2 AM.
+[ 86.10- 89.24] Right in front of you is the gate to the exit, and it's open.
+[ 90.12- 92.82] But at that exact moment, a payphone starts ringing.
+[ 93.82- 95.22] So, what do you do now?

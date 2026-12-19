@@ -1,0 +1,48 @@
+.voice-embed { display: flex; flex-direction: column; height: 100dvh; overflow: hidden; color: #e5dfd2; background: #111315; font: 14px/1.45 system-ui, sans-serif; }
+.voice-embed-header { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 10px 14px; background: #181a1c; border-bottom: 1px solid #353536; }
+.voice-embed-header a, .voice-embed-header button { min-height: 44px; box-sizing: border-box; padding: 10px 14px; color: #ead9b8; background: #292723; border: 1px solid #504836; border-radius: 5px; text-decoration: none; font: inherit; }
+.voice-embed-header > div { display: flex; flex-direction: column; }
+.voice-embed-header strong { color: #ead5ad; font-size: 17px; }
+.voice-embed-header span { color: #aaa18f; font-size: 12px; }
+.voice-connection { margin-left: auto; }
+.voice-connection::before { content: '●'; margin-right: 6px; color: #8f7552; }
+.voice-connection.on { color: #bbd4b5; }
+.voice-connection.on::before { color: #91b17c; }
+.voice-embed-body { display: flex; flex: 1; min-height: 0; }
+.voice-presets { width: 256px; flex: 0 0 256px; box-sizing: border-box; padding: 16px; overflow-y: auto; background: #171819; border-right: 1px solid #343536; }
+.voice-presets h2 { margin: 0 0 6px; color: #e4cfaa; font-size: 19px; }
+.voice-presets p { color: #b6ab96; font-size: 13px; }
+.voice-language { display: grid; gap: 6px; margin: 12px 0; color: #ddc9a2; font-size: 14px; }
+.voice-language select { min-height: 44px; padding: 8px; color: #e9dfcd; background: #202121; border: 1px solid #746141; border-radius: 4px; }
+.voice-presets > button { display: block; width: 100%; min-height: 86px; box-sizing: border-box; margin: 9px 0; padding: 11px; text-align: left; color: #ddd4c2; background: #212222; border: 1px solid #3b3c3c; border-radius: 5px; font: inherit; }
+.voice-presets > button.on { color: #efdbb2; background: #32291b; border-color: #a8844c; }
+.voice-presets strong, .voice-presets span, .voice-presets small { display: block; }
+.voice-presets strong { font-size: 15px; }
+.voice-presets span { margin-top: 4px; color: #bcb1a0; font-size: 12px; }
+.voice-presets small { margin-top: 6px; color: #9d947f; font-size: 11px; }
+.voice-boundary { margin-top: 20px; padding-top: 12px; border-top: 1px solid #373737; }
+.voice-boundary h3 { color: #e0c796; font-size: 14px; }
+.voice-frame-wrap { display: flex; flex: 1; flex-direction: column; min-width: 0; min-height: 0; }
+.voice-embed-message { flex-shrink: 0; margin: 0; padding: 8px 14px; color: #3e3831; background: #f3ebd7; border-bottom: 1px solid #d2c3a4; font-size: 13px; }
+.voice-frame-wrap iframe { flex: 1; width: 100%; min-width: 0; min-height: 0; border: 0; }
+.voice-preset-toggle { display: none; }
+@media (max-width: 700px) {
+  .voice-embed-header { padding: 8px 10px; gap: 8px; }
+  .voice-embed-header a, .voice-embed-header button { min-height: 56px; min-width: 56px; padding: 12px; font-size: 16px; }
+  .voice-embed-header > div { flex: 1 1 auto; order: 2; }
+  .voice-embed-header strong { font-size: 15px; }
+  .voice-embed-header span { font-size: 11px; }
+  .voice-connection { flex: 1 1 140px; order: 3; margin-left: 0; font-size: 12px; }
+  .voice-embed-header > button:not(.voice-preset-toggle) { order: 4; }
+  .voice-preset-toggle { display: block; order: 5; }
+  .voice-embed-body { flex-direction: column; }
+  .voice-presets { display: none; width: 100%; max-height: 43vh; flex: 0 0 auto; padding: 12px; border-right: 0; border-bottom: 1px solid #454036; }
+  .voice-presets.open { display: block; }
+  .voice-language, .voice-language select { min-height: 56px; font-size: 16px; }
+  .voice-presets > button { min-height: 96px; font-size: 16px; }
+  .voice-presets h2, .voice-presets p { font-size: 14px; }
+  .voice-presets strong { font-size: 16px; }
+  .voice-presets span, .voice-presets small { font-size: 13px; }
+  .voice-embed-message { font-size: 13px; }
+  .voice-frame-wrap { min-height: 360px; }
+}

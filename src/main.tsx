@@ -18,7 +18,7 @@ if (import.meta.env.DEV) {
   import('./app/player').then((p) => {
     const skip = (s: number) => { for (let i = 0; i < s * 10; i++) p.tick(0.1) }
     // Proxy keeps the module's live bindings (kr.lighting is always the current scene's).
-    Object.assign(window, { kr: new Proxy(p, { get: (t, k) => (k === 'skip' ? skip : t[k as keyof typeof p]) }) })
+    Object.assign(window, { kr: new Proxy(p, { get: (t, k) => (k === 'skip' ? skip : k === 'store' ? useStore : t[k as keyof typeof p]) }) })  // kr.store: poke entity states while debugging poses
   })
 }
 
